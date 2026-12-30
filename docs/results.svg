@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="Average seconds lost per vehicle, Junction Signal against the best of three fixed timers, in six situations"><rect width="960" height="560" rx="14" fill="#ffffff" stroke="#d8dcdf"/>
+<text x="32" y="46" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#14181c">Average seconds lost per vehicle</text>
+<rect x="32" y="64" width="14" height="14" rx="3" fill="#12894f"/><text x="54" y="76" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#14181c">Junction Signal</text><rect x="180" y="64" width="14" height="14" rx="3" fill="#8b949c"/><text x="202" y="76" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#14181c">Best of three fixed timers</text>
+<text x="214" y="137" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#14181c" text-anchor="end">Even traffic</text>
+<path d="M230 108h133.6a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#12894f"/><text x="376.6" y="125.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#14181c">18 s</text>
+<path d="M230 134h214.9a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#8b949c"/><text x="457.9" y="151.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#14181c">29 s</text>
+<text x="214" y="206" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#14181c" text-anchor="end">Rush hour</text>
+<path d="M230 177h314.4a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#12894f"/><text x="557.4" y="194.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#14181c">42 s</text>
+<path d="M230 203h449.0a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#8b949c"/><text x="692.0" y="220.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#14181c">60 s</text>
+<text x="214" y="275" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#14181c" text-anchor="end">Peak on one side</text>
+<path d="M230 246h102.4a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#12894f"/><text x="345.4" y="263.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#14181c">14 s</text>
+<path d="M230 272h166.2a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#8b949c"/><text x="409.2" y="289.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#14181c">22 s</text>
+<text x="214" y="344" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#14181c" text-anchor="end">Two busy sides</text>
+<path d="M230 315h135.8a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#12894f"/><text x="378.8" y="332.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#14181c">18 s</text>
+<path d="M230 341h228.6a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#8b949c"/><text x="471.6" y="358.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#14181c">31 s</text>
+<text x="214" y="413" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#14181c" text-anchor="end">Accident + ambulance</text>
+<path d="M230 384h175.4a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#12894f"/><text x="418.4" y="401.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#14181c">24 s</text>
+<path d="M230 410h284.0a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#8b949c"/><text x="527.0" y="427.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#14181c">38 s</text>
+<text x="214" y="482" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#14181c" text-anchor="end">Road out blocked</text>
+<path d="M230 453h426.2a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#12894f"/><text x="669.2" y="470.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#14181c">57 s</text>
+<path d="M230 479h620.0a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H230z" fill="#8b949c"/><text x="863.0" y="496.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#14181c">82 s</text>
+<path d="M230 100V514" stroke="#aeb5bb"/><text x="32" y="542" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#56606a">Simulation: 24 runs of 20 minutes per situation, on four junction shapes, with the same traffic for both.</text></svg>

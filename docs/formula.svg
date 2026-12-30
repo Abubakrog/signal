@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" role="img" aria-label="The score formula with three worked examples: a busy side scores 1.24, an ambulance 3.19 and a blocked way out 0.04"><rect width="960" height="590" rx="14" fill="#fff" stroke="#d8dcdf"/>
+<text x="480" y="62" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="#14181c">Score = (<tspan fill="#b86e00">Peak</tspan> + 0.6 × <tspan fill="#1f6fc4">Uneven</tspan>) × <tspan fill="#12894f">Way out</tspan> + 3 × <tspan fill="#c8372d">Accident</tspan></text>
+<text x="32" y="108" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#b86e00" text-anchor="start">Peak</text>
+<text x="32" y="130" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">How full is this side?</text>
+<text x="262" y="108" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f6fc4" text-anchor="start">Uneven</text>
+<text x="262" y="130" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">Does it hold more than its share?</text>
+<text x="520" y="108" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#12894f" text-anchor="start">Way out</text>
+<text x="520" y="130" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">Can its traffic leave?</text>
+<text x="728" y="108" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#c8372d" text-anchor="start">Accident</text>
+<text x="728" y="130" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">Is an ambulance coming?</text>
+<rect x="32" y="156" width="896" height="122" rx="10" fill="#f4f6f7"/>
+<text x="54" y="190" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#14181c" text-anchor="start">A busy side</text>
+<text x="54" y="214" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">14 vehicles per lane, holding most of the traffic</text>
+<text x="54" y="252" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#14181c">(<tspan fill="#b86e00">0.70</tspan> + 0.6 × <tspan fill="#1f6fc4">0.90</tspan>) × <tspan fill="#12894f">1.00</tspan> + 3 × <tspan fill="#c8372d">0.00</tspan></text>
+<text x="906" y="212" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="600" fill="#14181c" text-anchor="end">1.24</text>
+<text x="906" y="248" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#56606a" text-anchor="end">Goes next, green for 44 s</text>
+<rect x="32" y="292" width="896" height="122" rx="10" fill="#f4f6f7"/>
+<text x="54" y="326" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#14181c" text-anchor="start">An ambulance is coming</text>
+<text x="54" y="350" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">Only 2 vehicles per lane, but it needs the road</text>
+<text x="54" y="388" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#14181c">(<tspan fill="#b86e00">0.10</tspan> + 0.6 × <tspan fill="#1f6fc4">0.15</tspan>) × <tspan fill="#12894f">1.00</tspan> + 3 × <tspan fill="#c8372d">1.00</tspan></text>
+<text x="906" y="348" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="600" fill="#14181c" text-anchor="end">3.19</text>
+<text x="906" y="384" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#56606a" text-anchor="end">Beats every normal queue</text>
+<rect x="32" y="428" width="896" height="122" rx="10" fill="#f4f6f7"/>
+<text x="54" y="462" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#14181c" text-anchor="start">The road out is full</text>
+<text x="54" y="486" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#56606a" text-anchor="start">The same busy side, but only 3% of it can leave</text>
+<text x="54" y="524" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#14181c">(<tspan fill="#b86e00">0.70</tspan> + 0.6 × <tspan fill="#1f6fc4">0.90</tspan>) × <tspan fill="#12894f">0.03</tspan> + 3 × <tspan fill="#c8372d">0.00</tspan></text>
+<text x="906" y="484" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="600" fill="#14181c" text-anchor="end">0.04</text>
+<text x="906" y="520" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#56606a" text-anchor="end">Stays red, so the middle stays clear</text>
+</svg>

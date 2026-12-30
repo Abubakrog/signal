@@ -2,9 +2,61 @@
 
 A traffic signal that decides from what is on the road. Pick a crossroads anywhere in the world and watch it run all sides in 3D, next to a normal fixed timer on the same traffic.
 
-![The junction from above, by day](docs/day.jpg)
+[![Preview of the film: an ambulance in traffic, vehicles being counted, scores, and the ambulance passing on green](docs/preview.webp)](docs/demo.mp4)
 
-![The same junction from a street camera, at night in the rain](docs/night.jpg)
+**[Watch the 1-minute film, with sound](docs/demo.mp4)** ([download](https://github.com/Abubakrog/signal/raw/main/docs/demo.mp4), 27 MB)
+
+The street scenes are the app's own 3D junctions, traffic and signal logic, filmed with an added camera look: lens blur, motion blur, colour, captions and music. The traffic in them is simulated. The night pictures of London are from real public cameras.
+
+In simulation, vehicles lost **23 to 40% less time** than with the best of three fixed timers, and an ambulance covered its last 200 m or so in **22 s instead of 63 s**.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A["Look<br/>cameras, road speeds,<br/>or an estimate"] --> B["Score<br/>every side,<br/>every second"]
+  B --> C["Go<br/>the highest score<br/>gets green"]
+  C --> D["Check<br/>stop early if the side is empty<br/>or its way out is full"]
+  D --> A
+  E["Ambulance on its way"] --> B
+  F["Road out blocked"] --> B
+```
+
+### 1. It looks
+
+![Vehicles marked by green corners on a London traffic camera at night](docs/count.jpg)
+
+Public traffic cameras are read every minute and the vehicles are counted with YOLO11. Where there is no camera, the traffic is estimated and labelled so. *Picture: Transport for London.*
+
+### 2. It scores every side
+
+![Three sides of a Mumbai junction with live scores 0.15, 1.44 and 0.15](docs/score.jpg)
+
+The side with 1.44 gets the green. The same formula handles a queue, an ambulance and a blocked road:
+
+![The formula with three worked examples](docs/formula.svg)
+
+### 3. It clears the road for an ambulance
+
+![An ambulance crossing the junction while the other sides wait at red](docs/ambulance.jpg)
+
+The app finds the nearest ambulance station or hospital, gets its road route, and works out which side it comes in from. That side turns green early enough to clear the queue first.
+
+### 4. It keeps the middle clear
+
+![A road out is full, and each side shows how much of its traffic can still leave](docs/blocked.jpg)
+
+When a road out is full, a green would only block the junction. The side whose traffic can still leave goes first.
+
+### 5. It is compared with a timer, on the same traffic
+
+![Two copies of the same junction, with 7 vehicles waiting under Junction Signal and 17 under a fixed timer](docs/race.jpg)
+
+One moment from one run. The [results](#results) use 144.
+
+### 6. It works at a crossroads you pick
+
+![Tokyo, New York, Hong Kong and Mumbai in the 3D view](docs/cities.jpg)
 
 ## Run it
 
@@ -15,7 +67,7 @@ python server.py
 
 Open http://localhost:8020. Python 3.10 or newer. No keys or accounts are needed.
 
-## How it decides
+## The rules in full
 
 Every second, each side of the junction gets a score:
 
@@ -37,7 +89,11 @@ The highest score goes next. Green ends early when the side is empty or its way 
 - **Accident:** the app finds the nearest ambulance station or hospital, gets its road route, and works out which side it comes in from. That side is cleared before it arrives.
 - **Uneven traffic:** when a road out is blocked, the app names it as the bottleneck and shows the order to open the sides. Traffic that can still leave goes first, so the middle stays clearer.
 
-## The view
+## The app
+
+![The junction from above, by day](docs/day.jpg)
+
+![The same junction from a street camera, at night in the rain](docs/night.jpg)
 
 - **From above** (drag to turn, scroll to zoom, right-drag to move), **Street camera**, **Follow a vehicle** (the ambulance, when there is one) and the flat **Map**.
 - Real building outlines, trees, road bends and aerial photo. The sun is where it is at that place and time, with its weather now. You can also pick day, night or rain.
@@ -61,6 +117,8 @@ The highest score goes next. Green ends early when the side is empty or its way 
 | Vehicles, people, accidents and blocked roads | **Simulated**. Public feeds do not report these per lane |
 
 ## Results
+
+![Average seconds lost per vehicle in six situations, Junction Signal against the best of three timers](docs/results.svg)
 
 `node tests/bench.mjs`, 24 runs per case on four junction shapes, 20 minutes each, identical traffic for every controller. All of it is simulation.
 

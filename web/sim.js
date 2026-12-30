@@ -3,6 +3,7 @@
 
 export const LEN = 180;           // metres of each road that are simulated
 export const LANE = 3.2;
+export const ZEBRA = 5;           // the stop line stands this far back, with the crossing in front of it
 const DT = 0.2;
 const AMBER = 3, ALL_RED = 2;
 const SAT = 1700;                 // vehicles an hour one lane can release on green (checked in the tests)
@@ -11,8 +12,13 @@ const ROAD = { motorway: 1.2, trunk: 1.1, primary: 1, secondary: 0.85, tertiary:
 const KINDS = {
   car: { len: 4.4, wid: 1.8, a: 2.2, share: 0.8 }, motorcycle: { len: 2.2, wid: 0.8, a: 2.8, share: 0.1 },
   bus: { len: 11, wid: 2.5, a: 1.2, share: 0.05 }, truck: { len: 8, wid: 2.4, a: 1.1, share: 0.05 },
+  auto: { len: 2.7, wid: 1.35, a: 1.5, share: 0 },
   ambulance: { len: 6, wid: 2.1, a: 2.6, share: 0 },
 };
+// Which vehicles are common where. Rough shares, assumed from how streets in these countries look.
+const TWO_WHEEL = { car: 0.36, motorcycle: 0.36, auto: 0.18, bus: 0.05, truck: 0.05 }, SCOOTERS = { car: 0.42, motorcycle: 0.48, auto: 0, bus: 0.05, truck: 0.05 };
+const MIX = { in: TWO_WHEEL, pk: TWO_WHEEL, bd: TWO_WHEEL, lk: TWO_WHEEL, np: TWO_WHEEL, vn: SCOOTERS, id: SCOOTERS, th: SCOOTERS, ph: SCOOTERS, ke: { car: 0.62, motorcycle: 0.18, auto: 0.04, bus: 0.1, truck: 0.06 }, ng: { car: 0.66, motorcycle: 0.12, auto: 0.08, bus: 0.08, truck: 0.06 }, gb: { car: 0.76, motorcycle: 0.05, auto: 0, bus: 0.11, truck: 0.08 } };
+export const mixOf = country => MIX[country] ?? Object.fromEntries(Object.entries(KINDS).map(([k, v]) => [k, v.share]));
 
 // The numbers a traffic engineer would change.
 export const RULES = {
@@ -41,12 +47,18 @@ export function layout(j) {
     const g = Math.abs(turnOf(j.arms[i].bearing - j.arms[k].bearing)) * Math.PI / 180;
     r = Math.max(r, (half[i] + half[k] + 2) / (2 * Math.tan(clamp(g, 0.35, 3) / 2)) + 3);
   }
-  r = Math.min(r, 38);
+  r = Math.min(r, 38) + ZEBRA;
   const side = j.left ? 1 : -1;   // which side of the road inbound traffic uses
   const arms = j.arms.map((a, i) => {
     const t = a.bearing * Math.PI / 180, u = [Math.sin(t), Math.cos(t)], p = [Math.cos(t), -Math.sin(t)];
     const mid = a.out === 0 ? -a.in / 2 : a.in === 0 ? a.out / 2 : (a.out - a.in) / 2;   // centre the whole road on its bearing
-    const at = (o, d) => [u[0] * d + p[0] * o, u[1] * d + p[1] * o];
+    const line = follow(u, a.path, r);
+    const at = (o, d) => {       // o metres to the right of the centre line, d metres out along the real road
+      if (d <= r || !line) return [u[0] * d + p[0] * o, u[1] * d + p[1] * o];
+      const q = Math.min(d / 4, line.length - 1.001), k = q | 0, f = q - k, A = line[k], B = line[k + 1], over = Math.max(0, d - (line.length - 1.001) * 4);
+      const x = A[2] + (B[2] - A[2]) * f, y = A[3] + (B[3] - A[3]) * f;
+      return [A[0] + (B[0] - A[0]) * f + y * o + x * over, A[1] + (B[1] - A[1]) * f - x * o + y * over];
+    };
     return { ...a, i, u, p, half: half[i], inX: k => side * (mid + k + 0.5) * LANE, outX: k => side * (mid - k - 0.5) * LANE, at };
   });
   const moves = {};
@@ -70,7 +82,19 @@ export function layout(j) {
   const M = Object.entries(moves);
   for (const [x, a] of M) for (const [y, b] of M) if (a.from !== b.from)
     cross[x + '|' + y] = a.pts.some(p => b.pts.some(q => Math.hypot(p[0] - q[0], p[1] - q[1]) < 2.6));
-  return { r, arms, moves, cross, left: j.left };
+  return { r, arms, moves, cross, left: j.left, mix: mixOf(j.country) };
+}
+
+// A road's centre line: [x, y, direction x, direction y] every 4 metres from the middle of the junction, smoothed.
+function follow(u, path, r) {
+  if (!path || path.length < 6) return null;
+  const raw = [[0, 0]]; for (let d = 4; d < 42; d += 4) raw.push([u[0] * d, u[1] * d]);
+  for (const p of path) { let q = raw.at(-1), d = Math.hypot(p[0] - q[0], p[1] - q[1]); while (d >= 4) { q = [q[0] + (p[0] - q[0]) * 4 / d, q[1] + (p[1] - q[1]) * 4 / d]; raw.push(q); d = Math.hypot(p[0] - q[0], p[1] - q[1]); } }
+  const hold = Math.ceil(r / 4) + 1; let pts = raw;          // straight as far as the stop line, then ease into the bend
+  for (let pass = 0; pass < 6; pass++) pts = pts.map((p, i) => { if (i <= hold) return p; const w = Math.min(7, i - hold, pts.length - 1 - i); let x = 0, y = 0; for (let k = -w; k <= w; k++) { x += pts[i + k][0]; y += pts[i + k][1]; } return [x / (2 * w + 1), y / (2 * w + 1)]; });
+  const even = [pts[0]]; for (const p of pts) { let q = even.at(-1), d = Math.hypot(p[0] - q[0], p[1] - q[1]); while (d >= 4) { q = [q[0] + (p[0] - q[0]) * 4 / d, q[1] + (p[1] - q[1]) * 4 / d]; even.push(q); d = Math.hypot(p[0] - q[0], p[1] - q[1]); } }
+  const dir = i => { const a = even[Math.max(0, i - 1)], b = even[Math.min(even.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / l, (b[1] - a[1]) / l]; };
+  return even.map((p, i) => [...p, ...(i < hold ? u : dir(i))]);
 }
 
 // Vehicles an hour on each side when it is as busy as `levels` says (1 = a normal rush hour).
@@ -96,7 +120,7 @@ export class Demand {
     for (this.t = t; ;) {
       const i = this.next.indexOf(Math.min(...this.next));
       if (!(this.next[i] <= t)) return;
-      const names = Object.keys(KINDS), kind = names[this._pick(names.map(k => KINDS[k].share))];
+      const names = Object.keys(this.geo.mix), kind = names[this._pick(names.map(k => this.geo.mix[k]))];
       this.list.push({ id: ++this.id, t: this.next[i], arm: i, to: this._pick(this.split[i]), kind, tone: this.rnd(), patient: this.rnd() < 0.5 });
       this.next[i] = this._gap(i, this.next[i]);
     }
@@ -192,7 +216,7 @@ export class Sim {
     const rows = k => geo.arms.map(a => Array.from({ length: a[k] }, () => []));
     this.in = rows('in'); this.out = rows('out'); this.box = []; this.wait = geo.arms.map(() => []);
     this.redSince = geo.arms.map(() => 0); this.jam = null; this.crash = null; this.ambulance = null; this.plan = null;
-    this.arrived = 0; this.delay = 0; this.passed = 0; this.found = null; this.trips = [];
+    this.arrived = 0; this.delay = 0; this.passed = 0; this.found = null; this.trips = []; this.people = null;
     this._stage();
   }
 
@@ -256,7 +280,7 @@ export class Sim {
   // ---- one time step ----
   step() {
     this.t += DT; this.held += this.light === 'green' ? DT : 0;
-    this._signal(); this._spawn(); this._merge();
+    this._signal(); this._spawn(); this._merge(); this.people?.step(DT);
     const move = [], limit = i => clamp((this.geo.arms[i].speed || 50) / 3.6, 7, 15);
     this.in.forEach((road, i) => road.forEach((lane, k) => lane.forEach((v, n) => {
       const amb = v.kind === 'ambulance', V = limit(i) * (amb ? 1.25 : 1), ahead = lane[n - 1];
@@ -284,6 +308,7 @@ export class Sim {
         const o = LEN + b.m.len - b.s;
         if (o < rem && (b.arm === v.arm ? true : rem < 14)) { const g = rem - o - b.len; if (g < gap) { gap = g; lv = b.v; } }
       }
+      if (rem > ZEBRA - 0.5 && this.people?.on(v.to, 'out')) { const g = rem - ZEBRA + 0.9; if (g < gap) { gap = g; lv = 0; } }     // give way to people on the crossing
       const z = this.out[v.to][v.exit].at(-1);
       if (z) { const g = rem + z.s - z.len; if (g < gap) { gap = g; lv = z.v; } }
       move.push([v, idm(v, v.m.turn ? 7.5 : 11, gap, lv)]);
@@ -296,14 +321,25 @@ export class Sim {
       v.a ??= 2; move.push([v, idm(v, limit(i), gap, lv)]);
     })); });
     for (const [v, a] of move) {
-      const was = v.v; v.v = Math.max(0, v.v + a * DT); v.s += (was + v.v) / 2 * DT;
+      const was = v.v; v.v = Math.max(0, v.v + a * DT); v.acc = (v.acc || 0) * 0.6 + (v.v - was) / DT * 0.4; v.s += (was + v.v) / 2 * DT;
       if (v.x) v.x = Math.abs(v.x) < 0.05 ? 0 : v.x * (1 - DT * 1.4);
       v.still = v.v < 0.3 ? (v.still || 0) + DT : 0;
     }
-    this._advance(); this._look();
+    this._aside(); this._advance(); this._look();
+  }
+
+  // Drivers ahead of an ambulance pull over to make room. Only their position across the lane changes.
+  _aside() {
+    const a = this.ambulance?.veh, kerb = this.geo.left ? -1 : 1, n = a ? this.in[a.arm].length : 0;
+    for (const v of this.in.flat(2)) {
+      const near = a && v !== a && v.arm === a.arm && v.lane === a.lane && a.s < LEN && v.s > a.s && v.s - a.s < 60;
+      const want = near ? 0.8 * (n === 1 || v.lane === n - 1 ? kerb : -kerb) : 0;
+      v.dodge = (v.dodge || 0) + clamp(want - (v.dodge || 0), -0.7 * DT, 0.7 * DT);
+    }
   }
 
   _mayGo(v, d) {
+    if (d < 25 && this.people?.on(v.arm, 'in')) return false;
     const i = v.arm, light = this.lightOf(i), busy = this.box.some(b => b.arm !== i && this.geo.cross[b.key + '|' + v.key]);
     if (busy && d < 25) return false;
     if (v.patient && d < 12 && this._free(v.to, v.exit) < v.len + 1) return false;       // half of drivers keep the junction clear
@@ -388,7 +424,8 @@ export class Sim {
       return [p[i - 1][0] + (p[i][0] - p[i - 1][0]) * f, p[i - 1][1] + (p[i][1] - p[i - 1][1]) * f];
     };
     const f = at(v.s - back), b = at(v.s - v.len - back);
-    return { x: (f[0] + b[0]) / 2, y: (f[1] + b[1]) / 2, a: Math.atan2(f[1] - b[1], f[0] - b[0]), len: v.len, wid: KINDS[v.kind].wid };
+    const a = Math.atan2(f[1] - b[1], f[0] - b[0]), off = (v.dodge || 0) + (v.len > 7 ? (this.geo.left ? -0.48 : 0.48) : (v.kind === 'motorcycle' ? 1.7 : v.kind === 'auto' ? 0.9 : 0.35) * ((v.tone * 7.13) % 1 - 0.5));   // nobody drives dead centre; buses keep to the kerb side
+    return { x: (f[0] + b[0]) / 2 + Math.sin(a) * off, y: (f[1] + b[1]) / 2 - Math.cos(a) * off, a, len: v.len, wid: KINDS[v.kind].wid };
   }
   vehicles() { return [...this.in.flat(2), ...this.box, ...this.out.flat(2)]; }
 }

@@ -132,3 +132,16 @@ def test_offline_camera_is_not_an_empty_road():
 
 def test_page_is_served():
     assert "Junction signal" in client.get("/").text
+
+
+def test_buildings_and_trees_for_the_3d_view():
+    corner = [(0, 0), (0.0002, 0), (0.0002, 0.0002), (0, 0.0002)]
+    def block(start, tags):
+        return [{"type": "node", "id": start + i, "lat": 0.0005 + a, "lon": 0.0005 + b} for i, (a, b) in enumerate(corner)] + \
+               [{"type": "way", "id": start + 9, "tags": {"building": "yes", **tags}, "nodes": [start, start + 1, start + 2, start + 3, start]}]
+    data = {"elements": block(10, {"height": "20"}) + block(30, {"building:levels": "5"}) + block(50, {}) + block(70, {"building": "no"})
+            + [{"type": "node", "id": 1, "lat": 0.0001, "lon": 0, "tags": {"natural": "tree"}}]}
+    out = feeds.outlines(data, 0, 0)
+    assert [h for h, _ in out["buildings"]] == [20, 17, 10.6]      # given, from floors, estimated
+    assert out["known"] == 2 and len(out["trees"]) == 1
+    assert out["trees"][0][1] == pytest.approx(11.1, abs=0.2)      # north is up

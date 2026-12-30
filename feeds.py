@@ -250,14 +250,15 @@ def profile(hour: float, weekend: bool) -> float:
 async def weather(lat: float, lon: float) -> dict:
     async def get():
         r = await http.get("https://api.open-meteo.com/v1/forecast", params={
-            "latitude": round(lat, 2), "longitude": round(lon, 2), "current": "precipitation,temperature_2m", "timezone": "auto"})
+            "latitude": round(lat, 2), "longitude": round(lon, 2), "current": "precipitation,temperature_2m,cloud_cover", "timezone": "auto"})
         r.raise_for_status()
         d = r.json()
-        return {"offset": d["utc_offset_seconds"], "rain": d["current"]["precipitation"], "temp": d["current"]["temperature_2m"]}
+        return {"offset": d["utc_offset_seconds"], "rain": d["current"]["precipitation"], "temp": d["current"]["temperature_2m"],
+                "cloud": d["current"]["cloud_cover"]}
     try:
         return await cached(f"wx_{lat:.2f}_{lon:.2f}", 600, get)
     except Exception:
-        return {"offset": round(lon / 15) * 3600, "rain": None, "temp": None}
+        return {"offset": round(lon / 15) * 3600, "rain": None, "temp": None, "cloud": None}
 
 
 async def tomtom(j: dict, i: int) -> dict | None:
@@ -303,7 +304,53 @@ async def live(j: dict, cams: list[dict]) -> dict:
         else:
             sides.append({"level": usual, "source": "estimate", "note": "road type and local time"})
     return {"local_time": now.strftime("%H:%M"), "day": now.strftime("%A"), "usual": usual, "rain": wx["rain"],
-            "temp": wx["temp"], "sides": sides}
+            "temp": wx["temp"], "cloud": wx["cloud"], "sides": sides}
+
+
+# ---- buildings and trees ----
+
+async def scene(j: dict) -> dict:
+    """Real building outlines and trees around the junction, in metres east and north of it."""
+    lat, lon = j["lat"], j["lon"]
+
+    async def get():
+        for d in (0.0021, 0.0012):
+            w = d / math.cos(math.radians(lat))
+            r = await http.get("https://api.openstreetmap.org/api/0.6/map.json", timeout=30, params={
+                "bbox": f"{lon - w:.6f},{lat - d:.6f},{lon + w:.6f},{lat + d:.6f}"})
+            if r.status_code == 200:
+                return outlines(r.json(), lat, lon)
+        r.raise_for_status()
+    try:
+        return await cached(f"scene_{lat:.5f}_{lon:.5f}", 90 * 86400, get, disk=True)
+    except Exception:
+        return {"buildings": [], "trees": [], "known": 0}
+
+
+def outlines(data: dict, lat: float, lon: float) -> dict:
+    to = geo.flat(lat, lon)
+    at = {e["id"]: to(e["lat"], e["lon"]) for e in data["elements"] if e["type"] == "node"}
+    ways = {e["id"]: e for e in data["elements"] if e["type"] == "way"}
+    shapes = [(w["tags"], w["nodes"]) for w in ways.values() if "building" in w.get("tags", {})]
+    for r in data["elements"]:
+        if r["type"] == "relation" and "building" in r.get("tags", {}):
+            shapes += [(r["tags"], ways[m["ref"]]["nodes"]) for m in r["members"] if m["type"] == "way" and m["role"] == "outer" and m["ref"] in ways]
+    out = []
+    for t, ids in shapes:
+        p = [at[n] for n in ids if n in at]
+        if t["building"] in ("no", "roof") or geo._num(t.get("layer"), 0) or geo._num(t.get("min_height"), 0) or len(p) < 4 or p[0] != p[-1]:
+            continue
+        area = abs(sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(p, p[1:]))) / 2
+        if area < 12 or min(math.hypot(*q) for q in p) > 230:
+            continue
+        floors = geo._num(t.get("building:levels"))
+        h = geo._num(t.get("height")) or (floors * 3.2 + 1 if floors else None)
+        out.append([h, area, [round(v, 1) for q in p[:-1] for v in q]])
+    known = sorted(b[0] for b in out if b[0])
+    usual = known[len(known) // 2] if len(known) > 5 else 10.6  # height not on the map: use what is normal nearby
+    trees = [to(e["lat"], e["lon"]) for e in data["elements"] if e["type"] == "node" and e.get("tags", {}).get("natural") == "tree"]
+    return {"buildings": [[round(min(b[0] or (3.6 if b[1] < 45 else usual), 260), 1), b[2]] for b in out],
+            "trees": [[round(x, 1), round(y, 1)] for x, y in trees if math.hypot(x, y) < 230], "known": len(known)}
 
 
 # ---- ambulance ----

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { layout, Demand, Sim, Adaptive, FixedTimer, RULES, LEN } from '../web/sim.js';
+import { People } from '../web/people.js';
 import { CROSS, CASES, run } from './bench.mjs';
 
 const make = (levels, C = Adaptive, j = CROSS, seed = 1) => { const g = layout(j); return new Sim(g, new Demand(g, levels, seed), C === Adaptive ? new C(g) : new C(g, 0.7)); };
@@ -71,4 +72,24 @@ test('the same seed gives the same traffic, whichever controller runs', () => {
 
 test('every shape and driving side gives lanes that do not cross at the kerb', () => {
   for (const left of [true, false]) { const g = layout({ ...CROSS, left }), a = g.arms[0]; const x = a.at(a.inX(1), 50)[0]; assert.ok(left ? x > 0 : x < 0, 'southbound traffic is on the wrong side'); assert.ok(LEN > 0 && g.r < 40); }
+});
+
+test('people cross, are never on the road in front of moving traffic, and do not wait for ever', () => {
+  for (const C of [Adaptive, FixedTimer]) for (const lv of [0.3, 0.9]) {
+    const s = make([lv, lv, lv, lv], C); s.people = new People(s, 5); let crossed = 0, longest = 0, hit = 0; const was = new Map();
+    go(s, 900, x => {
+      for (const p of x.people.list) { if (was.get(p.id) === 'cross' && p.state === 'away') crossed++; was.set(p.id, p.state); longest = Math.max(longest, p.wait); }
+      const on = x.people.list.filter(p => p.road >= 0);
+      if (!on.length) return;
+      for (const v of x.vehicles()) if (v.v > 1) { const q = x.place(v), c = Math.cos(q.a), n = Math.sin(q.a); for (const p of on) { const dx = p.at[0] - q.x, dy = p.at[1] - q.y; if (Math.abs(dx * c + dy * n) < q.len / 2 && Math.abs(dy * c - dx * n) < q.wid / 2) hit++; } }
+    });
+    assert.ok(crossed > 60, `${C.name} ${lv}: only ${crossed} crossed`); assert.equal(hit, 0, `${C.name} ${lv}: ${hit} hits`); assert.ok(longest < 200, `waited ${longest}`);
+  }
+});
+
+test('a road follows its real bend and lanes keep their width', () => {
+  const path = Array.from({ length: 30 }, (_, i) => { const t = i * 8 / 120; return [120 * (1 - Math.cos(t)), 45 + 120 * Math.sin(t)]; });
+  const g = layout({ ...CROSS, arms: [{ ...CROSS.arms[0], path }, ...CROSS.arms.slice(1)] }), a = g.arms[0];
+  assert.ok(a.at(0, 150)[0] > 25, 'road is still straight');
+  for (let d = 5; d < 240; d += 3) { const l = a.at(-3, d), r = a.at(3, d); assert.ok(Math.abs(Math.hypot(l[0] - r[0], l[1] - r[1]) - 6) < 0.3); const m = a.at(0, d), n = a.at(0, d + 1); assert.ok(Math.abs(Math.hypot(m[0] - n[0], m[1] - n[1]) - 1) < 0.15); }
 });

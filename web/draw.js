@@ -1,5 +1,5 @@
 // Draws one junction on a canvas: aerial photo, roads, vehicles, signals.
-import { LANE, LEN } from './sim.js';
+import { LANE, LEN, ZEBRA } from './sim.js';
 
 const TILE = 256, INK = '#14181c', ASPHALT = '#3b4147';
 export const LAMP = { red: '#ff3b30', amber: '#ffb000', green: '#1fd15f' };
@@ -20,14 +20,15 @@ export function drawJunction(g, box, sim, j, opt) {
   g.fillStyle = '#5c665f'; g.fillRect(X, Y, W, H);
   if (opt.aerial) aerial(g, box, j, k, opt.redraw);
   g.lineJoin = 'round';
+  const along = (a, o, d0, d1) => { const p = [a.at(o, d0)]; for (let d = Math.ceil((d0 + 0.1) / 6) * 6; d < d1; d += 6) p.push(a.at(o, d)); p.push(a.at(o, d1)); return p; };
   const line = (pts, close) => { g.beginPath(); pts.forEach((p, i) => { const q = P(p); i ? g.lineTo(...q) : g.moveTo(...q); }); if (close) g.closePath(); };
 
   // road surface
   const far = r + LEN + 60; g.fillStyle = opt.aerial ? 'rgba(48,54,60,.86)' : ASPHALT;
   const corner = [];
-  for (const a of geo.arms) corner.push(a.at(-a.half - 0.4, r), a.at(a.half + 0.4, r));
+  for (const a of geo.arms) corner.push(a.at(-a.half - 0.4, r - ZEBRA), a.at(a.half + 0.4, r - ZEBRA));
   g.beginPath();
-  for (const a of geo.arms) { [[-1, r - 0.5], [-1, far], [1, far], [1, r - 0.5]].forEach(([s, d], i) => { const q = P(a.at(s * (a.half + 0.4), d)); i ? g.lineTo(...q) : g.moveTo(...q); }); g.closePath(); }
+  for (const a of geo.arms) { [...along(a, -a.half - 0.4, r - ZEBRA - 0.5, far), ...along(a, a.half + 0.4, r - ZEBRA - 0.5, far).reverse()].forEach((p, i) => { const q = P(p); i ? g.lineTo(...q) : g.moveTo(...q); }); g.closePath(); }
   corner.sort((p, q) => Math.atan2(p[0], p[1]) - Math.atan2(q[0], q[1]));
   corner.forEach((p, i) => { const q = P(p); i ? g.lineTo(...q) : g.moveTo(...q); }); g.closePath();
   g.fill('nonzero');
@@ -38,16 +39,17 @@ export function drawJunction(g, box, sim, j, opt) {
     g.lineWidth = Math.max(1, 0.15 * k);
     for (let i = 1; i < all.length; i++) {
       const o = edge((all[i] + all[i - 1]) / 2), mid = a.in && a.out && Math.abs(o - (a.inX(0) + a.outX(0)) / 2) < 0.1;
-      g.strokeStyle = mid ? '#f4c542' : 'rgba(255,255,255,.55)'; g.setLineDash(mid ? [] : [3 * k, 5 * k]); line([a.at(o, r + 0.5), a.at(o, far)]); g.stroke();
+      g.strokeStyle = mid ? '#f4c542' : 'rgba(255,255,255,.55)'; g.setLineDash(mid ? [] : [3 * k, 5 * k]); line(along(a, o, r + 0.5, far)); g.stroke();
     }
     g.setLineDash([]);
     if (a.in) { g.strokeStyle = '#fff'; g.lineWidth = 0.55 * k; const s = Math.sign(a.inX(a.in - 1) - a.inX(0)) || (geo.left ? 1 : -1); line([a.at(a.inX(0) - s * LANE / 2, r + 0.8), a.at(a.inX(a.in - 1) + s * LANE / 2, r + 0.8)]); g.stroke(); }
-    for (let n = -a.half + 0.6; n < a.half; n += 1.3) { g.strokeStyle = 'rgba(255,255,255,.42)'; g.lineWidth = 0.6 * k; line([a.at(n, r + 2.4), a.at(n, r + 5)]); g.stroke(); }
+    for (let n = -a.half + 0.6; n < a.half; n += 1.3) { g.strokeStyle = 'rgba(255,255,255,.42)'; g.lineWidth = 0.6 * k; line([a.at(n, r - 1.2), a.at(n, r - 4.2)]); g.stroke(); }
   }
 
   // trouble on the road
-  if (sim.jam) { const a = geo.arms[sim.jam.arm]; g.fillStyle = 'rgba(255,59,48,.28)'; const s = Math.sign(a.outX(0)) || 1, lo = a.outX(0) - s * LANE / 2, hi = a.outX(a.out - 1) + s * LANE / 2; line([a.at(lo, r + 4), a.at(lo, far), a.at(hi, far), a.at(hi, r + 4)], true); g.fill(); }
+  if (sim.jam) { const a = geo.arms[sim.jam.arm]; g.fillStyle = 'rgba(255,59,48,.28)'; const s = Math.sign(a.outX(0)) || 1, lo = a.outX(0) - s * LANE / 2, hi = a.outX(a.out - 1) + s * LANE / 2; line([...along(a, lo, r + 4, far), ...along(a, hi, r + 4, far).reverse()], true); g.fill(); }
   for (const v of sim.vehicles()) vehicle(g, P, k, v, sim.place(v, opt.behind * v.v), opt.now, sim);
+  for (const p of sim.people?.list ?? []) { const [x, y] = P(p.at); g.fillStyle = p.coat; g.beginPath(); g.arc(x, y, Math.max(1.8, 0.4 * k), 0, 7); g.fill(); }
   if (sim.crash) crash(g, P, k, geo.arms[sim.crash.arm], sim, r, opt.now);
 
   // signals, one for every side that traffic comes in from
@@ -82,7 +84,7 @@ function vehicle(g, P, k, v, p, now) {
   g.save(); g.translate(x, y); g.rotate(-p.a);
   const amb = v.kind === 'ambulance';
   if (amb) { g.fillStyle = `rgba(40,120,255,${0.25 + 0.2 * Math.sin(now / 90)})`; g.beginPath(); g.arc(0, 0, L * 1.15, 0, 7); g.fill(); }
-  g.fillStyle = amb ? '#fff' : v.kind === 'bus' ? '#c8443a' : v.kind === 'truck' ? '#d9dcd6' : PAINT[(v.tone * PAINT.length) | 0];
+  g.fillStyle = amb ? '#fff' : v.kind === 'bus' ? '#c8443a' : v.kind === 'truck' ? '#d9dcd6' : v.kind === 'auto' ? '#e7b416' : PAINT[(v.tone * PAINT.length) | 0];
   g.beginPath(); g.roundRect(-L / 2, -W / 2, L, W, Math.min(W * 0.3, 0.6 * k)); g.fill(); g.strokeStyle = 'rgba(0,0,0,.45)'; g.lineWidth = 1; g.stroke();
   if (v.kind === 'car' || amb) { g.fillStyle = 'rgba(15,25,35,.75)'; g.fillRect(L * 0.12, -W * 0.38, L * 0.14, W * 0.76); if (!amb) g.fillRect(-L * 0.36, -W * 0.36, L * 0.09, W * 0.72); }
   if (v.kind === 'truck') { g.fillStyle = '#6a737a'; g.fillRect(L * 0.28, -W / 2, L * 0.22, W); }

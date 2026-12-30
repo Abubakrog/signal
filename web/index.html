@@ -8,10 +8,10 @@
 </header>
 <main>
   <section id="stage" aria-label="Live junction">
-    <canvas id="road" role="img" aria-label="Simulated traffic at the junction"></canvas>
-    <div class="tl"><div class="seg" id="view" role="group" aria-label="Signal shown"><button data-v="a" aria-pressed="true">Smart signal</button><button data-v="b">Both</button><button data-v="f">Fixed timer</button></div></div>
-    <div class="br"><button class="btn" id="photo" aria-pressed="true">Aerial photo</button><div class="seg" id="speed" role="group" aria-label="Speed"><button data-s="0">Pause</button><button data-s="1" aria-pressed="true">1×</button><button data-s="3">3×</button><button data-s="8">8×</button></div></div>
-    <p class="credit" id="credit">Imagery © Esri, Maxar. Roads © OpenStreetMap contributors</p>
+    <canvas id="scene" role="img" aria-label="3D view of simulated traffic at the junction"></canvas><canvas id="road" role="img" aria-label="Map view of simulated traffic at the junction" hidden></canvas><div id="tags" aria-hidden="true"></div>
+    <div class="tl"><div class="seg" id="view" role="group" aria-label="Signal shown"><button data-v="a" aria-pressed="true">Smart signal</button><button data-v="b">Both</button><button data-v="f">Fixed timer</button></div><div class="seg" id="camera" role="group" aria-label="View"><button data-c="air" aria-pressed="true">From above</button><button data-c="street">Street camera</button><button data-c="ride">Follow a vehicle</button><button data-c="map">Map</button></div></div>
+    <div class="br"><label class="pickone" id="when">Light <select id="time"><option value="now">As it is there now</option><option value="day">Day</option><option value="night">Night</option></select></label><label class="pickone" id="wet">Weather <select id="rain"><option value="now">As it is there now</option><option value="dry">Clear</option><option value="rain">Rain</option></select></label><button class="btn" id="photo" aria-pressed="true" hidden>Aerial photo</button><div class="seg" id="speed" role="group" aria-label="Speed"><button data-s="0">Pause</button><button data-s="1" aria-pressed="true">1×</button><button data-s="3">3×</button><button data-s="8">8×</button></div></div>
+    <p class="credit" id="credit">Imagery © Esri, Maxar. Roads and buildings © OpenStreetMap contributors</p>
     <div id="veil"><p id="veilt">Loading the junction…</p><p class="muted" id="veils"></p></div>
   </section>
   <aside inert>

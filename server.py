@@ -85,6 +85,11 @@ async def camera(cid: str):
     return Response(SHOTS[cid]["jpg"], media_type="image/jpeg", headers={"Cache-Control": "no-store"})
 
 
+@app.get("/api/scene")
+async def scene(id: str):
+    return await feeds.scene(_junction(id))
+
+
 @app.get("/api/ambulance")
 async def ambulance(id: str):
     return await feeds.ambulance(_junction(id))

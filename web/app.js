@@ -1,10 +1,14 @@
 import { layout, Demand, Sim, Adaptive, FixedTimer } from './sim.js';
 import { drawJunction, StreetMap, LAMP, secondsLeft } from './draw.js';
+import { People } from './people.js';
+import { View3D } from './view3d.js';
 
 const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const PLACES = [['London, Oval', 51.4817, -0.1106], ['London, Elephant and Castle', 51.4946, -0.0997], ['Delhi, ITO', 28.6289, 77.2410], ['Bengaluru, Silk Board', 12.9172, 77.6228], ['Singapore, Orchard', 1.3045, 103.8323], ['Hong Kong, Jordan', 22.3049, 114.1717], ['Tokyo, Ginza', 35.6712, 139.7650], ['New York, 8th Avenue', 40.7571, -73.9899], ['Nairobi', -1.2841, 36.8233], ['Berlin', 52.5075, 13.3903]];
 const S = { j: null, geo: null, demand: null, a: null, f: null, levels: [], live: null, mode: 'live', speed: 1, view: 'a', aerial: true, zoom: 1, acc: 0, run: 0, events: [], amb: null };
-let gen = 0;
+let gen = 0, V = null;
+try { V = new View3D($('scene')); } catch { /* no 3D on this computer: the map view still works */ }
+S.cam = V ? 'air' : 'map';
 
 const get = async (u, o) => { const r = await fetch(u, o); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || 'Something went wrong. Try again.'); return r.json(); };
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -16,7 +20,8 @@ async function open(lat, lon) {
   try {
     const j = await get(`/api/junction?lat=${lat}&lon=${lon}`); if (me !== gen) return;
     const quick = await get(`/api/live?quick=1&id=${encodeURIComponent(j.id)}`); if (me !== gen) return;
-    S.j = j; S.live = quick; S.mode = 'live'; S.amb = null; S.geo = layout(j);
+    S.j = j; S.live = quick; S.mode = 'live'; S.amb = null; S.geo = layout(j); V?.load(j, S.geo, { buildings: [], trees: [] }); weather();
+    get(`/api/scene?id=${encodeURIComponent(j.id)}`).then(d => { if (me === gen) V?.buildings(d); }).catch(() => {});
     const names = [...new Set(j.arms.map(a => a.name).filter(Boolean))];
     $('title').textContent = names.slice(0, 2).join(' and ') || 'Unnamed junction';
     $('sub').textContent = `${j.place}${j.signals_on_map ? '' : '. The map shows no signals here today'}${j.more_sides ? `. ${j.more_sides} smaller side ${j.more_sides > 1 ? 'roads are' : 'road is'} left out` : ''}`;
@@ -33,6 +38,7 @@ async function open(lat, lon) {
 function start(lv) {
   S.levels = lv; S.demand = new Demand(S.geo, lv, (Math.random() * 1e9) | 0); S.events = []; S.acc = 0;
   S.a = new Sim(S.geo, S.demand, new Adaptive(S.geo)); S.f = new Sim(S.geo, S.demand, new FixedTimer(S.geo, Math.max(0.6, S.live.usual)));
+  const seed = (Math.random() * 1e9) | 0; S.a.people = new People(S.a, seed); S.f.people = new People(S.f, seed);
   for (let i = 0; i < 300; i++) { S.a.step(); S.f.step(); }        // a minute of traffic first, so the roads aren't empty
   $('reset').hidden = S.mode === 'live'; $('amb').hidden = $('neck').hidden = true;
 }
@@ -40,7 +46,7 @@ function start(lv) {
 async function refresh(me) {
   try {
     const l = await get(`/api/live?id=${encodeURIComponent(S.j.id)}`); if (me !== gen) return;
-    S.live = l; if (S.mode === 'live') { S.levels = l.sides.map(s => s.level); S.demand.set(S.levels); } levels(); cams();
+    S.live = l; weather(); if (S.mode === 'live') { S.levels = l.sides.map(s => s.level); S.demand.set(S.levels); } levels(); cams();
   } catch { /* keep the last values */ }
   if (me === gen) setTimeout(() => me === gen && refresh(me), 60000);
 }
@@ -117,8 +123,13 @@ const press = (id, key, val) => $(id).querySelectorAll('button').forEach(b => b.
 const setSpeed = v => { S.speed = v; press('speed', 's', v); };
 $('speed').onclick = e => e.target.dataset.s && setSpeed(+e.target.dataset.s);
 $('view').onclick = e => { if (e.target.dataset.v) { S.view = e.target.dataset.v; press('view', 'v', S.view); } };
+const showCam = c => { S.cam = c; const flat = c === 'map'; press('camera', 'c', c); $('road').hidden = !flat; $('scene').hidden = $('tags').hidden = $('when').hidden = $('wet').hidden = flat; $('photo').hidden = !flat; if (V) { V.mode = c; V.followed = null; } };
+$('camera').onclick = e => { const c = e.target.dataset.c; if (c && (V || c === 'map')) showCam(c); };
+function weather() { const l = S.live, r = $('rain').value; V?.mood($('time').value, r === 'rain' ? 3 : r === 'dry' ? 0 : l?.rain ?? 0, r === 'rain' ? 95 : r === 'dry' ? 10 : l?.cloud ?? 25); }
+$('time').onchange = $('rain').onchange = weather;
+if (!V) { showCam('map'); $('camera').hidden = true; }
 $('photo').onclick = e => { S.aerial = !S.aerial; e.target.setAttribute('aria-pressed', S.aerial); $('credit').textContent = (S.aerial ? 'Imagery © Esri, Maxar. ' : '') + 'Roads © OpenStreetMap contributors'; };
-$('stage').addEventListener('wheel', e => { e.preventDefault(); S.zoom = Math.max(0.55, Math.min(3, S.zoom * (e.deltaY < 0 ? 1.1 : 0.91))); }, { passive: false });
+$('stage').addEventListener('wheel', e => { e.preventDefault(); if (S.cam !== 'map') return V.zoom(e.deltaY < 0 ? 0.92 : 1.09); S.zoom = Math.max(0.55, Math.min(3, S.zoom * (e.deltaY < 0 ? 1.1 : 0.91))); }, { passive: false });
 
 // choose a junction
 let map = null; const choose = (la, lo) => { $('pick').close(); open(la, lo); };
@@ -149,6 +160,7 @@ function frame(now) {
   const dt = Math.min(0.1, (now - last) / 1000); last = now;
   if (S.a) {
     S.acc += dt * S.speed; let n = 0; while (S.acc >= 0.2 && n++ < 8) { S.a.step(); S.f.step(); S.acc -= 0.2; } if (S.acc > 0.4) S.acc = 0;
+    if (S.cam !== 'map') { scene3d(now, dt); if (now - shown > 250) { shown = now; panel(); } requestAnimationFrame(frame); return; }
     const c = $('road'), w = c.clientWidth, h = c.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); }
     const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0);
     const opt = { zoom: S.zoom, aerial: S.aerial, behind: Math.max(0, 0.2 - S.acc), now };
@@ -161,7 +173,15 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 function tag(g, b, t, s, dy) { const x = `${t}: ${Math.round(s.average())} s lost per vehicle`; g.font = '650 15px Instrument, sans-serif'; const w = g.measureText(x).width + 20; g.fillStyle = '#fff'; g.beginPath(); g.roundRect(b.x + 14, b.y + dy, w, 30, 5); g.fill(); g.fillStyle = '#14181c'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(x, b.x + 24, b.y + dy + 15.5); }
+function scene3d(now, dt) {
+  const c = $('scene'), w = c.clientWidth, h = c.clientHeight; if (!w) return; const two = S.view === 'b', tall = h > w;
+  const boxes = !two ? [{ x: 0, y: 0, w, h, sim: S.view === 'f' ? S.f : S.a }] : tall ? [{ x: 0, y: 0, w, h: h / 2 - 1, sim: S.a }, { x: 0, y: h / 2 + 1, w, h: h / 2 - 1, sim: S.f }] : [{ x: 0, y: 0, w: w / 2 - 1, h, sim: S.a }, { x: w / 2 + 1, y: 0, w: w / 2 - 1, h, sim: S.f }];
+  V.draw(boxes, w, h, Math.max(0, 0.2 - S.acc), now, dt);
+  const tags = boxes.flatMap((b, n) => [...b.labels.map(l => { const a = S.geo.arms[l.i], s = b.sim, on = a.in ? s.lightOf(l.i) : null, left = on === 'green' ? secondsLeft(s) : 0, bad = s.found?.arm === l.i ? 'Lane blocked' : s.jam?.arm === l.i ? 'Road out blocked' : ''; return { ...l, w: b, html: `${on ? `<i style="background:${LAMP[on]}"></i>` : ''}<b>${esc(a.side)}</b><span>${a.in ? `${s.queue(l.i)} waiting` : 'exit only'}</span>${left ? `<b>${left} s</b>` : ''}${bad ? `<em>${bad}</em>` : ''}` }; }), ...(two ? [{ on: true, x: b.x + b.w / 2, y: b.y + (tall && n ? 26 : 84), html: `<b>${n ? 'Fixed timer' : 'Smart signal'}</b><span>${Math.round(b.sim.average())} s lost per vehicle</span>` }] : [])]);
+  const box = $('tags'); while (box.children.length < tags.length) { const d = document.createElement('div'); d.className = 'tag'; box.append(d); }
+  [...box.children].forEach((d, i) => { const t = tags[i]; d.hidden = !t?.on; if (!t?.on) return; if (d.last !== t.html) { d.innerHTML = d.last = t.html; } d.style.transform = `translate(${Math.round(t.x)}px,${Math.round(t.y)}px) translate(-50%,-50%)`; });
+}
 requestAnimationFrame(frame);
-window.S = S;
+window.S = S; window.V = V;
 const u = new URLSearchParams(location.search), la = parseFloat(u.get('lat')), lo = parseFloat(u.get('lon'));
 Number.isFinite(la) && Number.isFinite(lo) ? open(la, lo) : open(PLACES[0][1], PLACES[0][2]);

@@ -2,9 +2,9 @@
 
 A traffic signal that decides from what is on the road. Pick a crossroads anywhere in the world and watch it run all sides in 3D, next to a normal fixed timer on the same traffic.
 
-[![Preview of the film: an ambulance in traffic, vehicles being counted, scores, and the ambulance passing on green](docs/preview.webp)](docs/demo.mp4)
+https://github.com/user-attachments/assets/4bd99531-080e-4196-afbb-1f693023a17f
 
-**[Watch the 1-minute film, with sound](docs/demo.mp4)** ([download in full quality](https://github.com/Abubakrog/signal/raw/main/docs/demo-1080p.mp4), 27 MB)
+*The 1-minute film, with sound. [Download it in full quality](https://github.com/Abubakrog/signal/raw/main/docs/demo-1080p.mp4) (27 MB).*
 
 The street scenes are the app's own 3D junctions, traffic and signal logic, filmed with an added camera look: lens blur, motion blur, colour, captions and music. The traffic in them is simulated. The night pictures of London are from real public cameras.
 

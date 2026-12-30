@@ -4,7 +4,7 @@ A traffic signal that decides from what is on the road. Pick a crossroads anywhe
 
 [![Preview of the film: an ambulance in traffic, vehicles being counted, scores, and the ambulance passing on green](docs/preview.webp)](docs/demo.mp4)
 
-**[Watch the 1-minute film, with sound](docs/demo.mp4)** ([download](https://github.com/Abubakrog/signal/raw/main/docs/demo.mp4), 27 MB)
+**[Watch the 1-minute film, with sound](docs/demo.mp4)** ([download in full quality](https://github.com/Abubakrog/signal/raw/main/docs/demo-1080p.mp4), 27 MB)
 
 The street scenes are the app's own 3D junctions, traffic and signal logic, filmed with an added camera look: lens blur, motion blur, colour, captions and music. The traffic in them is simulated. The night pictures of London are from real public cameras.
 
@@ -13,13 +13,12 @@ In simulation, vehicles lost **23 to 40% less time** than with the best of three
 ## How it works
 
 ```mermaid
-flowchart LR
-  A["Look<br/>cameras, road speeds,<br/>or an estimate"] --> B["Score<br/>every side,<br/>every second"]
-  B --> C["Go<br/>the highest score<br/>gets green"]
-  C --> D["Check<br/>stop early if the side is empty<br/>or its way out is full"]
-  D --> A
+flowchart TD
+  A["<b>Look</b><br/>cameras, road speeds or an estimate"] --> B
   E["Ambulance on its way"] --> B
   F["Road out blocked"] --> B
+  B["<b>Score</b> every side, every second"] --> C["<b>Go</b>: the highest score gets green"]
+  C --> D["<b>Check</b>: stop early if the side is empty<br/>or its way out is full, then score again"]
 ```
 
 ### 1. It looks

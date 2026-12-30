@@ -1,0 +1,9 @@
+{
+  "name": "junction-signal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/sim.test.mjs",
+    "bench": "node tests/bench.mjs"
+  }
+}

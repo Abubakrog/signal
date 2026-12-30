@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Junction signal</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='1' width='14' height='30' rx='4' fill='%2314181c'/%3E%3Ccircle cx='16' cy='7' r='3.6' fill='%23ff3b30'/%3E%3Ccircle cx='16' cy='16' r='3.6' fill='%23ffb000'/%3E%3Ccircle cx='16' cy='25' r='3.6' fill='%231fd15f'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="where"><h1 id="title">Junction signal</h1><p id="sub" class="muted"></p></div>
+  <button id="change" class="btn main">Change junction</button>
+</header>
+<main>
+  <section id="stage" aria-label="Live junction">
+    <canvas id="road" role="img" aria-label="Simulated traffic at the junction"></canvas>
+    <div class="tl"><div class="seg" id="view" role="group" aria-label="Signal shown"><button data-v="a" aria-pressed="true">Smart signal</button><button data-v="b">Both</button><button data-v="f">Fixed timer</button></div></div>
+    <div class="br"><button class="btn" id="photo" aria-pressed="true">Aerial photo</button><div class="seg" id="speed" role="group" aria-label="Speed"><button data-s="0">Pause</button><button data-s="1" aria-pressed="true">1×</button><button data-s="3">3×</button><button data-s="8">8×</button></div></div>
+    <p class="credit" id="credit">Imagery © Esri, Maxar. Roads © OpenStreetMap contributors</p>
+    <div id="veil"><p id="veilt">Loading the junction…</p><p class="muted" id="veils"></p></div>
+  </section>
+  <aside inert>
+    <section>
+      <div id="now" class="now" role="status"><i id="nowlamp"></i><div><b id="nowt"></b><p id="nowy" class="muted"></p></div></div>
+      <table id="sides"><thead><tr><th>Side</th><th title="How full this side is">Peak</th><th title="An ambulance is coming from this side">Accident</th><th title="How much more than its fair share is waiting here">Uneven</th><th title="How much of the road out is clear">Way out</th><th>Score</th><th>Green</th></tr></thead><tbody></tbody></table>
+      <details><summary>How the time is worked out</summary>
+        <p class="eq">Score = (<b>Peak</b> + 0.6 × <b>Uneven</b>) × <b>Way out</b> + 3 × <b>Accident</b></p>
+        <p class="eq">Green = 3 s + 2 s × vehicles per lane × (1 + <b>Uneven</b> ÷ 2)</p>
+        <ul><li>The highest score goes next. Green lasts 7 to 60 seconds, or up to 90 for an ambulance.</li><li>Green ends early if nobody is left to use it or the road out fills up.</li><li>No side waits more than 90 seconds without a turn coming next.</li></ul></details>
+    </section>
+    <section>
+      <h2>Try a situation</h2>
+      <div class="acts">
+        <label for="s1">Peak on one side</label><select id="s1"></select><button class="btn" id="peak">Start</button>
+        <label for="s2">Accident and ambulance</label><select id="s2"></select><button class="btn" id="crash">Start</button>
+        <label for="s3">Road out blocked</label><select id="s3"></select><button class="btn" id="jam">Start</button>
+      </div>
+      <button class="btn wide" id="reset" hidden>Back to traffic now</button>
+      <div id="amb" hidden><h3 id="ambt"></h3><p id="ambs" class="muted"></p><canvas id="ambmap" aria-label="Ambulance route"></canvas></div>
+      <div id="neck" hidden><h3 id="neckt"></h3><p id="necks" class="muted"></p></div>
+    </section>
+    <section>
+      <h2>Smart signal against a fixed timer</h2>
+      <table id="cmp"><thead><tr><th>Same traffic, same start</th><th>Smart</th><th>Timer</th></tr></thead><tbody></tbody></table>
+      <p class="muted small">The timer is planned for the usual traffic at this hour.</p>
+    </section>
+    <section>
+      <h2>Traffic coming in</h2><p id="live" class="muted small"></p><div id="levels"></div>
+      <div id="cams"></div>
+      <button class="btn wide" id="own">Count from my own photo or clip</button>
+    </section>
+    <section><h2>Decisions</h2><ol id="log"></ol></section>
+  </aside>
+</main>
+<dialog id="pick" aria-labelledby="pickt"><form method="dialog"><h2 id="pickt">Choose a junction</h2><button class="x" aria-label="Close">×</button></form>
+  <form id="find"><input id="q" type="search" placeholder="Street, crossroads or city" aria-label="Search for a place" autocomplete="off"><button class="btn main">Search</button></form>
+  <div id="hits"></div><div class="mapbox"><canvas id="map" aria-label="World map. Click a crossroads."></canvas><div class="zoom"><button type="button" class="btn" id="zi" aria-label="Zoom in">+</button><button type="button" class="btn" id="zo" aria-label="Zoom out">−</button></div><p class="credit">© OpenStreetMap contributors</p></div>
+  <p class="muted small" id="pickm">Zoom in and click a crossroads anywhere in the world.</p><div id="presets"></div></dialog>
+<dialog id="cam" aria-labelledby="camt"><form method="dialog"><h2 id="camt"></h2><button class="x" aria-label="Close">×</button></form><div id="camb"></div><p class="muted small" id="camn"></p></dialog>
+<dialog id="up" aria-labelledby="upt"><form method="dialog"><h2 id="upt">Count from my own photo or clip</h2><button class="x" aria-label="Close">×</button></form>
+  <p class="muted">Use a picture or short clip that shows the junction. It is read on this computer and not saved.</p><input type="file" id="file" accept="image/*,video/*" aria-label="Photo or clip"><p id="upm" role="status"></p>
+  <div id="mark" hidden><p>Choose a side, then click where its traffic waits in the picture.</p><div class="seg" id="msides"></div><div id="mpic"></div><button class="btn main" id="use" disabled>Use these counts</button></div></dialog>
+<script type="module" src="app.js"></script></body></html>

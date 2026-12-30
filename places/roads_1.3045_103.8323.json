@@ -1,0 +1,4590 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T16:07:56Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4386520,
+  "bounds": {
+    "minlat": 1.3059917,
+    "minlon": 103.8300615,
+    "maxlat": 1.3060184,
+    "maxlon": 103.8301117
+  },
+  "nodes": [
+    4748500344,
+    6427627507
+  ],
+  "geometry": [
+    { "lat": 1.3060184, "lon": 103.8300615 },
+    { "lat": 1.3059917, "lon": 103.8301117 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 9585621,
+  "bounds": {
+    "minlat": 1.3038595,
+    "minlon": 103.8308472,
+    "maxlat": 1.3050396,
+    "maxlon": 103.8318399
+  },
+  "nodes": [
+    74368120,
+    6873115634,
+    74368119,
+    8163097970,
+    3689717011,
+    5280663012,
+    7882579814,
+    74368117
+  ],
+  "geometry": [
+    { "lat": 1.3050396, "lon": 103.8318399 },
+    { "lat": 1.3049007, "lon": 103.8317163 },
+    { "lat": 1.3047540, "lon": 103.8315844 },
+    { "lat": 1.3046840, "lon": 103.8315225 },
+    { "lat": 1.3044480, "lon": 103.8313137 },
+    { "lat": 1.3043032, "lon": 103.8312024 },
+    { "lat": 1.3039736, "lon": 103.8309253 },
+    { "lat": 1.3038595, "lon": 103.8308472 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|right|right;reverse"
+  }
+},
+{
+  "type": "way",
+  "id": 9586040,
+  "bounds": {
+    "minlat": 1.3029974,
+    "minlon": 103.8302861,
+    "maxlat": 1.3032869,
+    "maxlon": 103.8304669
+  },
+  "nodes": [
+    5280663013,
+    5280663014,
+    5280663015
+  ],
+  "geometry": [
+    { "lat": 1.3032869, "lon": 103.8304669 },
+    { "lat": 1.3031836, "lon": 103.8304051 },
+    { "lat": 1.3029974, "lon": 103.8302861 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 16679081,
+  "bounds": {
+    "minlat": 1.3043877,
+    "minlon": 103.8322866,
+    "maxlat": 1.3047841,
+    "maxlon": 103.8329914
+  },
+  "nodes": [
+    595110735,
+    1951506304,
+    3689717005,
+    8163741312,
+    6130389367
+  ],
+  "geometry": [
+    { "lat": 1.3047841, "lon": 103.8322866 },
+    { "lat": 1.3047617, "lon": 103.8323264 },
+    { "lat": 1.3046666, "lon": 103.8324948 },
+    { "lat": 1.3046080, "lon": 103.8325992 },
+    { "lat": 1.3043877, "lon": 103.8329914 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "horse": "designated",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 21943945,
+  "bounds": {
+    "minlat": 1.3047841,
+    "minlon": 103.8321291,
+    "maxlat": 1.3054926,
+    "maxlon": 103.8322866
+  },
+  "nodes": [
+    60662421,
+    5134004762,
+    1729345544,
+    595110731,
+    1729345534,
+    1729345528,
+    6214426659,
+    595110735
+  ],
+  "geometry": [
+    { "lat": 1.3054926, "lon": 103.8322287 },
+    { "lat": 1.3052330, "lon": 103.8321501 },
+    { "lat": 1.3051408, "lon": 103.8321361 },
+    { "lat": 1.3050556, "lon": 103.8321291 },
+    { "lat": 1.3049879, "lon": 103.8321373 },
+    { "lat": 1.3049132, "lon": 103.8321688 },
+    { "lat": 1.3048036, "lon": 103.8322688 },
+    { "lat": 1.3047841, "lon": 103.8322866 }
+  ],
+  "tags": {
+    "highway": "primary_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "note": "Estimated location ???",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 22676889,
+  "bounds": {
+    "minlat": 1.3028378,
+    "minlon": 103.8334116,
+    "maxlat": 1.3028988,
+    "maxlon": 103.8336401
+  },
+  "nodes": [
+    243235394,
+    5278609757,
+    5278609758,
+    5278609750,
+    5278609759,
+    4737129684
+  ],
+  "geometry": [
+    { "lat": 1.3028952, "lon": 103.8336401 },
+    { "lat": 1.3028988, "lon": 103.8335788 },
+    { "lat": 1.3028943, "lon": 103.8335439 },
+    { "lat": 1.3028891, "lon": 103.8335204 },
+    { "lat": 1.3028713, "lon": 103.8334729 },
+    { "lat": 1.3028378, "lon": 103.8334116 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 22896520,
+  "bounds": {
+    "minlat": 1.3050396,
+    "minlon": 103.8317012,
+    "maxlat": 1.3051295,
+    "maxlon": 103.8318399
+  },
+  "nodes": [
+    246494174,
+    74368120
+  ],
+  "geometry": [
+    { "lat": 1.3051295, "lon": 103.8317012 },
+    { "lat": 1.3050396, "lon": 103.8318399 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 22896521,
+  "bounds": {
+    "minlat": 1.3051295,
+    "minlon": 103.8317012,
+    "maxlat": 1.3054208,
+    "maxlon": 103.8319530
+  },
+  "nodes": [
+    246494174,
+    1729345552,
+    6214426647,
+    7281693911,
+    246494212
+  ],
+  "geometry": [
+    { "lat": 1.3051295, "lon": 103.8317012 },
+    { "lat": 1.3053009, "lon": 103.8318494 },
+    { "lat": 1.3053759, "lon": 103.8319142 },
+    { "lat": 1.3053996, "lon": 103.8319347 },
+    { "lat": 1.3054208, "lon": 103.8319530 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 22982171,
+  "bounds": {
+    "minlat": 1.3065809,
+    "minlon": 103.8311716,
+    "maxlat": 1.3068187,
+    "maxlon": 103.8316283
+  },
+  "nodes": [
+    247749636,
+    2429759706
+  ],
+  "geometry": [
+    { "lat": 1.3068187, "lon": 103.8311716 },
+    { "lat": 1.3065809, "lon": 103.8316283 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;right"
+  }
+},
+{
+  "type": "way",
+  "id": 39488121,
+  "bounds": {
+    "minlat": 1.3053893,
+    "minlon": 103.8304353,
+    "maxlat": 1.3057207,
+    "maxlon": 103.8306181
+  },
+  "nodes": [
+    473019059,
+    4748500000,
+    4748499999,
+    6113030541
+  ],
+  "geometry": [
+    { "lat": 1.3057207, "lon": 103.8306181 },
+    { "lat": 1.3055505, "lon": 103.8305278 },
+    { "lat": 1.3054638, "lon": 103.8304762 },
+    { "lat": 1.3053893, "lon": 103.8304353 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 41661873,
+  "bounds": {
+    "minlat": 1.3037273,
+    "minlon": 103.8344040,
+    "maxlat": 1.3038535,
+    "maxlon": 103.8344749
+  },
+  "nodes": [
+    6315214415,
+    595110517,
+    4299719004
+  ],
+  "geometry": [
+    { "lat": 1.3038535, "lon": 103.8344749 },
+    { "lat": 1.3037774, "lon": 103.8344322 },
+    { "lat": 1.3037273, "lon": 103.8344040 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 41661915,
+  "bounds": {
+    "minlat": 1.3042982,
+    "minlon": 103.8347013,
+    "maxlat": 1.3043502,
+    "maxlon": 103.8348503
+  },
+  "nodes": [
+    1275475145,
+    512061943,
+    6408211747
+  ],
+  "geometry": [
+    { "lat": 1.3043502, "lon": 103.8347013 },
+    { "lat": 1.3043213, "lon": 103.8347887 },
+    { "lat": 1.3042982, "lon": 103.8348503 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 66210349,
+  "bounds": {
+    "minlat": 1.3047262,
+    "minlon": 103.8343835,
+    "maxlat": 1.3047648,
+    "maxlon": 103.8349958
+  },
+  "nodes": [
+    803080344,
+    803080345
+  ],
+  "geometry": [
+    { "lat": 1.3047262, "lon": 103.8343835 },
+    { "lat": 1.3047648, "lon": 103.8349958 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Jalan Kayu Manis",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 66210354,
+  "bounds": {
+    "minlat": 1.3052187,
+    "minlon": 103.8338777,
+    "maxlat": 1.3052826,
+    "maxlon": 103.8351412
+  },
+  "nodes": [
+    803080578,
+    803080574
+  ],
+  "geometry": [
+    { "lat": 1.3052826, "lon": 103.8351412 },
+    { "lat": 1.3052187, "lon": 103.8338777 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Jalan Lada Puteh",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74928397,
+  "bounds": {
+    "minlat": 1.3038595,
+    "minlon": 103.8306784,
+    "maxlat": 1.3039560,
+    "maxlon": 103.8308472
+  },
+  "nodes": [
+    74368117,
+    246499997
+  ],
+  "geometry": [
+    { "lat": 1.3038595, "lon": 103.8308472 },
+    { "lat": 1.3039560, "lon": 103.8306784 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 75113111,
+  "bounds": {
+    "minlat": 1.3029446,
+    "minlon": 103.8317984,
+    "maxlat": 1.3032199,
+    "maxlon": 103.8321285
+  },
+  "nodes": [
+    243235412,
+    9182223721,
+    2580986085
+  ],
+  "geometry": [
+    { "lat": 1.3029446, "lon": 103.8321285 },
+    { "lat": 1.3031763, "lon": 103.8318567 },
+    { "lat": 1.3032199, "lon": 103.8317984 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 75113640,
+  "bounds": {
+    "minlat": 1.3039560,
+    "minlon": 103.8306784,
+    "maxlat": 1.3044295,
+    "maxlon": 103.8310959
+  },
+  "nodes": [
+    246499997,
+    7882579815,
+    7882579816,
+    5280663011,
+    5134004765
+  ],
+  "geometry": [
+    { "lat": 1.3039560, "lon": 103.8306784 },
+    { "lat": 1.3040638, "lon": 103.8307378 },
+    { "lat": 1.3041998, "lon": 103.8308503 },
+    { "lat": 1.3043023, "lon": 103.8309549 },
+    { "lat": 1.3044295, "lon": 103.8310959 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 75113643,
+  "bounds": {
+    "minlat": 1.3042724,
+    "minlon": 103.8296710,
+    "maxlat": 1.3044875,
+    "maxlon": 103.8301436
+  },
+  "nodes": [
+    74371529,
+    5282787208,
+    1704227665
+  ],
+  "geometry": [
+    { "lat": 1.3042724, "lon": 103.8301436 },
+    { "lat": 1.3043897, "lon": 103.8298908 },
+    { "lat": 1.3044875, "lon": 103.8296710 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Fr 07:30-09:30,17:00-20:00)",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 112119030,
+  "bounds": {
+    "minlat": 1.3061752,
+    "minlon": 103.8321023,
+    "maxlat": 1.3063345,
+    "maxlon": 103.8323934
+  },
+  "nodes": [
+    7287715666,
+    8163734428,
+    6214427591,
+    246494195
+  ],
+  "geometry": [
+    { "lat": 1.3063345, "lon": 103.8321023 },
+    { "lat": 1.3062510, "lon": 103.8322546 },
+    { "lat": 1.3061885, "lon": 103.8323685 },
+    { "lat": 1.3061752, "lon": 103.8323934 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 158191860,
+  "bounds": {
+    "minlat": 1.3025188,
+    "minlon": 103.8290779,
+    "maxlat": 1.3040951,
+    "maxlon": 103.8297739
+  },
+  "nodes": [
+    1704223908,
+    1704223906
+  ],
+  "geometry": [
+    { "lat": 1.3040951, "lon": 103.8297739 },
+    { "lat": 1.3025188, "lon": 103.8290779 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 158191981,
+  "bounds": {
+    "minlat": 1.3042724,
+    "minlon": 103.8300506,
+    "maxlat": 1.3046033,
+    "maxlon": 103.8301436
+  },
+  "nodes": [
+    74371529,
+    5134004756,
+    7908232257,
+    5134004757,
+    5134004758,
+    5282885358
+  ],
+  "geometry": [
+    { "lat": 1.3042724, "lon": 103.8301436 },
+    { "lat": 1.3043834, "lon": 103.8300795 },
+    { "lat": 1.3044196, "lon": 103.8300696 },
+    { "lat": 1.3044594, "lon": 103.8300587 },
+    { "lat": 1.3045345, "lon": 103.8300506 },
+    { "lat": 1.3046033, "lon": 103.8300561 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through"
+  }
+},
+{
+  "type": "way",
+  "id": 158192080,
+  "bounds": {
+    "minlat": 1.3040951,
+    "minlon": 103.8296710,
+    "maxlat": 1.3044875,
+    "maxlon": 103.8297752
+  },
+  "nodes": [
+    1704223908,
+    1729345438,
+    7882698403,
+    1729345450,
+    1729345455,
+    1704227665
+  ],
+  "geometry": [
+    { "lat": 1.3040951, "lon": 103.8297739 },
+    { "lat": 1.3042078, "lon": 103.8297752 },
+    { "lat": 1.3042286, "lon": 103.8297711 },
+    { "lat": 1.3043000, "lon": 103.8297571 },
+    { "lat": 1.3043929, "lon": 103.8297143 },
+    { "lat": 1.3044875, "lon": 103.8296710 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 172518479,
+  "bounds": {
+    "minlat": 1.3040951,
+    "minlon": 103.8297739,
+    "maxlat": 1.3042724,
+    "maxlon": 103.8301436
+  },
+  "nodes": [
+    74371529,
+    1729345448,
+    1729345439,
+    1729345437,
+    1704223908
+  ],
+  "geometry": [
+    { "lat": 1.3042724, "lon": 103.8301436 },
+    { "lat": 1.3042464, "lon": 103.8299767 },
+    { "lat": 1.3042228, "lon": 103.8299070 },
+    { "lat": 1.3041875, "lon": 103.8298502 },
+    { "lat": 1.3040951, "lon": 103.8297739 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 172518480,
+  "bounds": {
+    "minlat": 1.3045212,
+    "minlon": 103.8298499,
+    "maxlat": 1.3047172,
+    "maxlon": 103.8300795
+  },
+  "nodes": [
+    1729345496,
+    5282885359,
+    5134004754,
+    5134004753,
+    6214427587
+  ],
+  "geometry": [
+    { "lat": 1.3047172, "lon": 103.8300795 },
+    { "lat": 1.3046268, "lon": 103.8300153 },
+    { "lat": 1.3045752, "lon": 103.8299637 },
+    { "lat": 1.3045308, "lon": 103.8298840 },
+    { "lat": 1.3045212, "lon": 103.8298499 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "right"
+  }
+},
+{
+  "type": "way",
+  "id": 173713426,
+  "bounds": {
+    "minlat": 1.3050396,
+    "minlon": 103.8318399,
+    "maxlat": 1.3054926,
+    "maxlon": 103.8322287
+  },
+  "nodes": [
+    60662421,
+    1729345550,
+    74368120
+  ],
+  "geometry": [
+    { "lat": 1.3054926, "lon": 103.8322287 },
+    { "lat": 1.3052641, "lon": 103.8320475 },
+    { "lat": 1.3050396, "lon": 103.8318399 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 184650708,
+  "bounds": {
+    "minlat": 1.3032869,
+    "minlon": 103.8304669,
+    "maxlat": 1.3036209,
+    "maxlon": 103.8314278
+  },
+  "nodes": [
+    74371533,
+    1951506442,
+    13702050191,
+    1951506446,
+    1951506444,
+    1951506440,
+    1951506435,
+    9182217980,
+    9182217979,
+    5280663013
+  ],
+  "geometry": [
+    { "lat": 1.3034720, "lon": 103.8314278 },
+    { "lat": 1.3035810, "lon": 103.8311565 },
+    { "lat": 1.3036115, "lon": 103.8310547 },
+    { "lat": 1.3036209, "lon": 103.8309872 },
+    { "lat": 1.3036156, "lon": 103.8309231 },
+    { "lat": 1.3035938, "lon": 103.8308646 },
+    { "lat": 1.3035697, "lon": 103.8308321 },
+    { "lat": 1.3033617, "lon": 103.8306549 },
+    { "lat": 1.3033237, "lon": 103.8306015 },
+    { "lat": 1.3032869, "lon": 103.8304669 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 229161762,
+  "bounds": {
+    "minlat": 1.3057221,
+    "minlon": 103.8336911,
+    "maxlat": 1.3058007,
+    "maxlon": 103.8351462
+  },
+  "nodes": [
+    803080347,
+    10994101656,
+    803080343
+  ],
+  "geometry": [
+    { "lat": 1.3058007, "lon": 103.8351462 },
+    { "lat": 1.3057788, "lon": 103.8347407 },
+    { "lat": 1.3057221, "lon": 103.8336911 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Jalan Jintan",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 464207701,
+  "bounds": {
+    "minlat": 1.3034122,
+    "minlon": 103.8325277,
+    "maxlat": 1.3035970,
+    "maxlon": 103.8327148
+  },
+  "nodes": [
+    2580986090,
+    1951506287,
+    8685402390,
+    5143807219
+  ],
+  "geometry": [
+    { "lat": 1.3034122, "lon": 103.8325277 },
+    { "lat": 1.3034954, "lon": 103.8326026 },
+    { "lat": 1.3035631, "lon": 103.8326680 },
+    { "lat": 1.3035970, "lon": 103.8327148 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "toll": "yes",
+    "turn:lanes": "through"
+  }
+},
+{
+  "type": "way",
+  "id": 480934464,
+  "bounds": {
+    "minlat": 1.3028722,
+    "minlon": 103.8300787,
+    "maxlat": 1.3031475,
+    "maxlon": 103.8302435
+  },
+  "nodes": [
+    4738797702,
+    6117336598
+  ],
+  "geometry": [
+    { "lat": 1.3028722, "lon": 103.8300787 },
+    { "lat": 1.3031475, "lon": 103.8302435 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 480934465,
+  "bounds": {
+    "minlat": 1.3027815,
+    "minlon": 103.8300280,
+    "maxlat": 1.3028722,
+    "maxlon": 103.8300787
+  },
+  "nodes": [
+    4738797703,
+    4738797702
+  ],
+  "geometry": [
+    { "lat": 1.3027815, "lon": 103.8300280 },
+    { "lat": 1.3028722, "lon": 103.8300787 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 480934467,
+  "bounds": {
+    "minlat": 1.3027666,
+    "minlon": 103.8301489,
+    "maxlat": 1.3028036,
+    "maxlon": 103.8301720
+  },
+  "nodes": [
+    4738797705,
+    4738797704
+  ],
+  "geometry": [
+    { "lat": 1.3028036, "lon": 103.8301720 },
+    { "lat": 1.3027666, "lon": 103.8301489 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 480936813,
+  "bounds": {
+    "minlat": 1.3033802,
+    "minlon": 103.8303763,
+    "maxlat": 1.3039560,
+    "maxlon": 103.8306784
+  },
+  "nodes": [
+    4738815435,
+    7882579819,
+    246499997
+  ],
+  "geometry": [
+    { "lat": 1.3033802, "lon": 103.8303763 },
+    { "lat": 1.3038238, "lon": 103.8306096 },
+    { "lat": 1.3039560, "lon": 103.8306784 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 480936814,
+  "bounds": {
+    "minlat": 1.3033802,
+    "minlon": 103.8302992,
+    "maxlat": 1.3041993,
+    "maxlon": 103.8304551
+  },
+  "nodes": [
+    4738815435,
+    5235316809,
+    5134004766,
+    7889755551,
+    4738815437,
+    4738815440,
+    4738815439
+  ],
+  "geometry": [
+    { "lat": 1.3033802, "lon": 103.8303763 },
+    { "lat": 1.3035632, "lon": 103.8304231 },
+    { "lat": 1.3037271, "lon": 103.8304551 },
+    { "lat": 1.3038045, "lon": 103.8304538 },
+    { "lat": 1.3038569, "lon": 103.8304529 },
+    { "lat": 1.3039719, "lon": 103.8304104 },
+    { "lat": 1.3041993, "lon": 103.8302992 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary_link",
+    "lanes": "1",
+    "maxspeed": "50",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 480936815,
+  "bounds": {
+    "minlat": 1.3047791,
+    "minlon": 103.8313982,
+    "maxlat": 1.3051295,
+    "maxlon": 103.8317012
+  },
+  "nodes": [
+    1729345517,
+    4738815441,
+    6873115633,
+    246494174
+  ],
+  "geometry": [
+    { "lat": 1.3047791, "lon": 103.8313982 },
+    { "lat": 1.3049751, "lon": 103.8315677 },
+    { "lat": 1.3049984, "lon": 103.8315878 },
+    { "lat": 1.3051295, "lon": 103.8317012 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "6",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|right|right;reverse"
+  }
+},
+{
+  "type": "way",
+  "id": 480936962,
+  "bounds": {
+    "minlat": 1.3064109,
+    "minlon": 103.8324997,
+    "maxlat": 1.3073250,
+    "maxlon": 103.8329134
+  },
+  "nodes": [
+    246494200,
+    6214426664,
+    246494180,
+    2418868847,
+    4738816445
+  ],
+  "geometry": [
+    { "lat": 1.3064109, "lon": 103.8324997 },
+    { "lat": 1.3070292, "lon": 103.8327896 },
+    { "lat": 1.3070763, "lon": 103.8328093 },
+    { "lat": 1.3072062, "lon": 103.8328637 },
+    { "lat": 1.3073250, "lon": 103.8329134 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 480936965,
+  "bounds": {
+    "minlat": 1.3054926,
+    "minlon": 103.8322287,
+    "maxlat": 1.3057342,
+    "maxlon": 103.8323845
+  },
+  "nodes": [
+    60662423,
+    60662422,
+    60662421
+  ],
+  "geometry": [
+    { "lat": 1.3057342, "lon": 103.8323845 },
+    { "lat": 1.3056564, "lon": 103.8323388 },
+    { "lat": 1.3054926, "lon": 103.8322287 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 480936967,
+  "bounds": {
+    "minlat": 1.3070340,
+    "minlon": 103.8329732,
+    "maxlat": 1.3072314,
+    "maxlon": 103.8330560
+  },
+  "nodes": [
+    4738816447,
+    2418868850,
+    4738816446
+  ],
+  "geometry": [
+    { "lat": 1.3072314, "lon": 103.8330560 },
+    { "lat": 1.3071363, "lon": 103.8330161 },
+    { "lat": 1.3070340, "lon": 103.8329732 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 480957815,
+  "bounds": {
+    "minlat": 1.3028378,
+    "minlon": 103.8334116,
+    "maxlat": 1.3030691,
+    "maxlon": 103.8334581
+  },
+  "nodes": [
+    4739081597,
+    5278609754,
+    5278609755,
+    7889246925,
+    5278609756,
+    4737129684
+  ],
+  "geometry": [
+    { "lat": 1.3030691, "lon": 103.8334575 },
+    { "lat": 1.3030154, "lon": 103.8334581 },
+    { "lat": 1.3029672, "lon": 103.8334548 },
+    { "lat": 1.3029461, "lon": 103.8334508 },
+    { "lat": 1.3029176, "lon": 103.8334447 },
+    { "lat": 1.3028378, "lon": 103.8334116 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 481676024,
+  "bounds": {
+    "minlat": 1.3051295,
+    "minlon": 103.8310837,
+    "maxlat": 1.3054851,
+    "maxlon": 103.8317012
+  },
+  "nodes": [
+    6812845689,
+    8163097972,
+    4748499997,
+    246494174
+  ],
+  "geometry": [
+    { "lat": 1.3054851, "lon": 103.8310837 },
+    { "lat": 1.3052950, "lon": 103.8314180 },
+    { "lat": 1.3051980, "lon": 103.8315945 },
+    { "lat": 1.3051295, "lon": 103.8317012 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "7",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|left;through|through|through|through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 481676025,
+  "bounds": {
+    "minlat": 1.3047841,
+    "minlon": 103.8318399,
+    "maxlat": 1.3050396,
+    "maxlon": 103.8322866
+  },
+  "nodes": [
+    74368120,
+    6214426660,
+    595110735
+  ],
+  "geometry": [
+    { "lat": 1.3050396, "lon": 103.8318399 },
+    { "lat": 1.3047968, "lon": 103.8322644 },
+    { "lat": 1.3047841, "lon": 103.8322866 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:my": "ဥယျာဉ်ခြံလမ်း",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 481676678,
+  "bounds": {
+    "minlat": 1.3037979,
+    "minlon": 103.8337941,
+    "maxlat": 1.3039729,
+    "maxlon": 103.8341395
+  },
+  "nodes": [
+    4745883835,
+    6271087694
+  ],
+  "geometry": [
+    { "lat": 1.3039729, "lon": 103.8337941 },
+    { "lat": 1.3037979, "lon": 103.8341395 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 481676679,
+  "bounds": {
+    "minlat": 1.3034936,
+    "minlon": 103.8346182,
+    "maxlat": 1.3035484,
+    "maxlon": 103.8347183
+  },
+  "nodes": [
+    6817454860,
+    6569677249
+  ],
+  "geometry": [
+    { "lat": 1.3035484, "lon": 103.8346182 },
+    { "lat": 1.3034936, "lon": 103.8347183 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "check_date:surface": "2025-12-17",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 482019766,
+  "bounds": {
+    "minlat": 1.3045292,
+    "minlon": 103.8294563,
+    "maxlat": 1.3045587,
+    "maxlon": 103.8295508
+  },
+  "nodes": [
+    4748933075,
+    4748933076
+  ],
+  "geometry": [
+    { "lat": 1.3045292, "lon": 103.8295508 },
+    { "lat": 1.3045587, "lon": 103.8294563 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Fr 07:30-09:30,17:00-20:00)",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 594262554,
+  "bounds": {
+    "minlat": 1.3034720,
+    "minlon": 103.8308472,
+    "maxlat": 1.3038595,
+    "maxlon": 103.8314278
+  },
+  "nodes": [
+    74371533,
+    7882579822,
+    74368117
+  ],
+  "geometry": [
+    { "lat": 1.3034720, "lon": 103.8314278 },
+    { "lat": 1.3037970, "lon": 103.8309430 },
+    { "lat": 1.3038595, "lon": 103.8308472 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "sidewalk:left": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|right|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 594262556,
+  "bounds": {
+    "minlat": 1.3032869,
+    "minlon": 103.8304669,
+    "maxlat": 1.3038595,
+    "maxlon": 103.8308472
+  },
+  "nodes": [
+    74368117,
+    7882579820,
+    5134004764,
+    5280663013
+  ],
+  "geometry": [
+    { "lat": 1.3038595, "lon": 103.8308472 },
+    { "lat": 1.3037279, "lon": 103.8307661 },
+    { "lat": 1.3035240, "lon": 103.8306528 },
+    { "lat": 1.3032869, "lon": 103.8304669 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 632772337,
+  "bounds": {
+    "minlat": 1.3057221,
+    "minlon": 103.8336841,
+    "maxlat": 1.3059993,
+    "maxlon": 103.8336981
+  },
+  "nodes": [
+    1729373885,
+    512060926,
+    1729373884,
+    803080343
+  ],
+  "geometry": [
+    { "lat": 1.3059993, "lon": 103.8336981 },
+    { "lat": 1.3058574, "lon": 103.8336841 },
+    { "lat": 1.3058072, "lon": 103.8336860 },
+    { "lat": 1.3057221, "lon": 103.8336911 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Nutmeg Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 632799112,
+  "bounds": {
+    "minlat": 1.3052187,
+    "minlon": 103.8336911,
+    "maxlat": 1.3057221,
+    "maxlon": 103.8338777
+  },
+  "nodes": [
+    803080343,
+    14087152824,
+    1729373882,
+    512060927,
+    6728713174,
+    803080574
+  ],
+  "geometry": [
+    { "lat": 1.3057221, "lon": 103.8336911 },
+    { "lat": 1.3057166, "lon": 103.8336922 },
+    { "lat": 1.3056189, "lon": 103.8337116 },
+    { "lat": 1.3052857, "lon": 103.8338242 },
+    { "lat": 1.3052429, "lon": 103.8338584 },
+    { "lat": 1.3052187, "lon": 103.8338777 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Nutmeg Road",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 632807721,
+  "bounds": {
+    "minlat": 1.3047262,
+    "minlon": 103.8338777,
+    "maxlat": 1.3052187,
+    "maxlon": 103.8343835
+  },
+  "nodes": [
+    803080574,
+    803080344
+  ],
+  "geometry": [
+    { "lat": 1.3052187, "lon": 103.8338777 },
+    { "lat": 1.3047262, "lon": 103.8343835 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Nutmeg Road",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 632807722,
+  "bounds": {
+    "minlat": 1.3043502,
+    "minlon": 103.8346158,
+    "maxlat": 1.3044659,
+    "maxlon": 103.8347013
+  },
+  "nodes": [
+    512060928,
+    7145086388,
+    1275475145
+  ],
+  "geometry": [
+    { "lat": 1.3044659, "lon": 103.8346158 },
+    { "lat": 1.3044378, "lon": 103.8346491 },
+    { "lat": 1.3043502, "lon": 103.8347013 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Nutmeg Road",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt",
+    "turn:lanes": "left;through"
+  }
+},
+{
+  "type": "way",
+  "id": 633179715,
+  "bounds": {
+    "minlat": 1.3044875,
+    "minlon": 103.8295508,
+    "maxlat": 1.3045292,
+    "maxlon": 103.8296710
+  },
+  "nodes": [
+    1704227665,
+    4748933075
+  ],
+  "geometry": [
+    { "lat": 1.3044875, "lon": 103.8296710 },
+    { "lat": 1.3045292, "lon": 103.8295508 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Fr 07:30-09:30,17:00-20:00)",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 633179716,
+  "bounds": {
+    "minlat": 1.3041993,
+    "minlon": 103.8301436,
+    "maxlat": 1.3042724,
+    "maxlon": 103.8302992
+  },
+  "nodes": [
+    4738815439,
+    74371529
+  ],
+  "geometry": [
+    { "lat": 1.3041993, "lon": 103.8302992 },
+    { "lat": 1.3042724, "lon": 103.8301436 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 633179717,
+  "bounds": {
+    "minlat": 1.3039560,
+    "minlon": 103.8302992,
+    "maxlat": 1.3041993,
+    "maxlon": 103.8306784
+  },
+  "nodes": [
+    246499997,
+    6214427590,
+    4738815439
+  ],
+  "geometry": [
+    { "lat": 1.3039560, "lon": 103.8306784 },
+    { "lat": 1.3040179, "lon": 103.8305970 },
+    { "lat": 1.3041993, "lon": 103.8302992 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 633205392,
+  "bounds": {
+    "minlat": 1.3061951,
+    "minlon": 103.8326052,
+    "maxlat": 1.3069058,
+    "maxlon": 103.8329194
+  },
+  "nodes": [
+    3145146585,
+    6802724183
+  ],
+  "geometry": [
+    { "lat": 1.3069058, "lon": 103.8329194 },
+    { "lat": 1.3061951, "lon": 103.8326052 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 633205393,
+  "bounds": {
+    "minlat": 1.3057342,
+    "minlon": 103.8323845,
+    "maxlat": 1.3057920,
+    "maxlon": 103.8324142
+  },
+  "nodes": [
+    4299450589,
+    60662423
+  ],
+  "geometry": [
+    { "lat": 1.3057920, "lon": 103.8324142 },
+    { "lat": 1.3057342, "lon": 103.8323845 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 633205396,
+  "bounds": {
+    "minlat": 1.3069058,
+    "minlon": 103.8329194,
+    "maxlat": 1.3070340,
+    "maxlon": 103.8329732
+  },
+  "nodes": [
+    4738816446,
+    3145146585
+  ],
+  "geometry": [
+    { "lat": 1.3070340, "lon": 103.8329732 },
+    { "lat": 1.3069058, "lon": 103.8329194 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 633213594,
+  "bounds": {
+    "minlat": 1.3045587,
+    "minlon": 103.8292685,
+    "maxlat": 1.3046076,
+    "maxlon": 103.8294563
+  },
+  "nodes": [
+    4748933076,
+    521073712,
+    5218379370
+  ],
+  "geometry": [
+    { "lat": 1.3045587, "lon": 103.8294563 },
+    { "lat": 1.3045835, "lon": 103.8293657 },
+    { "lat": 1.3046076, "lon": 103.8292685 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Fr 07:30-09:30,17:00-20:00)",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 633216605,
+  "bounds": {
+    "minlat": 1.3039729,
+    "minlon": 103.8332644,
+    "maxlat": 1.3042467,
+    "maxlon": 103.8337941
+  },
+  "nodes": [
+    518475232,
+    4745883835
+  ],
+  "geometry": [
+    { "lat": 1.3042467, "lon": 103.8332644 },
+    { "lat": 1.3039729, "lon": 103.8337941 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "horse": "designated",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "toll": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 633221172,
+  "bounds": {
+    "minlat": 1.3056286,
+    "minlon": 103.8306181,
+    "maxlat": 1.3057207,
+    "maxlon": 103.8308001
+  },
+  "nodes": [
+    473019059,
+    6817454861
+  ],
+  "geometry": [
+    { "lat": 1.3057207, "lon": 103.8306181 },
+    { "lat": 1.3056286, "lon": 103.8308001 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 633807227,
+  "bounds": {
+    "minlat": 1.3018158,
+    "minlon": 103.8296093,
+    "maxlat": 1.3027666,
+    "maxlon": 103.8301489
+  },
+  "nodes": [
+    4738797704,
+    9182217995,
+    74375788,
+    1811643851
+  ],
+  "geometry": [
+    { "lat": 1.3027666, "lon": 103.8301489 },
+    { "lat": 1.3026542, "lon": 103.8300856 },
+    { "lat": 1.3019737, "lon": 103.8297013 },
+    { "lat": 1.3018158, "lon": 103.8296093 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 635470445,
+  "bounds": {
+    "minlat": 1.3032199,
+    "minlon": 103.8316434,
+    "maxlat": 1.3033340,
+    "maxlon": 103.8317984
+  },
+  "nodes": [
+    2580986085,
+    6332368485
+  ],
+  "geometry": [
+    { "lat": 1.3032199, "lon": 103.8317984 },
+    { "lat": 1.3033340, "lon": 103.8316434 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 638285872,
+  "bounds": {
+    "minlat": 1.3022697,
+    "minlon": 103.8328781,
+    "maxlat": 1.3028378,
+    "maxlon": 103.8334116
+  },
+  "nodes": [
+    4737129684,
+    7889246930,
+    74373603
+  ],
+  "geometry": [
+    { "lat": 1.3028378, "lon": 103.8334116 },
+    { "lat": 1.3023279, "lon": 103.8329326 },
+    { "lat": 1.3022697, "lon": 103.8328781 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "right|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 640173214,
+  "bounds": {
+    "minlat": 1.3030691,
+    "minlon": 103.8333349,
+    "maxlat": 1.3031747,
+    "maxlon": 103.8334575
+  },
+  "nodes": [
+    4739081597,
+    6977490688
+  ],
+  "geometry": [
+    { "lat": 1.3030691, "lon": 103.8334575 },
+    { "lat": 1.3031747, "lon": 103.8333349 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 640173215,
+  "bounds": {
+    "minlat": 1.3028952,
+    "minlon": 103.8334575,
+    "maxlat": 1.3030691,
+    "maxlon": 103.8336401
+  },
+  "nodes": [
+    4739081597,
+    5278609752,
+    243235394
+  ],
+  "geometry": [
+    { "lat": 1.3030691, "lon": 103.8334575 },
+    { "lat": 1.3029821, "lon": 103.8335488 },
+    { "lat": 1.3028952, "lon": 103.8336401 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 640266153,
+  "bounds": {
+    "minlat": 1.3029446,
+    "minlon": 103.8321285,
+    "maxlat": 1.3032860,
+    "maxlon": 103.8324177
+  },
+  "nodes": [
+    243235412,
+    7889246935,
+    6364137833
+  ],
+  "geometry": [
+    { "lat": 1.3029446, "lon": 103.8321285 },
+    { "lat": 1.3030357, "lon": 103.8322057 },
+    { "lat": 1.3032860, "lon": 103.8324177 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "through"
+  }
+},
+{
+  "type": "way",
+  "id": 641059897,
+  "bounds": {
+    "minlat": 1.3036770,
+    "minlon": 103.8343779,
+    "maxlat": 1.3037273,
+    "maxlon": 103.8344040
+  },
+  "nodes": [
+    4299719004,
+    512060930
+  ],
+  "geometry": [
+    { "lat": 1.3037273, "lon": 103.8344040 },
+    { "lat": 1.3036770, "lon": 103.8343779 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 643406604,
+  "bounds": {
+    "minlat": 1.3068187,
+    "minlon": 103.8311716,
+    "maxlat": 1.3070953,
+    "maxlon": 103.8313066
+  },
+  "nodes": [
+    247749636,
+    12170959413,
+    7170940589
+  ],
+  "geometry": [
+    { "lat": 1.3068187, "lon": 103.8311716 },
+    { "lat": 1.3070560, "lon": 103.8312874 },
+    { "lat": 1.3070953, "lon": 103.8313066 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through",
+    "turn:lanes:forward": "left;through"
+  }
+},
+{
+  "type": "way",
+  "id": 643406605,
+  "bounds": {
+    "minlat": 1.3067994,
+    "minlon": 103.8311618,
+    "maxlat": 1.3068187,
+    "maxlon": 103.8311716
+  },
+  "nodes": [
+    3621267208,
+    247749636
+  ],
+  "geometry": [
+    { "lat": 1.3067994, "lon": 103.8311618 },
+    { "lat": 1.3068187, "lon": 103.8311716 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 643406606,
+  "bounds": {
+    "minlat": 1.3064616,
+    "minlon": 103.8310001,
+    "maxlat": 1.3065596,
+    "maxlon": 103.8310471
+  },
+  "nodes": [
+    247749637,
+    13437473731
+  ],
+  "geometry": [
+    { "lat": 1.3064616, "lon": 103.8310001 },
+    { "lat": 1.3065596, "lon": 103.8310471 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through",
+    "turn:lanes:forward": "through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 643891753,
+  "bounds": {
+    "minlat": 1.3071503,
+    "minlon": 103.8310907,
+    "maxlat": 1.3072628,
+    "maxlon": 103.8313325
+  },
+  "nodes": [
+    5173235004,
+    247749628
+  ],
+  "geometry": [
+    { "lat": 1.3072628, "lon": 103.8310907 },
+    { "lat": 1.3071503, "lon": 103.8313325 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "50",
+    "name": "Claymore Road",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt",
+    "turn:lanes": "right"
+  }
+},
+{
+  "type": "way",
+  "id": 646314576,
+  "bounds": {
+    "minlat": 1.3071503,
+    "minlon": 103.8313325,
+    "maxlat": 1.3071942,
+    "maxlon": 103.8313528
+  },
+  "nodes": [
+    247749628,
+    1275466734
+  ],
+  "geometry": [
+    { "lat": 1.3071503, "lon": 103.8313325 },
+    { "lat": 1.3071942, "lon": 103.8313528 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes:backward": "none|right"
+  }
+},
+{
+  "type": "way",
+  "id": 646655438,
+  "bounds": {
+    "minlat": 1.3071942,
+    "minlon": 103.8313528,
+    "maxlat": 1.3073818,
+    "maxlon": 103.8314376
+  },
+  "nodes": [
+    1275466734,
+    5173235001
+  ],
+  "geometry": [
+    { "lat": 1.3071942, "lon": 103.8313528 },
+    { "lat": 1.3073818, "lon": 103.8314376 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes:backward": "none|right"
+  }
+},
+{
+  "type": "way",
+  "id": 651057196,
+  "bounds": {
+    "minlat": 1.3016338,
+    "minlon": 103.8328781,
+    "maxlat": 1.3022697,
+    "maxlon": 103.8335171
+  },
+  "nodes": [
+    5282787209,
+    5278609747,
+    74373603
+  ],
+  "geometry": [
+    { "lat": 1.3016338, "lon": 103.8335171 },
+    { "lat": 1.3021969, "lon": 103.8329462 },
+    { "lat": 1.3022697, "lon": 103.8328781 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 651057197,
+  "bounds": {
+    "minlat": 1.3022697,
+    "minlon": 103.8321743,
+    "maxlat": 1.3029020,
+    "maxlon": 103.8328781
+  },
+  "nodes": [
+    74373603,
+    7889246933,
+    6348696981
+  ],
+  "geometry": [
+    { "lat": 1.3022697, "lon": 103.8328781 },
+    { "lat": 1.3028788, "lon": 103.8322002 },
+    { "lat": 1.3029020, "lon": 103.8321743 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|through|through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 651890712,
+  "bounds": {
+    "minlat": 1.3061752,
+    "minlon": 103.8323934,
+    "maxlat": 1.3064109,
+    "maxlon": 103.8324997
+  },
+  "nodes": [
+    246494195,
+    246494200
+  ],
+  "geometry": [
+    { "lat": 1.3061752, "lon": 103.8323934 },
+    { "lat": 1.3064109, "lon": 103.8324997 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 651890713,
+  "bounds": {
+    "minlat": 1.3059651,
+    "minlon": 103.8322967,
+    "maxlat": 1.3061752,
+    "maxlon": 103.8323934
+  },
+  "nodes": [
+    6112480676,
+    246494195
+  ],
+  "geometry": [
+    { "lat": 1.3059651, "lon": 103.8322967 },
+    { "lat": 1.3061752, "lon": 103.8323934 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 651890714,
+  "bounds": {
+    "minlat": 1.3054208,
+    "minlon": 103.8319530,
+    "maxlat": 1.3059651,
+    "maxlon": 103.8322967
+  },
+  "nodes": [
+    246494212,
+    7786283835,
+    1729358966,
+    6112480676
+  ],
+  "geometry": [
+    { "lat": 1.3054208, "lon": 103.8319530 },
+    { "lat": 1.3055388, "lon": 103.8320557 },
+    { "lat": 1.3057064, "lon": 103.8321733 },
+    { "lat": 1.3059651, "lon": 103.8322967 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "4.5",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 651966584,
+  "bounds": {
+    "minlat": 1.3048985,
+    "minlon": 103.8301704,
+    "maxlat": 1.3050246,
+    "maxlon": 103.8302334
+  },
+  "nodes": [
+    1729345535,
+    6990553572
+  ],
+  "geometry": [
+    { "lat": 1.3050246, "lon": 103.8302334 },
+    { "lat": 1.3048985, "lon": 103.8301704 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 651966585,
+  "bounds": {
+    "minlat": 1.3051801,
+    "minlon": 103.8303186,
+    "maxlat": 1.3053893,
+    "maxlon": 103.8304353
+  },
+  "nodes": [
+    6113030541,
+    6113030542
+  ],
+  "geometry": [
+    { "lat": 1.3053893, "lon": 103.8304353 },
+    { "lat": 1.3051801, "lon": 103.8303186 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 651966586,
+  "bounds": {
+    "minlat": 1.3050246,
+    "minlon": 103.8302334,
+    "maxlat": 1.3051801,
+    "maxlon": 103.8303186
+  },
+  "nodes": [
+    6113030542,
+    4748443068,
+    1729345535
+  ],
+  "geometry": [
+    { "lat": 1.3051801, "lon": 103.8303186 },
+    { "lat": 1.3050685, "lon": 103.8302581 },
+    { "lat": 1.3050246, "lon": 103.8302334 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 652541632,
+  "bounds": {
+    "minlat": 1.3031475,
+    "minlon": 103.8302435,
+    "maxlat": 1.3033802,
+    "maxlon": 103.8303763
+  },
+  "nodes": [
+    6117336598,
+    4738815435
+  ],
+  "geometry": [
+    { "lat": 1.3031475, "lon": 103.8302435 },
+    { "lat": 1.3033802, "lon": 103.8303763 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 654202690,
+  "bounds": {
+    "minlat": 1.3042467,
+    "minlon": 103.8329914,
+    "maxlat": 1.3043877,
+    "maxlon": 103.8332644
+  },
+  "nodes": [
+    6130389367,
+    518475232
+  ],
+  "geometry": [
+    { "lat": 1.3043877, "lon": 103.8329914 },
+    { "lat": 1.3042467, "lon": 103.8332644 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "check_date:surface": "2025-12-17",
+    "foot": "no",
+    "highway": "primary",
+    "horse": "designated",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 661346671,
+  "bounds": {
+    "minlat": 1.3057207,
+    "minlon": 103.8302704,
+    "maxlat": 1.3059088,
+    "maxlon": 103.8306181
+  },
+  "nodes": [
+    4748500346,
+    462263980,
+    473019059
+  ],
+  "geometry": [
+    { "lat": 1.3059088, "lon": 103.8302704 },
+    { "lat": 1.3057956, "lon": 103.8304767 },
+    { "lat": 1.3057207, "lon": 103.8306181 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 669653218,
+  "bounds": {
+    "minlat": 1.3036770,
+    "minlon": 103.8341395,
+    "maxlat": 1.3037979,
+    "maxlon": 103.8343779
+  },
+  "nodes": [
+    6271087694,
+    7152878400,
+    7152878394,
+    512060930
+  ],
+  "geometry": [
+    { "lat": 1.3037979, "lon": 103.8341395 },
+    { "lat": 1.3037465, "lon": 103.8342408 },
+    { "lat": 1.3036921, "lon": 103.8343481 },
+    { "lat": 1.3036770, "lon": 103.8343779 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 674334043,
+  "bounds": {
+    "minlat": 1.3038535,
+    "minlon": 103.8344749,
+    "maxlat": 1.3041390,
+    "maxlon": 103.8346382
+  },
+  "nodes": [
+    6315214414,
+    6315214415
+  ],
+  "geometry": [
+    { "lat": 1.3041390, "lon": 103.8346382 },
+    { "lat": 1.3038535, "lon": 103.8344749 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 674334044,
+  "bounds": {
+    "minlat": 1.3041390,
+    "minlon": 103.8346382,
+    "maxlat": 1.3042813,
+    "maxlon": 103.8346921
+  },
+  "nodes": [
+    7152878392,
+    512060929,
+    6315214414
+  ],
+  "geometry": [
+    { "lat": 1.3042813, "lon": 103.8346921 },
+    { "lat": 1.3042360, "lon": 103.8346765 },
+    { "lat": 1.3041390, "lon": 103.8346382 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 678046889,
+  "bounds": {
+    "minlat": 1.3033778,
+    "minlon": 103.8325603,
+    "maxlat": 1.3035829,
+    "maxlon": 103.8327553
+  },
+  "nodes": [
+    7087426818,
+    8685402393,
+    8685402391,
+    6348696980,
+    6380241025
+  ],
+  "geometry": [
+    { "lat": 1.3035829, "lon": 103.8327553 },
+    { "lat": 1.3035709, "lon": 103.8327350 },
+    { "lat": 1.3035574, "lon": 103.8327169 },
+    { "lat": 1.3035253, "lon": 103.8326876 },
+    { "lat": 1.3033778, "lon": 103.8325603 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 678046890,
+  "bounds": {
+    "minlat": 1.3035970,
+    "minlon": 103.8326957,
+    "maxlat": 1.3037102,
+    "maxlon": 103.8328452
+  },
+  "nodes": [
+    5143807219,
+    7147899993,
+    7147899992,
+    7147899991,
+    6348696982,
+    7147899990,
+    6348696983,
+    6348696984,
+    6348697085
+  ],
+  "geometry": [
+    { "lat": 1.3035970, "lon": 103.8327148 },
+    { "lat": 1.3036322, "lon": 103.8326984 },
+    { "lat": 1.3036523, "lon": 103.8326957 },
+    { "lat": 1.3036764, "lon": 103.8327038 },
+    { "lat": 1.3036874, "lon": 103.8327155 },
+    { "lat": 1.3037039, "lon": 103.8327339 },
+    { "lat": 1.3037102, "lon": 103.8327651 },
+    { "lat": 1.3037035, "lon": 103.8328000 },
+    { "lat": 1.3036761, "lon": 103.8328452 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "oneway": "yes",
+    "turn:lanes": "through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 678046891,
+  "bounds": {
+    "minlat": 1.3035930,
+    "minlon": 103.8327148,
+    "maxlat": 1.3036036,
+    "maxlon": 103.8328015
+  },
+  "nodes": [
+    5143807219,
+    8685402387,
+    8685402388,
+    5143807217
+  ],
+  "geometry": [
+    { "lat": 1.3035970, "lon": 103.8327148 },
+    { "lat": 1.3036036, "lon": 103.8327479 },
+    { "lat": 1.3036030, "lon": 103.8327761 },
+    { "lat": 1.3035930, "lon": 103.8328015 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 678046892,
+  "bounds": {
+    "minlat": 1.3035656,
+    "minlon": 103.8328015,
+    "maxlat": 1.3035930,
+    "maxlon": 103.8328695
+  },
+  "nodes": [
+    1951506438,
+    5143807217
+  ],
+  "geometry": [
+    { "lat": 1.3035656, "lon": 103.8328695 },
+    { "lat": 1.3035930, "lon": 103.8328015 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 679651764,
+  "bounds": {
+    "minlat": 1.3029020,
+    "minlon": 103.8321743,
+    "maxlat": 1.3033317,
+    "maxlon": 103.8325229
+  },
+  "nodes": [
+    6364137830,
+    7889246934,
+    6348696981
+  ],
+  "geometry": [
+    { "lat": 1.3033317, "lon": 103.8325229 },
+    { "lat": 1.3029959, "lon": 103.8322505 },
+    { "lat": 1.3029020, "lon": 103.8321743 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 679651765,
+  "bounds": {
+    "minlat": 1.3033418,
+    "minlon": 103.8324650,
+    "maxlat": 1.3034122,
+    "maxlon": 103.8325277
+  },
+  "nodes": [
+    6364137828,
+    2580986090
+  ],
+  "geometry": [
+    { "lat": 1.3033418, "lon": 103.8324650 },
+    { "lat": 1.3034122, "lon": 103.8325277 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes": "through"
+  }
+},
+{
+  "type": "way",
+  "id": 679651769,
+  "bounds": {
+    "minlat": 1.3032860,
+    "minlon": 103.8324177,
+    "maxlat": 1.3033104,
+    "maxlon": 103.8324383
+  },
+  "nodes": [
+    6364137833,
+    8685402394
+  ],
+  "geometry": [
+    { "lat": 1.3032860, "lon": 103.8324177 },
+    { "lat": 1.3033104, "lon": 103.8324383 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 681530931,
+  "bounds": {
+    "minlat": 1.3029020,
+    "minlon": 103.8321285,
+    "maxlat": 1.3029446,
+    "maxlon": 103.8321743
+  },
+  "nodes": [
+    6348696981,
+    243235412
+  ],
+  "geometry": [
+    { "lat": 1.3029020, "lon": 103.8321743 },
+    { "lat": 1.3029446, "lon": 103.8321285 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 683035827,
+  "bounds": {
+    "minlat": 1.3041628,
+    "minlon": 103.8348886,
+    "maxlat": 1.3042822,
+    "maxlon": 103.8355540
+  },
+  "nodes": [
+    13468061693,
+    6408211752,
+    6408211751,
+    512061948,
+    6408211750,
+    1275475144,
+    6408211749,
+    7148017800
+  ],
+  "geometry": [
+    { "lat": 1.3042822, "lon": 103.8348886 },
+    { "lat": 1.3041960, "lon": 103.8351707 },
+    { "lat": 1.3041745, "lon": 103.8352512 },
+    { "lat": 1.3041628, "lon": 103.8353148 },
+    { "lat": 1.3041759, "lon": 103.8354228 },
+    { "lat": 1.3042097, "lon": 103.8355045 },
+    { "lat": 1.3042255, "lon": 103.8355308 },
+    { "lat": 1.3042442, "lon": 103.8355540 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 684059275,
+  "bounds": {
+    "minlat": 1.3041410,
+    "minlon": 103.8348752,
+    "maxlat": 1.3042493,
+    "maxlon": 103.8352123
+  },
+  "nodes": [
+    6408211745,
+    6408211760,
+    6408211746
+  ],
+  "geometry": [
+    { "lat": 1.3041410, "lon": 103.8352123 },
+    { "lat": 1.3041651, "lon": 103.8351104 },
+    { "lat": 1.3042493, "lon": 103.8348752 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "turn:lanes": "none|right"
+  }
+},
+{
+  "type": "way",
+  "id": 684059277,
+  "bounds": {
+    "minlat": 1.3042493,
+    "minlon": 103.8347007,
+    "maxlat": 1.3043109,
+    "maxlon": 103.8348752
+  },
+  "nodes": [
+    6408211746,
+    6408211761,
+    7886691855,
+    6408211748
+  ],
+  "geometry": [
+    { "lat": 1.3042493, "lon": 103.8348752 },
+    { "lat": 1.3042619, "lon": 103.8348415 },
+    { "lat": 1.3042995, "lon": 103.8347331 },
+    { "lat": 1.3043109, "lon": 103.8347007 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "turn:lanes": "left|right"
+  }
+},
+{
+  "type": "way",
+  "id": 684059284,
+  "bounds": {
+    "minlat": 1.3042822,
+    "minlon": 103.8348503,
+    "maxlat": 1.3042982,
+    "maxlon": 103.8348886
+  },
+  "nodes": [
+    6408211747,
+    13468061693
+  ],
+  "geometry": [
+    { "lat": 1.3042982, "lon": 103.8348503 },
+    { "lat": 1.3042822, "lon": 103.8348886 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 724885261,
+  "bounds": {
+    "minlat": 1.3044295,
+    "minlon": 103.8310959,
+    "maxlat": 1.3047791,
+    "maxlon": 103.8313982
+  },
+  "nodes": [
+    5134004765,
+    5134004760,
+    13296333968,
+    1729345517
+  ],
+  "geometry": [
+    { "lat": 1.3044295, "lon": 103.8310959 },
+    { "lat": 1.3046057, "lon": 103.8312483 },
+    { "lat": 1.3047469, "lon": 103.8313704 },
+    { "lat": 1.3047791, "lon": 103.8313982 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 725436634,
+  "bounds": {
+    "minlat": 1.3059591,
+    "minlon": 103.8324939,
+    "maxlat": 1.3061951,
+    "maxlon": 103.8326052
+  },
+  "nodes": [
+    6802724183,
+    6803009628
+  ],
+  "geometry": [
+    { "lat": 1.3061951, "lon": 103.8326052 },
+    { "lat": 1.3059591, "lon": 103.8324939 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 725463912,
+  "bounds": {
+    "minlat": 1.3057920,
+    "minlon": 103.8324142,
+    "maxlat": 1.3059591,
+    "maxlon": 103.8324939
+  },
+  "nodes": [
+    6803009628,
+    4299450589
+  ],
+  "geometry": [
+    { "lat": 1.3059591, "lon": 103.8324939 },
+    { "lat": 1.3057920, "lon": 103.8324142 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 726943643,
+  "bounds": {
+    "minlat": 1.3054851,
+    "minlon": 103.8309188,
+    "maxlat": 1.3055705,
+    "maxlon": 103.8310837
+  },
+  "nodes": [
+    1278204303,
+    6812845689
+  ],
+  "geometry": [
+    { "lat": 1.3055705, "lon": 103.8309188 },
+    { "lat": 1.3054851, "lon": 103.8310837 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "6",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|none|none|right"
+  }
+},
+{
+  "type": "way",
+  "id": 726943644,
+  "bounds": {
+    "minlat": 1.3060961,
+    "minlon": 103.8298776,
+    "maxlat": 1.3061146,
+    "maxlon": 103.8299134
+  },
+  "nodes": [
+    6330272163,
+    7745803840,
+    6330272156
+  ],
+  "geometry": [
+    { "lat": 1.3061146, "lon": 103.8298776 },
+    { "lat": 1.3061021, "lon": 103.8299021 },
+    { "lat": 1.3060961, "lon": 103.8299134 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 727478652,
+  "bounds": {
+    "minlat": 1.3032537,
+    "minlon": 103.8347183,
+    "maxlat": 1.3034936,
+    "maxlon": 103.8351571
+  },
+  "nodes": [
+    6569677249,
+    4745885042
+  ],
+  "geometry": [
+    { "lat": 1.3034936, "lon": 103.8347183 },
+    { "lat": 1.3032537, "lon": 103.8351571 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "check_date:surface": "2025-12-17",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 727478653,
+  "bounds": {
+    "minlat": 1.3035484,
+    "minlon": 103.8343779,
+    "maxlat": 1.3036770,
+    "maxlon": 103.8346182
+  },
+  "nodes": [
+    512060930,
+    6817454860
+  ],
+  "geometry": [
+    { "lat": 1.3036770, "lon": 103.8343779 },
+    { "lat": 1.3035484, "lon": 103.8346182 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 727478654,
+  "bounds": {
+    "minlat": 1.3055705,
+    "minlon": 103.8308001,
+    "maxlat": 1.3056286,
+    "maxlon": 103.8309188
+  },
+  "nodes": [
+    6817454861,
+    1278204303
+  ],
+  "geometry": [
+    { "lat": 1.3056286, "lon": 103.8308001 },
+    { "lat": 1.3055705, "lon": 103.8309188 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "6",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 743182921,
+  "bounds": {
+    "minlat": 1.3024633,
+    "minlon": 103.8339445,
+    "maxlat": 1.3026027,
+    "maxlon": 103.8340895
+  },
+  "nodes": [
+    6956502458,
+    6956502455
+  ],
+  "geometry": [
+    { "lat": 1.3024633, "lon": 103.8340895 },
+    { "lat": 1.3026027, "lon": 103.8339445 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through",
+    "turn:lanes:forward": "left|left;through"
+  }
+},
+{
+  "type": "way",
+  "id": 743182922,
+  "bounds": {
+    "minlat": 1.3026027,
+    "minlon": 103.8336401,
+    "maxlat": 1.3028952,
+    "maxlon": 103.8339445
+  },
+  "nodes": [
+    6956502455,
+    243235394
+  ],
+  "geometry": [
+    { "lat": 1.3026027, "lon": 103.8339445 },
+    { "lat": 1.3028952, "lon": 103.8336401 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through",
+    "turn:lanes:forward": "left|left;through"
+  }
+},
+{
+  "type": "way",
+  "id": 743183000,
+  "bounds": {
+    "minlat": 1.3019051,
+    "minlon": 103.8340895,
+    "maxlat": 1.3024633,
+    "maxlon": 103.8347508
+  },
+  "nodes": [
+    243235381,
+    4737129683,
+    6956502458
+  ],
+  "geometry": [
+    { "lat": 1.3019051, "lon": 103.8347508 },
+    { "lat": 1.3023256, "lon": 103.8342482 },
+    { "lat": 1.3024633, "lon": 103.8340895 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 744814552,
+  "bounds": {
+    "minlat": 1.3020603,
+    "minlon": 103.8296322,
+    "maxlat": 1.3027815,
+    "maxlon": 103.8300280
+  },
+  "nodes": [
+    246499981,
+    12022191476,
+    5233744037,
+    4738797703
+  ],
+  "geometry": [
+    { "lat": 1.3020603, "lon": 103.8296322 },
+    { "lat": 1.3023233, "lon": 103.8297766 },
+    { "lat": 1.3027225, "lon": 103.8299957 },
+    { "lat": 1.3027815, "lon": 103.8300280 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "no",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 745399717,
+  "bounds": {
+    "minlat": 1.3033999,
+    "minlon": 103.8328695,
+    "maxlat": 1.3035656,
+    "maxlon": 103.8330679
+  },
+  "nodes": [
+    6977490687,
+    1951506438
+  ],
+  "geometry": [
+    { "lat": 1.3033999, "lon": 103.8330679 },
+    { "lat": 1.3035656, "lon": 103.8328695 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 745399718,
+  "bounds": {
+    "minlat": 1.3031747,
+    "minlon": 103.8331643,
+    "maxlat": 1.3033186,
+    "maxlon": 103.8333349
+  },
+  "nodes": [
+    6977490688,
+    13855463439
+  ],
+  "geometry": [
+    { "lat": 1.3031747, "lon": 103.8333349 },
+    { "lat": 1.3033186, "lon": 103.8331643 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through;right",
+    "turn:lanes:forward": "left;through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 747084883,
+  "bounds": {
+    "minlat": 1.3046033,
+    "minlon": 103.8300561,
+    "maxlat": 1.3047172,
+    "maxlon": 103.8300795
+  },
+  "nodes": [
+    5282885358,
+    1729345496
+  ],
+  "geometry": [
+    { "lat": 1.3046033, "lon": 103.8300561 },
+    { "lat": 1.3047172, "lon": 103.8300795 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 747084884,
+  "bounds": {
+    "minlat": 1.3047172,
+    "minlon": 103.8300795,
+    "maxlat": 1.3048985,
+    "maxlon": 103.8301704
+  },
+  "nodes": [
+    6990553572,
+    6993334449,
+    1729345496
+  ],
+  "geometry": [
+    { "lat": 1.3048985, "lon": 103.8301704 },
+    { "lat": 1.3047593, "lon": 103.8300996 },
+    { "lat": 1.3047172, "lon": 103.8300795 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 754145076,
+  "bounds": {
+    "minlat": 1.3033340,
+    "minlon": 103.8314278,
+    "maxlat": 1.3034720,
+    "maxlon": 103.8316434
+  },
+  "nodes": [
+    6332368485,
+    74371533
+  ],
+  "geometry": [
+    { "lat": 1.3033340, "lon": 103.8316434 },
+    { "lat": 1.3034720, "lon": 103.8314278 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Boulevard",
+    "name:en": "Orchard Boulevard",
+    "name:zh-Hans": "乌节路林荫道",
+    "name:zh-Hant": "烏節路林蔭道",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 758620769,
+  "bounds": {
+    "minlat": 1.3043109,
+    "minlon": 103.8347007,
+    "maxlat": 1.3043502,
+    "maxlon": 103.8347013
+  },
+  "nodes": [
+    1275475145,
+    6408211748
+  ],
+  "geometry": [
+    { "lat": 1.3043502, "lon": 103.8347013 },
+    { "lat": 1.3043109, "lon": 103.8347007 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 758849770,
+  "bounds": {
+    "minlat": 1.3033317,
+    "minlon": 103.8325229,
+    "maxlat": 1.3033778,
+    "maxlon": 103.8325603
+  },
+  "nodes": [
+    6380241025,
+    6364137830
+  ],
+  "geometry": [
+    { "lat": 1.3033778, "lon": 103.8325603 },
+    { "lat": 1.3033317, "lon": 103.8325229 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 758850214,
+  "bounds": {
+    "minlat": 1.3035829,
+    "minlon": 103.8327553,
+    "maxlat": 1.3035930,
+    "maxlon": 103.8328015
+  },
+  "nodes": [
+    5143807217,
+    8685402389,
+    7087426818
+  ],
+  "geometry": [
+    { "lat": 1.3035930, "lon": 103.8328015 },
+    { "lat": 1.3035907, "lon": 103.8327779 },
+    { "lat": 1.3035829, "lon": 103.8327553 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 758850215,
+  "bounds": {
+    "minlat": 1.3035829,
+    "minlon": 103.8327148,
+    "maxlat": 1.3035970,
+    "maxlon": 103.8327553
+  },
+  "nodes": [
+    7087426818,
+    8685402392,
+    5143807219
+  ],
+  "geometry": [
+    { "lat": 1.3035829, "lon": 103.8327553 },
+    { "lat": 1.3035869, "lon": 103.8327343 },
+    { "lat": 1.3035970, "lon": 103.8327148 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 764905725,
+  "bounds": {
+    "minlat": 1.3044659,
+    "minlon": 103.8343835,
+    "maxlat": 1.3047262,
+    "maxlon": 103.8346158
+  },
+  "nodes": [
+    803080344,
+    512060928
+  ],
+  "geometry": [
+    { "lat": 1.3047262, "lon": 103.8343835 },
+    { "lat": 1.3044659, "lon": 103.8346158 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Nutmeg Road",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 765868798,
+  "bounds": {
+    "minlat": 1.3043218,
+    "minlon": 103.8346522,
+    "maxlat": 1.3043600,
+    "maxlon": 103.8346525
+  },
+  "nodes": [
+    7152878390,
+    7152878389
+  ],
+  "geometry": [
+    { "lat": 1.3043218, "lon": 103.8346522 },
+    { "lat": 1.3043600, "lon": 103.8346525 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 765868799,
+  "bounds": {
+    "minlat": 1.3043600,
+    "minlon": 103.8346158,
+    "maxlat": 1.3044659,
+    "maxlon": 103.8346525
+  },
+  "nodes": [
+    7152878389,
+    7152878391,
+    512060928
+  ],
+  "geometry": [
+    { "lat": 1.3043600, "lon": 103.8346525 },
+    { "lat": 1.3044267, "lon": 103.8346170 },
+    { "lat": 1.3044659, "lon": 103.8346158 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Nutmeg Road",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 765868800,
+  "bounds": {
+    "minlat": 1.3043502,
+    "minlon": 103.8346525,
+    "maxlat": 1.3043600,
+    "maxlon": 103.8347013
+  },
+  "nodes": [
+    7152878389,
+    1275475145
+  ],
+  "geometry": [
+    { "lat": 1.3043600, "lon": 103.8346525 },
+    { "lat": 1.3043502, "lon": 103.8347013 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 765868801,
+  "bounds": {
+    "minlat": 1.3043109,
+    "minlon": 103.8346522,
+    "maxlat": 1.3043218,
+    "maxlon": 103.8347007
+  },
+  "nodes": [
+    6408211748,
+    7152878390
+  ],
+  "geometry": [
+    { "lat": 1.3043109, "lon": 103.8347007 },
+    { "lat": 1.3043218, "lon": 103.8346522 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 765868802,
+  "bounds": {
+    "minlat": 1.3042813,
+    "minlon": 103.8346921,
+    "maxlat": 1.3043109,
+    "maxlon": 103.8347007
+  },
+  "nodes": [
+    6408211748,
+    7152878392
+  ],
+  "geometry": [
+    { "lat": 1.3043109, "lon": 103.8347007 },
+    { "lat": 1.3042813, "lon": 103.8346921 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 765868803,
+  "bounds": {
+    "minlat": 1.3041724,
+    "minlon": 103.8346040,
+    "maxlat": 1.3043218,
+    "maxlon": 103.8346522
+  },
+  "nodes": [
+    7152878395,
+    7152878393,
+    7152878388,
+    7886691638,
+    7152878390
+  ],
+  "geometry": [
+    { "lat": 1.3041724, "lon": 103.8346040 },
+    { "lat": 1.3042660, "lon": 103.8346457 },
+    { "lat": 1.3042837, "lon": 103.8346516 },
+    { "lat": 1.3043146, "lon": 103.8346521 },
+    { "lat": 1.3043218, "lon": 103.8346522 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 765868804,
+  "bounds": {
+    "minlat": 1.3036921,
+    "minlon": 103.8343481,
+    "maxlat": 1.3037489,
+    "maxlon": 103.8343780
+  },
+  "nodes": [
+    7152878394,
+    7152878396
+  ],
+  "geometry": [
+    { "lat": 1.3036921, "lon": 103.8343481 },
+    { "lat": 1.3037489, "lon": 103.8343780 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 765868805,
+  "bounds": {
+    "minlat": 1.3039206,
+    "minlon": 103.8344715,
+    "maxlat": 1.3041724,
+    "maxlon": 103.8346040
+  },
+  "nodes": [
+    7152878399,
+    7152878395
+  ],
+  "geometry": [
+    { "lat": 1.3039206, "lon": 103.8344715 },
+    { "lat": 1.3041724, "lon": 103.8346040 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 765868806,
+  "bounds": {
+    "minlat": 1.3037489,
+    "minlon": 103.8343780,
+    "maxlat": 1.3039206,
+    "maxlon": 103.8344715
+  },
+  "nodes": [
+    7152878396,
+    7152878397,
+    7152878398,
+    7152878399
+  ],
+  "geometry": [
+    { "lat": 1.3037489, "lon": 103.8343780 },
+    { "lat": 1.3037944, "lon": 103.8344028 },
+    { "lat": 1.3038699, "lon": 103.8344439 },
+    { "lat": 1.3039206, "lon": 103.8344715 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Mount Elizabeth",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 768027665,
+  "bounds": {
+    "minlat": 1.3070953,
+    "minlon": 103.8310568,
+    "maxlat": 1.3072091,
+    "maxlon": 103.8313066
+  },
+  "nodes": [
+    7170940589,
+    7170940588
+  ],
+  "geometry": [
+    { "lat": 1.3070953, "lon": 103.8313066 },
+    { "lat": 1.3072091, "lon": 103.8310568 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Claymore Road",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 768031916,
+  "bounds": {
+    "minlat": 1.3070953,
+    "minlon": 103.8313066,
+    "maxlat": 1.3071503,
+    "maxlon": 103.8313325
+  },
+  "nodes": [
+    7170940589,
+    247749628
+  ],
+  "geometry": [
+    { "lat": 1.3070953, "lon": 103.8313066 },
+    { "lat": 1.3071503, "lon": 103.8313325 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 780453160,
+  "bounds": {
+    "minlat": 1.3063345,
+    "minlon": 103.8317591,
+    "maxlat": 1.3065151,
+    "maxlon": 103.8321023
+  },
+  "nodes": [
+    1275309754,
+    7287715666
+  ],
+  "geometry": [
+    { "lat": 1.3065151, "lon": 103.8317591 },
+    { "lat": 1.3063345, "lon": 103.8321023 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes": "through"
+  }
+},
+{
+  "type": "way",
+  "id": 784973688,
+  "bounds": {
+    "minlat": 1.3035656,
+    "minlon": 103.8328452,
+    "maxlat": 1.3036761,
+    "maxlon": 103.8328841
+  },
+  "nodes": [
+    6348697085,
+    6348697086,
+    7147899989,
+    6348697087,
+    1951506438
+  ],
+  "geometry": [
+    { "lat": 1.3036761, "lon": 103.8328452 },
+    { "lat": 1.3036386, "lon": 103.8328768 },
+    { "lat": 1.3036128, "lon": 103.8328841 },
+    { "lat": 1.3035903, "lon": 103.8328801 },
+    { "lat": 1.3035656, "lon": 103.8328695 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "oneway": "yes",
+    "turn:lanes": "left|right"
+  }
+},
+{
+  "type": "way",
+  "id": 814997453,
+  "bounds": {
+    "minlat": 1.3060184,
+    "minlon": 103.8299134,
+    "maxlat": 1.3060961,
+    "maxlon": 103.8300615
+  },
+  "nodes": [
+    6330272156,
+    4748500344
+  ],
+  "geometry": [
+    { "lat": 1.3060961, "lon": 103.8299134 },
+    { "lat": 1.3060184, "lon": 103.8300615 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:bus": "1",
+    "lanes:bus:conditional": "1 @ (Mo-Sa 07:30-23:00)",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 814997454,
+  "bounds": {
+    "minlat": 1.3059088,
+    "minlon": 103.8301117,
+    "maxlat": 1.3059917,
+    "maxlon": 103.8302704
+  },
+  "nodes": [
+    6427627507,
+    6178101313,
+    4748500346
+  ],
+  "geometry": [
+    { "lat": 1.3059917, "lon": 103.8301117 },
+    { "lat": 1.3059744, "lon": 103.8301448 },
+    { "lat": 1.3059088, "lon": 103.8302704 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "5",
+    "maxspeed": "50",
+    "name": "Orchard Road",
+    "name:en": "Orchard Road",
+    "name:zh": "乌节路",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 827296053,
+  "bounds": {
+    "minlat": 1.3065151,
+    "minlon": 103.8316283,
+    "maxlat": 1.3065809,
+    "maxlon": 103.8317591
+  },
+  "nodes": [
+    2429759706,
+    1275309754
+  ],
+  "geometry": [
+    { "lat": 1.3065809, "lon": 103.8316283 },
+    { "lat": 1.3065151, "lon": 103.8317591 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left;through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 834182658,
+  "bounds": {
+    "minlat": 1.3028531,
+    "minlon": 103.8302017,
+    "maxlat": 1.3029974,
+    "maxlon": 103.8302861
+  },
+  "nodes": [
+    5280663015,
+    1889379336
+  ],
+  "geometry": [
+    { "lat": 1.3029974, "lon": 103.8302861 },
+    { "lat": 1.3028531, "lon": 103.8302017 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 834182659,
+  "bounds": {
+    "minlat": 1.3028036,
+    "minlon": 103.8301720,
+    "maxlat": 1.3028531,
+    "maxlon": 103.8302017
+  },
+  "nodes": [
+    1889379336,
+    4738797705
+  ],
+  "geometry": [
+    { "lat": 1.3028531, "lon": 103.8302017 },
+    { "lat": 1.3028036, "lon": 103.8301720 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "Paterson Road",
+    "name:en": "Paterson Road",
+    "name:zh": "巴德申路",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 844941345,
+  "bounds": {
+    "minlat": 1.3072314,
+    "minlon": 103.8330560,
+    "maxlat": 1.3078575,
+    "maxlon": 103.8333186
+  },
+  "nodes": [
+    3145146588,
+    4738816447
+  ],
+  "geometry": [
+    { "lat": 1.3078575, "lon": 103.8333186 },
+    { "lat": 1.3072314, "lon": 103.8330560 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Scotts Road",
+    "name:en": "Scotts Road",
+    "name:zh": "史各士路",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 847477564,
+  "bounds": {
+    "minlat": 1.3044875,
+    "minlon": 103.8296710,
+    "maxlat": 1.3045212,
+    "maxlon": 103.8298499
+  },
+  "nodes": [
+    6214427587,
+    5134004755,
+    1704227665
+  ],
+  "geometry": [
+    { "lat": 1.3045212, "lon": 103.8298499 },
+    { "lat": 1.3045055, "lon": 103.8297945 },
+    { "lat": 1.3044875, "lon": 103.8296710 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Angullia Park",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "right"
+  }
+},
+{
+  "type": "way",
+  "id": 937385244,
+  "bounds": {
+    "minlat": 1.3033104,
+    "minlon": 103.8324383,
+    "maxlat": 1.3033418,
+    "maxlon": 103.8324650
+  },
+  "nodes": [
+    8685402394,
+    6364137828
+  ],
+  "geometry": [
+    { "lat": 1.3033104, "lon": 103.8324383 },
+    { "lat": 1.3033418, "lon": 103.8324650 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "oneway": "yes",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1517958966,
+  "bounds": {
+    "minlat": 1.3033186,
+    "minlon": 103.8330679,
+    "maxlat": 1.3033999,
+    "maxlon": 103.8331643
+  },
+  "nodes": [
+    13855463439,
+    6977490687
+  ],
+  "geometry": [
+    { "lat": 1.3033186, "lon": 103.8331643 },
+    { "lat": 1.3033999, "lon": 103.8330679 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Orchard Turn",
+    "sidewalk:both": "separate",
+    "source": "Yahoo aerial images",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through;right",
+    "turn:lanes:forward": "left;through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1557797570,
+  "bounds": {
+    "minlat": 1.3065596,
+    "minlon": 103.8310471,
+    "maxlat": 1.3067994,
+    "maxlon": 103.8311618
+  },
+  "nodes": [
+    13437473731,
+    3621267208
+  ],
+  "geometry": [
+    { "lat": 1.3065596, "lon": 103.8310471 },
+    { "lat": 1.3067994, "lon": 103.8311618 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "Claymore Hill",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through",
+    "turn:lanes:forward": "through;right"
+  }
+},
+{
+  "type": "node",
+  "id": 74368117,
+  "lat": 1.3038595,
+  "lon": 103.8308472,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 74368120,
+  "lat": 1.3050396,
+  "lon": 103.8318399,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 243235381,
+  "lat": 1.3019051,
+  "lon": 103.8347508,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "both"
+  }
+},
+{
+  "type": "node",
+  "id": 243235412,
+  "lat": 1.3029446,
+  "lon": 103.8321285,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 246494174,
+  "lat": 1.3051295,
+  "lon": 103.8317012,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 246499997,
+  "lat": 1.3039560,
+  "lon": 103.8306784,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 6348696981,
+  "lat": 1.3029020,
+  "lon": 103.8321743,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+}
+
+  ]
+}

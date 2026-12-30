@@ -1,0 +1,5037 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T16:07:56Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4061599,
+  "bounds": {
+    "minlat": 51.4823764,
+    "minlon": -0.1114530,
+    "maxlat": 51.4829243,
+    "maxlon": -0.1114143
+  },
+  "nodes": [
+    6967968848,
+    6967968847,
+    6967968845,
+    8960609689,
+    6967968865,
+    6967968857,
+    10151585805,
+    10151640317,
+    6967968853,
+    6967968855
+  ],
+  "geometry": [
+    { "lat": 51.4829243, "lon": -0.1114319 },
+    { "lat": 51.4828689, "lon": -0.1114195 },
+    { "lat": 51.4827830, "lon": -0.1114454 },
+    { "lat": 51.4827400, "lon": -0.1114530 },
+    { "lat": 51.4827003, "lon": -0.1114497 },
+    { "lat": 51.4826510, "lon": -0.1114441 },
+    { "lat": 51.4826133, "lon": -0.1114288 },
+    { "lat": 51.4825040, "lon": -0.1114143 },
+    { "lat": 51.4824108, "lon": -0.1114308 },
+    { "lat": 51.4823764, "lon": -0.1114504 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "class:bicycle:commute": "1",
+    "cycleway": "separate",
+    "foot": "yes",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4258976,
+  "bounds": {
+    "minlat": 51.4827750,
+    "minlon": -0.1140231,
+    "maxlat": 51.4827992,
+    "maxlon": -0.1134908
+  },
+  "nodes": [
+    3654005550,
+    1937709535,
+    6350010637,
+    1344187995,
+    10238111078,
+    6350010636,
+    6350010644
+  ],
+  "geometry": [
+    { "lat": 51.4827750, "lon": -0.1134908 },
+    { "lat": 51.4827951, "lon": -0.1136583 },
+    { "lat": 51.4827992, "lon": -0.1137616 },
+    { "lat": 51.4827944, "lon": -0.1138456 },
+    { "lat": 51.4827894, "lon": -0.1138965 },
+    { "lat": 51.4827877, "lon": -0.1139138 },
+    { "lat": 51.4827763, "lon": -0.1140231 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Oval",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE11",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4357021,
+  "bounds": {
+    "minlat": 51.4813787,
+    "minlon": -0.1118503,
+    "maxlat": 51.4817783,
+    "maxlon": -0.1108970
+  },
+  "nodes": [
+    8960661013,
+    6391501619,
+    9241196420,
+    6391557486,
+    6391557082,
+    2211033265,
+    4202836241
+  ],
+  "geometry": [
+    { "lat": 51.4817783, "lon": -0.1118503 },
+    { "lat": 51.4816336, "lon": -0.1114926 },
+    { "lat": 51.4815992, "lon": -0.1114112 },
+    { "lat": 51.4815810, "lon": -0.1113661 },
+    { "lat": 51.4815594, "lon": -0.1113157 },
+    { "lat": 51.4814796, "lon": -0.1111338 },
+    { "lat": 51.4813787, "lon": -0.1108970 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 5001039,
+  "bounds": {
+    "minlat": 51.4792324,
+    "minlon": -0.1146467,
+    "maxlat": 51.4797325,
+    "maxlon": -0.1117827
+  },
+  "nodes": [
+    10865104,
+    10236384080,
+    10238030964,
+    3022266655,
+    3022266652,
+    4222655647,
+    33213260,
+    33213262,
+    33213263,
+    3022266651,
+    10236384083,
+    10236384081,
+    33213265
+  ],
+  "geometry": [
+    { "lat": 51.4797325, "lon": -0.1146467 },
+    { "lat": 51.4796918, "lon": -0.1145428 },
+    { "lat": 51.4796843, "lon": -0.1145238 },
+    { "lat": 51.4796622, "lon": -0.1144673 },
+    { "lat": 51.4794595, "lon": -0.1139296 },
+    { "lat": 51.4794137, "lon": -0.1137651 },
+    { "lat": 51.4793770, "lon": -0.1135650 },
+    { "lat": 51.4793615, "lon": -0.1132033 },
+    { "lat": 51.4793643, "lon": -0.1128604 },
+    { "lat": 51.4792503, "lon": -0.1119288 },
+    { "lat": 51.4792483, "lon": -0.1119125 },
+    { "lat": 51.4792441, "lon": -0.1118784 },
+    { "lat": 51.4792324, "lon": -0.1117827 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Handforth Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 5001040,
+  "bounds": {
+    "minlat": 51.4808904,
+    "minlon": -0.1131595,
+    "maxlat": 51.4810435,
+    "maxlon": -0.1108497
+  },
+  "nodes": [
+    33213267,
+    9239173460,
+    9239173462,
+    33213268,
+    33213269,
+    33213270,
+    33213280,
+    4234687764,
+    33213271,
+    9239173465,
+    9239173466,
+    110248120
+  ],
+  "geometry": [
+    { "lat": 51.4808904, "lon": -0.1108497 },
+    { "lat": 51.4809084, "lon": -0.1109729 },
+    { "lat": 51.4809131, "lon": -0.1110061 },
+    { "lat": 51.4809487, "lon": -0.1113087 },
+    { "lat": 51.4809859, "lon": -0.1116644 },
+    { "lat": 51.4809997, "lon": -0.1118328 },
+    { "lat": 51.4810058, "lon": -0.1121087 },
+    { "lat": 51.4810036, "lon": -0.1125205 },
+    { "lat": 51.4809996, "lon": -0.1126418 },
+    { "lat": 51.4810101, "lon": -0.1129846 },
+    { "lat": 51.4810193, "lon": -0.1130402 },
+    { "lat": 51.4810435, "lon": -0.1131595 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "maxspeed": "20 mph",
+    "name": "Prima Road",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 5001041,
+  "bounds": {
+    "minlat": 51.4797024,
+    "minlon": -0.1129544,
+    "maxlat": 51.4810058,
+    "maxlon": -0.1115853
+  },
+  "nodes": [
+    33213275,
+    10806982177,
+    10236384088,
+    3008482836,
+    4234685797,
+    33213276,
+    3008482853,
+    3008482860,
+    33213277,
+    33213278,
+    10181100212,
+    3008484139,
+    33213279,
+    10236384094,
+    33213280
+  ],
+  "geometry": [
+    { "lat": 51.4797024, "lon": -0.1115853 },
+    { "lat": 51.4797168, "lon": -0.1116770 },
+    { "lat": 51.4797237, "lon": -0.1117126 },
+    { "lat": 51.4797344, "lon": -0.1117762 },
+    { "lat": 51.4798065, "lon": -0.1122434 },
+    { "lat": 51.4799161, "lon": -0.1129544 },
+    { "lat": 51.4799683, "lon": -0.1129403 },
+    { "lat": 51.4800137, "lon": -0.1129090 },
+    { "lat": 51.4806176, "lon": -0.1122290 },
+    { "lat": 51.4807081, "lon": -0.1121697 },
+    { "lat": 51.4807419, "lon": -0.1121537 },
+    { "lat": 51.4807916, "lon": -0.1121301 },
+    { "lat": 51.4808787, "lon": -0.1121142 },
+    { "lat": 51.4809564, "lon": -0.1121102 },
+    { "lat": 51.4810058, "lon": -0.1121087 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Offley Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 5002612,
+  "bounds": {
+    "minlat": 51.4800177,
+    "minlon": -0.1155346,
+    "maxlat": 51.4807229,
+    "maxlon": -0.1146674
+  },
+  "nodes": [
+    13530064262,
+    33228968,
+    7581460938,
+    10245518353,
+    261698791
+  ],
+  "geometry": [
+    { "lat": 51.4807229, "lon": -0.1146674 },
+    { "lat": 51.4800562, "lon": -0.1153962 },
+    { "lat": 51.4800407, "lon": -0.1154231 },
+    { "lat": 51.4800316, "lon": -0.1154551 },
+    { "lat": 51.4800177, "lon": -0.1155346 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Palfrey Place",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 5002615,
+  "bounds": {
+    "minlat": 51.4807954,
+    "minlon": -0.1171942,
+    "maxlat": 51.4827582,
+    "maxlon": -0.1146836
+  },
+  "nodes": [
+    26398732,
+    4958530844,
+    110059703,
+    9276462976,
+    2120270517,
+    9276462977,
+    9248922934,
+    261698786,
+    9248922926,
+    9248922928,
+    9248922925,
+    33228959,
+    9248918715,
+    9248918706,
+    9248918707,
+    261698787,
+    9248918708,
+    9248922936,
+    57295350,
+    13530064261
+  ],
+  "geometry": [
+    { "lat": 51.4827582, "lon": -0.1171942 },
+    { "lat": 51.4826191, "lon": -0.1171133 },
+    { "lat": 51.4821733, "lon": -0.1168648 },
+    { "lat": 51.4821478, "lon": -0.1168431 },
+    { "lat": 51.4821244, "lon": -0.1168296 },
+    { "lat": 51.4820963, "lon": -0.1168151 },
+    { "lat": 51.4820522, "lon": -0.1168001 },
+    { "lat": 51.4818793, "lon": -0.1167041 },
+    { "lat": 51.4818309, "lon": -0.1166567 },
+    { "lat": 51.4818143, "lon": -0.1166341 },
+    { "lat": 51.4817891, "lon": -0.1165998 },
+    { "lat": 51.4817000, "lon": -0.1164370 },
+    { "lat": 51.4815831, "lon": -0.1162178 },
+    { "lat": 51.4813239, "lon": -0.1157192 },
+    { "lat": 51.4812941, "lon": -0.1156633 },
+    { "lat": 51.4812630, "lon": -0.1156083 },
+    { "lat": 51.4812425, "lon": -0.1155611 },
+    { "lat": 51.4810711, "lon": -0.1151974 },
+    { "lat": 51.4809363, "lon": -0.1149523 },
+    { "lat": 51.4807954, "lon": -0.1146836 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Claylands Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 5002641,
+  "bounds": {
+    "minlat": 51.4834972,
+    "minlon": -0.1118232,
+    "maxlat": 51.4838090,
+    "maxlon": -0.1111653
+  },
+  "nodes": [
+    672965191,
+    9150286175,
+    4225998647,
+    11302024714
+  ],
+  "geometry": [
+    { "lat": 51.4838090, "lon": -0.1118232 },
+    { "lat": 51.4837096, "lon": -0.1116065 },
+    { "lat": 51.4836515, "lon": -0.1114817 },
+    { "lat": 51.4834972, "lon": -0.1111653 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "foot": "yes",
+    "highway": "residential",
+    "horse": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "motor_vehicle": "yes",
+    "motor_vehicle:conditional": "no @ (Mo-Fr 08:15-09:15 \"term times\"; Mo-Fr 14:45-15:45 \"term times\")",
+    "name": "Magee Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "traffic_intervention": "school_street"
+  }
+},
+{
+  "type": "way",
+  "id": 11824444,
+  "bounds": {
+    "minlat": 51.4804626,
+    "minlon": -0.1076013,
+    "maxlat": 51.4816035,
+    "maxlon": -0.1074745
+  },
+  "nodes": [
+    105893922,
+    6380796249,
+    6380796248,
+    441969777,
+    105893865,
+    10135448521,
+    4785226428,
+    10135433883,
+    105893866
+  ],
+  "geometry": [
+    { "lat": 51.4816035, "lon": -0.1074890 },
+    { "lat": 51.4814722, "lon": -0.1075308 },
+    { "lat": 51.4812918, "lon": -0.1075749 },
+    { "lat": 51.4810440, "lon": -0.1076013 },
+    { "lat": 51.4810081, "lon": -0.1075993 },
+    { "lat": 51.4809799, "lon": -0.1075937 },
+    { "lat": 51.4807896, "lon": -0.1075632 },
+    { "lat": 51.4805254, "lon": -0.1074916 },
+    { "lat": 51.4804626, "lon": -0.1074745 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Bolton Crescent",
+    "old_name": "Bolton Street",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 11824464,
+  "bounds": {
+    "minlat": 51.4825647,
+    "minlon": -0.1074230,
+    "maxlat": 51.4827636,
+    "maxlon": -0.1069345
+  },
+  "nodes": [
+    105894139,
+    105894140,
+    9270318564,
+    105894141
+  ],
+  "geometry": [
+    { "lat": 51.4825647, "lon": -0.1069345 },
+    { "lat": 51.4827245, "lon": -0.1071823 },
+    { "lat": 51.4827564, "lon": -0.1073693 },
+    { "lat": 51.4827636, "lon": -0.1074230 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "St. Agnes Place",
+    "wikidata": "Q3434779"
+  }
+},
+{
+  "type": "way",
+  "id": 12147553,
+  "bounds": {
+    "minlat": 51.4842858,
+    "minlon": -0.1100932,
+    "maxlat": 51.4845284,
+    "maxlon": -0.1097885
+  },
+  "nodes": [
+    11740332027,
+    8960615335,
+    11740340606,
+    5267096364,
+    5267096379
+  ],
+  "geometry": [
+    { "lat": 51.4845284, "lon": -0.1097885 },
+    { "lat": 51.4844453, "lon": -0.1098829 },
+    { "lat": 51.4844060, "lon": -0.1099247 },
+    { "lat": 51.4842968, "lon": -0.1100337 },
+    { "lat": 51.4842858, "lon": -0.1100932 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 12160601,
+  "bounds": {
+    "minlat": 51.4810435,
+    "minlon": -0.1141657,
+    "maxlat": 51.4818332,
+    "maxlon": -0.1131595
+  },
+  "nodes": [
+    110247941,
+    9217208274,
+    9217260347,
+    110248116,
+    2927402923,
+    9217260360,
+    2996746236,
+    110248117,
+    9217260359,
+    9238603244,
+    110248119,
+    9238603240,
+    9238603238,
+    110248120
+  ],
+  "geometry": [
+    { "lat": 51.4818332, "lon": -0.1138691 },
+    { "lat": 51.4818180, "lon": -0.1138927 },
+    { "lat": 51.4817997, "lon": -0.1139236 },
+    { "lat": 51.4817056, "lon": -0.1140877 },
+    { "lat": 51.4816648, "lon": -0.1141493 },
+    { "lat": 51.4816331, "lon": -0.1141657 },
+    { "lat": 51.4816105, "lon": -0.1141644 },
+    { "lat": 51.4815750, "lon": -0.1141425 },
+    { "lat": 51.4814322, "lon": -0.1139405 },
+    { "lat": 51.4813838, "lon": -0.1138763 },
+    { "lat": 51.4813534, "lon": -0.1138624 },
+    { "lat": 51.4810944, "lon": -0.1132922 },
+    { "lat": 51.4810837, "lon": -0.1132683 },
+    { "lat": 51.4810435, "lon": -0.1131595 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Elias Place",
+    "sidewalk:left": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 12160604,
+  "bounds": {
+    "minlat": 51.4819271,
+    "minlon": -0.1142311,
+    "maxlat": 51.4822448,
+    "maxlon": -0.1137934
+  },
+  "nodes": [
+    261698797,
+    6350010629,
+    9217260349,
+    261698796,
+    6350010628,
+    9217208279,
+    9217208280,
+    261698795,
+    6350010623,
+    9217208277,
+    6350010624,
+    9217208278,
+    6350010627,
+    6350010625,
+    110248135,
+    6350010626,
+    9217208281,
+    4259433407,
+    9217208276,
+    261698797
+  ],
+  "geometry": [
+    { "lat": 51.4819271, "lon": -0.1139551 },
+    { "lat": 51.4819631, "lon": -0.1138605 },
+    { "lat": 51.4819987, "lon": -0.1138263 },
+    { "lat": 51.4820343, "lon": -0.1137998 },
+    { "lat": 51.4820812, "lon": -0.1137934 },
+    { "lat": 51.4821364, "lon": -0.1138335 },
+    { "lat": 51.4821754, "lon": -0.1138672 },
+    { "lat": 51.4822089, "lon": -0.1139142 },
+    { "lat": 51.4822333, "lon": -0.1139761 },
+    { "lat": 51.4822448, "lon": -0.1140258 },
+    { "lat": 51.4822418, "lon": -0.1140778 },
+    { "lat": 51.4822319, "lon": -0.1141350 },
+    { "lat": 51.4822138, "lon": -0.1141834 },
+    { "lat": 51.4821823, "lon": -0.1142236 },
+    { "lat": 51.4821474, "lon": -0.1142311 },
+    { "lat": 51.4821088, "lon": -0.1142168 },
+    { "lat": 51.4820356, "lon": -0.1141474 },
+    { "lat": 51.4819998, "lon": -0.1140911 },
+    { "lat": 51.4819509, "lon": -0.1140191 },
+    { "lat": 51.4819271, "lon": -0.1139551 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "motor_vehicle:conditional": "no @ (Mo-Fr 08:30-09:30,15:00-16:00)",
+    "name": "Hanover Gardens",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 12164760,
+  "bounds": {
+    "minlat": 51.4794292,
+    "minlon": -0.1116440,
+    "maxlat": 51.4795956,
+    "maxlon": -0.1078350
+  },
+  "nodes": [
+    33213283,
+    10181568426,
+    10221729817,
+    3015382854,
+    1821820331,
+    110296095,
+    10278032165,
+    33213292,
+    1821822444,
+    10278032174,
+    33213284,
+    10225291098,
+    10806982178,
+    33213285
+  ],
+  "geometry": [
+    { "lat": 51.4794429, "lon": -0.1078350 },
+    { "lat": 51.4794327, "lon": -0.1078865 },
+    { "lat": 51.4794316, "lon": -0.1079193 },
+    { "lat": 51.4794292, "lon": -0.1079921 },
+    { "lat": 51.4794418, "lon": -0.1085073 },
+    { "lat": 51.4794682, "lon": -0.1091402 },
+    { "lat": 51.4794986, "lon": -0.1100918 },
+    { "lat": 51.4795126, "lon": -0.1102812 },
+    { "lat": 51.4795346, "lon": -0.1107678 },
+    { "lat": 51.4795259, "lon": -0.1109458 },
+    { "lat": 51.4795517, "lon": -0.1112702 },
+    { "lat": 51.4795748, "lon": -0.1115132 },
+    { "lat": 51.4795779, "lon": -0.1115547 },
+    { "lat": 51.4795956, "lon": -0.1116440 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Cranmer Road",
+    "postal_code": "SW9",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 12164781,
+  "bounds": {
+    "minlat": 51.4785658,
+    "minlon": -0.1103219,
+    "maxlat": 51.4795126,
+    "maxlon": -0.1102534
+  },
+  "nodes": [
+    33213289,
+    33213290,
+    10100961529,
+    33213291,
+    33213292
+  ],
+  "geometry": [
+    { "lat": 51.4785658, "lon": -0.1102534 },
+    { "lat": 51.4788196, "lon": -0.1102765 },
+    { "lat": 51.4791152, "lon": -0.1103219 },
+    { "lat": 51.4792330, "lon": -0.1103016 },
+    { "lat": 51.4795126, "lon": -0.1102812 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Bowhill Close",
+    "postal_code": "SW9",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 12164837,
+  "bounds": {
+    "minlat": 51.4789917,
+    "minlon": -0.1112136,
+    "maxlat": 51.4792629,
+    "maxlon": -0.1103016
+  },
+  "nodes": [
+    110296835,
+    110296837,
+    10100961528,
+    10100961527,
+    10100961534,
+    33213294,
+    10100961533,
+    33213295,
+    33213291
+  ],
+  "geometry": [
+    { "lat": 51.4792629, "lon": -0.1109879 },
+    { "lat": 51.4791522, "lon": -0.1112016 },
+    { "lat": 51.4790606, "lon": -0.1112136 },
+    { "lat": 51.4790252, "lon": -0.1111922 },
+    { "lat": 51.4790179, "lon": -0.1111542 },
+    { "lat": 51.4790134, "lon": -0.1111113 },
+    { "lat": 51.4790002, "lon": -0.1109584 },
+    { "lat": 51.4789917, "lon": -0.1108477 },
+    { "lat": 51.4792330, "lon": -0.1103016 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Listowel Close",
+    "postal_code": "SW9",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 24240628,
+  "bounds": {
+    "minlat": 51.4807831,
+    "minlon": -0.1145084,
+    "maxlat": 51.4813534,
+    "maxlon": -0.1138624
+  },
+  "nodes": [
+    13530064260,
+    3021187822,
+    3021187827,
+    9217260345,
+    110248119
+  ],
+  "geometry": [
+    { "lat": 51.4807831, "lon": -0.1145084 },
+    { "lat": 51.4810704, "lon": -0.1141725 },
+    { "lat": 51.4811158, "lon": -0.1141178 },
+    { "lat": 51.4813324, "lon": -0.1138790 },
+    { "lat": 51.4813534, "lon": -0.1138624 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Claylands Place",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 24449146,
+  "bounds": {
+    "minlat": 51.4830492,
+    "minlon": -0.1072435,
+    "maxlat": 51.4833470,
+    "maxlon": -0.1065372
+  },
+  "nodes": [
+    105893936,
+    9358081679,
+    9358081673,
+    265728071,
+    9358081706,
+    265728072
+  ],
+  "geometry": [
+    { "lat": 51.4833470, "lon": -0.1072435 },
+    { "lat": 51.4833406, "lon": -0.1071849 },
+    { "lat": 51.4833275, "lon": -0.1071335 },
+    { "lat": 51.4832022, "lon": -0.1068253 },
+    { "lat": 51.4831477, "lon": -0.1067270 },
+    { "lat": 51.4830492, "lon": -0.1065372 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Meadcroft Road"
+  }
+},
+{
+  "type": "way",
+  "id": 26380852,
+  "bounds": {
+    "minlat": 51.4840850,
+    "minlon": -0.1123659,
+    "maxlat": 51.4845660,
+    "maxlon": -0.1113158
+  },
+  "nodes": [
+    4225998793,
+    4225998685,
+    12666671878,
+    4257955591,
+    33228986
+  ],
+  "geometry": [
+    { "lat": 51.4845660, "lon": -0.1113158 },
+    { "lat": 51.4845060, "lon": -0.1114500 },
+    { "lat": 51.4841265, "lon": -0.1122759 },
+    { "lat": 51.4840883, "lon": -0.1123592 },
+    { "lat": 51.4840850, "lon": -0.1123659 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "emergency": "yes",
+    "foot": "yes",
+    "highway": "residential",
+    "horse": "yes",
+    "maxspeed": "20 mph",
+    "motor_vehicle": "yes",
+    "motor_vehicle:conditional": "no @ (Mo-Fr 08:15-09:15 \"term times\"; Mo-Fr 14:45-15:45 \"term times\")",
+    "name": "Bowling Green Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "traffic_intervention": "school_street"
+  }
+},
+{
+  "type": "way",
+  "id": 27018748,
+  "bounds": {
+    "minlat": 51.4785456,
+    "minlon": -0.1114232,
+    "maxlat": 51.4789917,
+    "maxlon": -0.1108477
+  },
+  "nodes": [
+    33213295,
+    296160386,
+    12718208018,
+    110296731,
+    12718208017,
+    110296732
+  ],
+  "geometry": [
+    { "lat": 51.4789917, "lon": -0.1108477 },
+    { "lat": 51.4787965, "lon": -0.1108837 },
+    { "lat": 51.4785974, "lon": -0.1109226 },
+    { "lat": 51.4785456, "lon": -0.1109326 },
+    { "lat": 51.4785657, "lon": -0.1112200 },
+    { "lat": 51.4785799, "lon": -0.1114232 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Mandela Street",
+    "postal_code": "SW9",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 27018749,
+  "bounds": {
+    "minlat": 51.4788196,
+    "minlon": -0.1102765,
+    "maxlat": 51.4794682,
+    "maxlon": -0.1091402
+  },
+  "nodes": [
+    33213290,
+    110296091,
+    10221729821,
+    110296092,
+    10278032170,
+    110296093,
+    110296094,
+    110296095
+  ],
+  "geometry": [
+    { "lat": 51.4788196, "lon": -0.1102765 },
+    { "lat": 51.4788356, "lon": -0.1099996 },
+    { "lat": 51.4788483, "lon": -0.1099153 },
+    { "lat": 51.4788798, "lon": -0.1098642 },
+    { "lat": 51.4790225, "lon": -0.1098526 },
+    { "lat": 51.4792012, "lon": -0.1098380 },
+    { "lat": 51.4791869, "lon": -0.1091506 },
+    { "lat": 51.4794682, "lon": -0.1091402 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Minerva Close",
+    "postal_code": "SW9",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 34528712,
+  "bounds": {
+    "minlat": 51.4813180,
+    "minlon": -0.1108970,
+    "maxlat": 51.4813787,
+    "maxlon": -0.1107568
+  },
+  "nodes": [
+    4202836241,
+    10218369045
+  ],
+  "geometry": [
+    { "lat": 51.4813787, "lon": -0.1108970 },
+    { "lat": 51.4813180, "lon": -0.1107568 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 40044423,
+  "bounds": {
+    "minlat": 51.4808799,
+    "minlon": -0.1133425,
+    "maxlat": 51.4809465,
+    "maxlon": -0.1132615
+  },
+  "nodes": [
+    9288713217,
+    2719346989,
+    9288710216
+  ],
+  "geometry": [
+    { "lat": 51.4809465, "lon": -0.1132615 },
+    { "lat": 51.4809118, "lon": -0.1133052 },
+    { "lat": 51.4808799, "lon": -0.1133425 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 42422117,
+  "bounds": {
+    "minlat": 51.4826635,
+    "minlon": -0.1117052,
+    "maxlat": 51.4827223,
+    "maxlon": -0.1116466
+  },
+  "nodes": [
+    108195,
+    6967968844
+  ],
+  "geometry": [
+    { "lat": 51.4827223, "lon": -0.1116466 },
+    { "lat": 51.4826635, "lon": -0.1117052 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "separate",
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 44107938,
+  "bounds": {
+    "minlat": 51.4829243,
+    "minlon": -0.1114319,
+    "maxlat": 51.4834143,
+    "maxlon": -0.1109782
+  },
+  "nodes": [
+    289009576,
+    6967968848
+  ],
+  "geometry": [
+    { "lat": 51.4834143, "lon": -0.1109782 },
+    { "lat": 51.4829243, "lon": -0.1114319 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "separate",
+    "highway": "trunk",
+    "lanes": "5",
+    "lanes:backward": "2",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through|through",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 198764219,
+  "bounds": {
+    "minlat": 51.4815203,
+    "minlon": -0.1126877,
+    "maxlat": 51.4815443,
+    "maxlon": -0.1126698
+  },
+  "nodes": [
+    9288710211,
+    1030633308
+  ],
+  "geometry": [
+    { "lat": 51.4815443, "lon": -0.1126698 },
+    { "lat": 51.4815203, "lon": -0.1126877 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:left:est_width": "1.2",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 220543326,
+  "bounds": {
+    "minlat": 51.4804124,
+    "minlon": -0.1079757,
+    "maxlat": 51.4804626,
+    "maxlon": -0.1074745
+  },
+  "nodes": [
+    105893866,
+    5374083441
+  ],
+  "geometry": [
+    { "lat": 51.4804626, "lon": -0.1074745 },
+    { "lat": 51.4804124, "lon": -0.1079757 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Bolton Crescent",
+    "old_name": "St Marks Road",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 238097303,
+  "bounds": {
+    "minlat": 51.4800718,
+    "minlon": -0.1082116,
+    "maxlat": 51.4802702,
+    "maxlon": -0.1081798
+  },
+  "nodes": [
+    5374083459,
+    5374089717,
+    5374083448,
+    5374083437,
+    5374083447
+  ],
+  "geometry": [
+    { "lat": 51.4802702, "lon": -0.1082116 },
+    { "lat": 51.4801911, "lon": -0.1082110 },
+    { "lat": 51.4801624, "lon": -0.1081977 },
+    { "lat": 51.4801214, "lon": -0.1081798 },
+    { "lat": 51.4800718, "lon": -0.1081966 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Foxley Road",
+    "oneway": "yes",
+    "postal_code": "SW9",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 377654348,
+  "bounds": {
+    "minlat": 51.4820094,
+    "minlon": -0.1127164,
+    "maxlat": 51.4822444,
+    "maxlon": -0.1123817
+  },
+  "nodes": [
+    3810382601,
+    6470898679,
+    6967968850,
+    1964210648,
+    6967968854,
+    8960473849,
+    8982713136
+  ],
+  "geometry": [
+    { "lat": 51.4822444, "lon": -0.1127164 },
+    { "lat": 51.4821899, "lon": -0.1126532 },
+    { "lat": 51.4821423, "lon": -0.1125990 },
+    { "lat": 51.4821108, "lon": -0.1125599 },
+    { "lat": 51.4820776, "lon": -0.1125191 },
+    { "lat": 51.4820389, "lon": -0.1124429 },
+    { "lat": 51.4820094, "lon": -0.1123817 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Harleyford Street",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 377654349,
+  "bounds": {
+    "minlat": 51.4827466,
+    "minlon": -0.1159524,
+    "maxlat": 51.4830865,
+    "maxlon": -0.1141234
+  },
+  "nodes": [
+    10865144,
+    6350010646,
+    259473235,
+    6350010639,
+    10865136,
+    2927402922,
+    259473236,
+    10865133,
+    6133480191,
+    3810382602
+  ],
+  "geometry": [
+    { "lat": 51.4827658, "lon": -0.1141234 },
+    { "lat": 51.4827466, "lon": -0.1145129 },
+    { "lat": 51.4827545, "lon": -0.1146686 },
+    { "lat": 51.4827663, "lon": -0.1147994 },
+    { "lat": 51.4827885, "lon": -0.1149667 },
+    { "lat": 51.4828392, "lon": -0.1152183 },
+    { "lat": 51.4828997, "lon": -0.1154527 },
+    { "lat": 51.4829509, "lon": -0.1156143 },
+    { "lat": 51.4830348, "lon": -0.1158333 },
+    { "lat": 51.4830865, "lon": -0.1159524 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:both": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Oval",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE11",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 544917326,
+  "bounds": {
+    "minlat": 51.4842858,
+    "minlon": -0.1101020,
+    "maxlat": 51.4845701,
+    "maxlon": -0.1098734
+  },
+  "nodes": [
+    5267096379,
+    11740332024,
+    8960572205,
+    8960473844
+  ],
+  "geometry": [
+    { "lat": 51.4842858, "lon": -0.1100932 },
+    { "lat": 51.4843214, "lon": -0.1101020 },
+    { "lat": 51.4844437, "lon": -0.1099896 },
+    { "lat": 51.4845701, "lon": -0.1098734 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 544917329,
+  "bounds": {
+    "minlat": 51.4838153,
+    "minlon": -0.1105699,
+    "maxlat": 51.4841821,
+    "maxlon": -0.1102057
+  },
+  "nodes": [
+    11740332026,
+    2967902774,
+    11740387938
+  ],
+  "geometry": [
+    { "lat": 51.4841821, "lon": -0.1102057 },
+    { "lat": 51.4840799, "lon": -0.1103127 },
+    { "lat": 51.4838153, "lon": -0.1105699 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:both": "separate",
+    "highway": "trunk",
+    "lanes": "5",
+    "lanes:backward": "3",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 544917330,
+  "bounds": {
+    "minlat": 51.4841821,
+    "minlon": -0.1102057,
+    "maxlat": 51.4845362,
+    "maxlon": -0.1101057
+  },
+  "nodes": [
+    11740332026,
+    11740332023,
+    11740332022,
+    5267096381,
+    8960572198,
+    8960572197,
+    5267096376,
+    5267096375
+  ],
+  "geometry": [
+    { "lat": 51.4841821, "lon": -0.1102057 },
+    { "lat": 51.4842968, "lon": -0.1102012 },
+    { "lat": 51.4843478, "lon": -0.1101597 },
+    { "lat": 51.4843818, "lon": -0.1101340 },
+    { "lat": 51.4844261, "lon": -0.1101096 },
+    { "lat": 51.4844640, "lon": -0.1101057 },
+    { "lat": 51.4844840, "lon": -0.1101122 },
+    { "lat": 51.4845362, "lon": -0.1101428 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Road",
+    "name:etymology:wikidata": "Q146696",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390920"
+  }
+},
+{
+  "type": "way",
+  "id": 557191656,
+  "bounds": {
+    "minlat": 51.4800281,
+    "minlon": -0.1081966,
+    "maxlat": 51.4800718,
+    "maxlon": -0.1081681
+  },
+  "nodes": [
+    5374083447,
+    5374083463
+  ],
+  "geometry": [
+    { "lat": 51.4800718, "lon": -0.1081966 },
+    { "lat": 51.4800281, "lon": -0.1081681 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Foxley Road",
+    "postal_code": "SW9",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 557191660,
+  "bounds": {
+    "minlat": 51.4802908,
+    "minlon": -0.1083982,
+    "maxlat": 51.4803496,
+    "maxlon": -0.1082572
+  },
+  "nodes": [
+    21505288,
+    5374083438
+  ],
+  "geometry": [
+    { "lat": 51.4803496, "lon": -0.1083982 },
+    { "lat": 51.4802908, "lon": -0.1082572 }
+  ],
+  "tags": {
+    "cycleway:width": "1.25",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 557191676,
+  "bounds": {
+    "minlat": 51.4800718,
+    "minlon": -0.1082710,
+    "maxlat": 51.4801278,
+    "maxlon": -0.1081966
+  },
+  "nodes": [
+    5374083447,
+    5374083454
+  ],
+  "geometry": [
+    { "lat": 51.4800718, "lon": -0.1081966 },
+    { "lat": 51.4801278, "lon": -0.1082710 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Foxley Road",
+    "oneway": "yes",
+    "postal_code": "SW9",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 557191687,
+  "bounds": {
+    "minlat": 51.4803496,
+    "minlon": -0.1083982,
+    "maxlat": 51.4803982,
+    "maxlon": -0.1082666
+  },
+  "nodes": [
+    21505288,
+    5374083442,
+    5374083452
+  ],
+  "geometry": [
+    { "lat": 51.4803496, "lon": -0.1083982 },
+    { "lat": 51.4803916, "lon": -0.1083334 },
+    { "lat": 51.4803982, "lon": -0.1082666 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Bolton Crescent",
+    "old_name": "St Marks Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 557191690,
+  "bounds": {
+    "minlat": 51.4802702,
+    "minlon": -0.1082116,
+    "maxlat": 51.4804124,
+    "maxlon": -0.1079757
+  },
+  "nodes": [
+    5374083441,
+    8412947515,
+    5374083468,
+    5374083458,
+    5374083465,
+    5374083459
+  ],
+  "geometry": [
+    { "lat": 51.4804124, "lon": -0.1079757 },
+    { "lat": 51.4803938, "lon": -0.1080477 },
+    { "lat": 51.4803689, "lon": -0.1081177 },
+    { "lat": 51.4803435, "lon": -0.1081444 },
+    { "lat": 51.4803197, "lon": -0.1081683 },
+    { "lat": 51.4802702, "lon": -0.1082116 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Bolton Crescent",
+    "old_name": "St Marks Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 557192886,
+  "bounds": {
+    "minlat": 51.4801473,
+    "minlon": -0.1083982,
+    "maxlat": 51.4803496,
+    "maxlon": -0.1082839
+  },
+  "nodes": [
+    8412947513,
+    8412947512,
+    5374083464,
+    5374083471,
+    21505288
+  ],
+  "geometry": [
+    { "lat": 51.4801473, "lon": -0.1082839 },
+    { "lat": 51.4801700, "lon": -0.1082977 },
+    { "lat": 51.4802002, "lon": -0.1083157 },
+    { "lat": 51.4802698, "lon": -0.1083544 },
+    { "lat": 51.4803496, "lon": -0.1083982 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Foxley Road",
+    "oneway": "yes",
+    "postal_code": "SW9",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 557192887,
+  "bounds": {
+    "minlat": 51.4780110,
+    "minlon": -0.1081681,
+    "maxlat": 51.4800281,
+    "maxlon": -0.1069868
+  },
+  "nodes": [
+    5374083463,
+    33213283,
+    10221722612,
+    110298317,
+    10221722601,
+    10221722602
+  ],
+  "geometry": [
+    { "lat": 51.4800281, "lon": -0.1081681 },
+    { "lat": 51.4794429, "lon": -0.1078350 },
+    { "lat": 51.4792530, "lon": -0.1077160 },
+    { "lat": 51.4790438, "lon": -0.1075848 },
+    { "lat": 51.4781691, "lon": -0.1070783 },
+    { "lat": 51.4780110, "lon": -0.1069868 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Foxley Road",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "postal_code": "SW9",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 615793142,
+  "bounds": {
+    "minlat": 51.4845362,
+    "minlon": -0.1102796,
+    "maxlat": 51.4847216,
+    "maxlon": -0.1101428
+  },
+  "nodes": [
+    5267096375,
+    8960572199,
+    21505281
+  ],
+  "geometry": [
+    { "lat": 51.4845362, "lon": -0.1101428 },
+    { "lat": 51.4846494, "lon": -0.1102667 },
+    { "lat": 51.4847216, "lon": -0.1102796 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Road",
+    "name:etymology:wikidata": "Q146696",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390920"
+  }
+},
+{
+  "type": "way",
+  "id": 639209087,
+  "bounds": {
+    "minlat": 51.4822344,
+    "minlon": -0.1074454,
+    "maxlat": 51.4836334,
+    "maxlon": -0.1071349
+  },
+  "nodes": [
+    26546292,
+    9358107347,
+    4967019133,
+    6380796267,
+    9358081678,
+    105893936,
+    9358081680,
+    6380796263,
+    9358081686,
+    6380796266,
+    6380796265,
+    105894141,
+    9270318563,
+    6380796257,
+    6380796258,
+    26546293,
+    9358081703,
+    6380796259,
+    9270318561
+  ],
+  "geometry": [
+    { "lat": 51.4836334, "lon": -0.1071349 },
+    { "lat": 51.4835803, "lon": -0.1071684 },
+    { "lat": 51.4834272, "lon": -0.1072562 },
+    { "lat": 51.4833967, "lon": -0.1072583 },
+    { "lat": 51.4833718, "lon": -0.1072514 },
+    { "lat": 51.4833470, "lon": -0.1072435 },
+    { "lat": 51.4833047, "lon": -0.1072415 },
+    { "lat": 51.4831530, "lon": -0.1072943 },
+    { "lat": 51.4830553, "lon": -0.1073400 },
+    { "lat": 51.4830070, "lon": -0.1073626 },
+    { "lat": 51.4829015, "lon": -0.1073974 },
+    { "lat": 51.4827636, "lon": -0.1074230 },
+    { "lat": 51.4826383, "lon": -0.1074417 },
+    { "lat": 51.4825465, "lon": -0.1074454 },
+    { "lat": 51.4824955, "lon": -0.1074323 },
+    { "lat": 51.4824203, "lon": -0.1073938 },
+    { "lat": 51.4823431, "lon": -0.1073501 },
+    { "lat": 51.4822702, "lon": -0.1073239 },
+    { "lat": 51.4822344, "lon": -0.1073114 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St. Agnes Place",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q3434779"
+  }
+},
+{
+  "type": "way",
+  "id": 682488188,
+  "bounds": {
+    "minlat": 51.4809530,
+    "minlon": -0.1108756,
+    "maxlat": 51.4809873,
+    "maxlon": -0.1108220
+  },
+  "nodes": [
+    6391501604,
+    6391501615
+  ],
+  "geometry": [
+    { "lat": 51.4809530, "lon": -0.1108220 },
+    { "lat": 51.4809873, "lon": -0.1108756 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 682488194,
+  "bounds": {
+    "minlat": 51.4811629,
+    "minlon": -0.1107099,
+    "maxlat": 51.4812977,
+    "maxlon": -0.1103807
+  },
+  "nodes": [
+    6391501625,
+    10151585777,
+    6391557485,
+    6391557488,
+    7939010912,
+    6391557487,
+    110247281
+  ],
+  "geometry": [
+    { "lat": 51.4812977, "lon": -0.1107099 },
+    { "lat": 51.4812752, "lon": -0.1106556 },
+    { "lat": 51.4812395, "lon": -0.1105689 },
+    { "lat": 51.4812158, "lon": -0.1105111 },
+    { "lat": 51.4812014, "lon": -0.1104738 },
+    { "lat": 51.4811839, "lon": -0.1104322 },
+    { "lat": 51.4811629, "lon": -0.1103807 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 682488202,
+  "bounds": {
+    "minlat": 51.4815143,
+    "minlon": -0.1111118,
+    "maxlat": 51.4816314,
+    "maxlon": -0.1110032
+  },
+  "nodes": [
+    6391501610,
+    6967980879,
+    2211033264
+  ],
+  "geometry": [
+    { "lat": 51.4816314, "lon": -0.1111118 },
+    { "lat": 51.4815696, "lon": -0.1110545 },
+    { "lat": 51.4815143, "lon": -0.1110032 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway:right": "separate",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 682488213,
+  "bounds": {
+    "minlat": 51.4809873,
+    "minlon": -0.1108756,
+    "maxlat": 51.4812033,
+    "maxlon": -0.1108519
+  },
+  "nodes": [
+    6391501615,
+    10236384096,
+    6391501611,
+    110247410
+  ],
+  "geometry": [
+    { "lat": 51.4809873, "lon": -0.1108756 },
+    { "lat": 51.4810199, "lon": -0.1108695 },
+    { "lat": 51.4811573, "lon": -0.1108554 },
+    { "lat": 51.4812033, "lon": -0.1108519 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 682488214,
+  "bounds": {
+    "minlat": 51.4812033,
+    "minlon": -0.1108970,
+    "maxlat": 51.4813787,
+    "maxlon": -0.1108519
+  },
+  "nodes": [
+    110247410,
+    6391501630,
+    4202836241
+  ],
+  "geometry": [
+    { "lat": 51.4812033, "lon": -0.1108519 },
+    { "lat": 51.4812675, "lon": -0.1108616 },
+    { "lat": 51.4813787, "lon": -0.1108970 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway": "shared",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 682488215,
+  "bounds": {
+    "minlat": 51.4812343,
+    "minlon": -0.1107099,
+    "maxlat": 51.4812977,
+    "maxlon": -0.1107097
+  },
+  "nodes": [
+    6391501625,
+    7939010911
+  ],
+  "geometry": [
+    { "lat": 51.4812977, "lon": -0.1107099 },
+    { "lat": 51.4812343, "lon": -0.1107097 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 699517822,
+  "bounds": {
+    "minlat": 51.4813787,
+    "minlon": -0.1110032,
+    "maxlat": 51.4815143,
+    "maxlon": -0.1108970
+  },
+  "nodes": [
+    2211033264,
+    4202836241
+  ],
+  "geometry": [
+    { "lat": 51.4815143, "lon": -0.1110032 },
+    { "lat": 51.4813787, "lon": -0.1108970 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway": "lane",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 744514098,
+  "bounds": {
+    "minlat": 51.4816314,
+    "minlon": -0.1114448,
+    "maxlat": 51.4823490,
+    "maxlon": -0.1111118
+  },
+  "nodes": [
+    6967968866,
+    110247143,
+    6391501622,
+    2211033263,
+    2211033266,
+    2211033268,
+    6391501610
+  ],
+  "geometry": [
+    { "lat": 51.4823490, "lon": -0.1114448 },
+    { "lat": 51.4821561, "lon": -0.1114119 },
+    { "lat": 51.4820497, "lon": -0.1113834 },
+    { "lat": 51.4819349, "lon": -0.1113256 },
+    { "lat": 51.4818254, "lon": -0.1112510 },
+    { "lat": 51.4816763, "lon": -0.1111499 },
+    { "lat": 51.4816314, "lon": -0.1111118 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway": "separate",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 744514100,
+  "bounds": {
+    "minlat": 51.4827223,
+    "minlon": -0.1116466,
+    "maxlat": 51.4829243,
+    "maxlon": -0.1114319
+  },
+  "nodes": [
+    6967968848,
+    6967968863,
+    8960609688,
+    8960473834,
+    108195
+  ],
+  "geometry": [
+    { "lat": 51.4829243, "lon": -0.1114319 },
+    { "lat": 51.4828763, "lon": -0.1114934 },
+    { "lat": 51.4828567, "lon": -0.1115129 },
+    { "lat": 51.4828224, "lon": -0.1115471 },
+    { "lat": 51.4827223, "lon": -0.1116466 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "separate",
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 744514102,
+  "bounds": {
+    "minlat": 51.4820008,
+    "minlon": -0.1122119,
+    "maxlat": 51.4822087,
+    "maxlon": -0.1120424
+  },
+  "nodes": [
+    4225998635,
+    6470898678,
+    6967968856,
+    481643779,
+    8982713133
+  ],
+  "geometry": [
+    { "lat": 51.4822087, "lon": -0.1120424 },
+    { "lat": 51.4821391, "lon": -0.1120975 },
+    { "lat": 51.4820809, "lon": -0.1121534 },
+    { "lat": 51.4820510, "lon": -0.1121786 },
+    { "lat": 51.4820008, "lon": -0.1122119 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 744514103,
+  "bounds": {
+    "minlat": 51.4820260,
+    "minlon": -0.1123689,
+    "maxlat": 51.4821695,
+    "maxlon": -0.1122575
+  },
+  "nodes": [
+    8982713134,
+    6967968864,
+    6967968868,
+    6967968858
+  ],
+  "geometry": [
+    { "lat": 51.4820260, "lon": -0.1123689 },
+    { "lat": 51.4820792, "lon": -0.1123276 },
+    { "lat": 51.4821510, "lon": -0.1122762 },
+    { "lat": 51.4821695, "lon": -0.1122575 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 744514104,
+  "bounds": {
+    "minlat": 51.4823490,
+    "minlon": -0.1114504,
+    "maxlat": 51.4823764,
+    "maxlon": -0.1114448
+  },
+  "nodes": [
+    6967968855,
+    6967968866
+  ],
+  "geometry": [
+    { "lat": 51.4823764, "lon": -0.1114504 },
+    { "lat": 51.4823490, "lon": -0.1114448 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway": "separate",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 744514105,
+  "bounds": {
+    "minlat": 51.4822087,
+    "minlon": -0.1120424,
+    "maxlat": 51.4824137,
+    "maxlon": -0.1118701
+  },
+  "nodes": [
+    5437105196,
+    4225998635
+  ],
+  "geometry": [
+    { "lat": 51.4824137, "lon": -0.1118701 },
+    { "lat": 51.4822087, "lon": -0.1120424 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 744514106,
+  "bounds": {
+    "minlat": 51.4824137,
+    "minlon": -0.1118701,
+    "maxlat": 51.4826635,
+    "maxlon": -0.1117052
+  },
+  "nodes": [
+    6967968844,
+    6967968869,
+    6967968852,
+    5437105196
+  ],
+  "geometry": [
+    { "lat": 51.4826635, "lon": -0.1117052 },
+    { "lat": 51.4826129, "lon": -0.1117238 },
+    { "lat": 51.4825281, "lon": -0.1117790 },
+    { "lat": 51.4824137, "lon": -0.1118701 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 744514108,
+  "bounds": {
+    "minlat": 51.4821695,
+    "minlon": -0.1122575,
+    "maxlat": 51.4826635,
+    "maxlon": -0.1117052
+  },
+  "nodes": [
+    6967968858,
+    8960473837,
+    3818612784,
+    6967968846,
+    6967968844
+  ],
+  "geometry": [
+    { "lat": 51.4821695, "lon": -0.1122575 },
+    { "lat": 51.4825288, "lon": -0.1119004 },
+    { "lat": 51.4825549, "lon": -0.1118665 },
+    { "lat": 51.4826344, "lon": -0.1117660 },
+    { "lat": 51.4826635, "lon": -0.1117052 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 744514110,
+  "bounds": {
+    "minlat": 51.4825648,
+    "minlon": -0.1116466,
+    "maxlat": 51.4827223,
+    "maxlon": -0.1115858
+  },
+  "nodes": [
+    6967968861,
+    108195
+  ],
+  "geometry": [
+    { "lat": 51.4825648, "lon": -0.1115858 },
+    { "lat": 51.4827223, "lon": -0.1116466 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "class:bicycle:commute": "1",
+    "cycleway": "separate",
+    "cycleway:left": "lane",
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 744514111,
+  "bounds": {
+    "minlat": 51.4824131,
+    "minlon": -0.1115858,
+    "maxlat": 51.4825648,
+    "maxlon": -0.1115111
+  },
+  "nodes": [
+    9754243270,
+    9754243269,
+    2751695457,
+    10151585796,
+    6967968870,
+    9754243268,
+    9754243266,
+    9754243267,
+    9754243265,
+    6967968861
+  ],
+  "geometry": [
+    { "lat": 51.4824131, "lon": -0.1115111 },
+    { "lat": 51.4824220, "lon": -0.1115115 },
+    { "lat": 51.4824375, "lon": -0.1115146 },
+    { "lat": 51.4825017, "lon": -0.1115350 },
+    { "lat": 51.4825366, "lon": -0.1115552 },
+    { "lat": 51.4825529, "lon": -0.1115688 },
+    { "lat": 51.4825565, "lon": -0.1115729 },
+    { "lat": 51.4825609, "lon": -0.1115786 },
+    { "lat": 51.4825628, "lon": -0.1115816 },
+    { "lat": 51.4825648, "lon": -0.1115858 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "class:bicycle:commute": "1",
+    "cycleway": "separate",
+    "foot": "yes",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 810111691,
+  "bounds": {
+    "minlat": 51.4803950,
+    "minlon": -0.1144971,
+    "maxlat": 51.4806974,
+    "maxlon": -0.1139091
+  },
+  "nodes": [
+    13530064259,
+    9855995882,
+    10238059989,
+    33228960
+  ],
+  "geometry": [
+    { "lat": 51.4806974, "lon": -0.1144971 },
+    { "lat": 51.4804454, "lon": -0.1140073 },
+    { "lat": 51.4804303, "lon": -0.1139778 },
+    { "lat": 51.4803950, "lon": -0.1139091 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Claylands Road",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 818389283,
+  "bounds": {
+    "minlat": 51.4801884,
+    "minlon": -0.1141367,
+    "maxlat": 51.4803084,
+    "maxlon": -0.1140045
+  },
+  "nodes": [
+    10238059988,
+    4222655651
+  ],
+  "geometry": [
+    { "lat": 51.4803084, "lon": -0.1140045 },
+    { "lat": 51.4801884, "lon": -0.1141367 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 851121214,
+  "bounds": {
+    "minlat": 51.4809530,
+    "minlon": -0.1108220,
+    "maxlat": 51.4812343,
+    "maxlon": -0.1107095
+  },
+  "nodes": [
+    7939010911,
+    6391501609,
+    6391557081,
+    6391501606,
+    6391557079,
+    6391501629,
+    6391501604
+  ],
+  "geometry": [
+    { "lat": 51.4812343, "lon": -0.1107097 },
+    { "lat": 51.4811894, "lon": -0.1107095 },
+    { "lat": 51.4811264, "lon": -0.1107180 },
+    { "lat": 51.4810930, "lon": -0.1107224 },
+    { "lat": 51.4810463, "lon": -0.1107312 },
+    { "lat": 51.4809894, "lon": -0.1107494 },
+    { "lat": 51.4809530, "lon": -0.1108220 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 905937599,
+  "bounds": {
+    "minlat": 51.4801278,
+    "minlon": -0.1082839,
+    "maxlat": 51.4801473,
+    "maxlon": -0.1082710
+  },
+  "nodes": [
+    5374083454,
+    8412947513
+  ],
+  "geometry": [
+    { "lat": 51.4801278, "lon": -0.1082710 },
+    { "lat": 51.4801473, "lon": -0.1082839 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Foxley Road",
+    "oneway": "yes",
+    "postal_code": "SW9",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 905942129,
+  "bounds": {
+    "minlat": 51.4811491,
+    "minlon": -0.1103807,
+    "maxlat": 51.4811629,
+    "maxlon": -0.1103471
+  },
+  "nodes": [
+    110247281,
+    8413011219
+  ],
+  "geometry": [
+    { "lat": 51.4811629, "lon": -0.1103807 },
+    { "lat": 51.4811491, "lon": -0.1103471 }
+  ],
+  "tags": {
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905942130,
+  "bounds": {
+    "minlat": 51.4809688,
+    "minlon": -0.1103471,
+    "maxlat": 51.4811491,
+    "maxlon": -0.1099125
+  },
+  "nodes": [
+    8413011219,
+    5437105199,
+    21505289
+  ],
+  "geometry": [
+    { "lat": 51.4811491, "lon": -0.1103471 },
+    { "lat": 51.4810286, "lon": -0.1100594 },
+    { "lat": 51.4809688, "lon": -0.1099125 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:width": "1.25",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905942131,
+  "bounds": {
+    "minlat": 51.4807807,
+    "minlon": -0.1099125,
+    "maxlat": 51.4809688,
+    "maxlon": -0.1094690
+  },
+  "nodes": [
+    21505289,
+    8412981594,
+    8412981596,
+    8412981595,
+    8413011220
+  ],
+  "geometry": [
+    { "lat": 51.4809688, "lon": -0.1099125 },
+    { "lat": 51.4808621, "lon": -0.1096608 },
+    { "lat": 51.4808405, "lon": -0.1096102 },
+    { "lat": 51.4808182, "lon": -0.1095575 },
+    { "lat": 51.4807807, "lon": -0.1094690 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905942132,
+  "bounds": {
+    "minlat": 51.4806349,
+    "minlon": -0.1094690,
+    "maxlat": 51.4807807,
+    "maxlon": -0.1091187
+  },
+  "nodes": [
+    8413011220,
+    5437105198,
+    1030991580
+  ],
+  "geometry": [
+    { "lat": 51.4807807, "lon": -0.1094690 },
+    { "lat": 51.4807102, "lon": -0.1093016 },
+    { "lat": 51.4806349, "lon": -0.1091187 }
+  ],
+  "tags": {
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905942400,
+  "bounds": {
+    "minlat": 51.4804704,
+    "minlon": -0.1091187,
+    "maxlat": 51.4806349,
+    "maxlon": -0.1087058
+  },
+  "nodes": [
+    1030991580,
+    1821820223
+  ],
+  "geometry": [
+    { "lat": 51.4806349, "lon": -0.1091187 },
+    { "lat": 51.4804704, "lon": -0.1087058 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:width": "1.25",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905942401,
+  "bounds": {
+    "minlat": 51.4803496,
+    "minlon": -0.1084668,
+    "maxlat": 51.4803761,
+    "maxlon": -0.1083982
+  },
+  "nodes": [
+    5374085482,
+    21505288
+  ],
+  "geometry": [
+    { "lat": 51.4803761, "lon": -0.1084668 },
+    { "lat": 51.4803496, "lon": -0.1083982 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905942403,
+  "bounds": {
+    "minlat": 51.4803761,
+    "minlon": -0.1085900,
+    "maxlat": 51.4804246,
+    "maxlon": -0.1084668
+  },
+  "nodes": [
+    7995309665,
+    8412947516,
+    5374085482
+  ],
+  "geometry": [
+    { "lat": 51.4804246, "lon": -0.1085900 },
+    { "lat": 51.4803984, "lon": -0.1085235 },
+    { "lat": 51.4803761, "lon": -0.1084668 }
+  ],
+  "tags": {
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905944770,
+  "bounds": {
+    "minlat": 51.4797592,
+    "minlon": -0.1079797,
+    "maxlat": 51.4801724,
+    "maxlon": -0.1069502
+  },
+  "nodes": [
+    5374083467,
+    8413373339
+  ],
+  "geometry": [
+    { "lat": 51.4801724, "lon": -0.1079797 },
+    { "lat": 51.4797592, "lon": -0.1069502 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "cycleway:left": "lane",
+    "cycleway:left:width": "1.25",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905944771,
+  "bounds": {
+    "minlat": 51.4801724,
+    "minlon": -0.1080319,
+    "maxlat": 51.4801937,
+    "maxlon": -0.1079797
+  },
+  "nodes": [
+    8412978817,
+    5374083467
+  ],
+  "geometry": [
+    { "lat": 51.4801937, "lon": -0.1080319 },
+    { "lat": 51.4801724, "lon": -0.1079797 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 905944772,
+  "bounds": {
+    "minlat": 51.4801937,
+    "minlon": -0.1082116,
+    "maxlat": 51.4802702,
+    "maxlon": -0.1080319
+  },
+  "nodes": [
+    5374083459,
+    5374083457,
+    8412978817
+  ],
+  "geometry": [
+    { "lat": 51.4802702, "lon": -0.1082116 },
+    { "lat": 51.4802192, "lon": -0.1080911 },
+    { "lat": 51.4801937, "lon": -0.1080319 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 968531508,
+  "bounds": {
+    "minlat": 51.4818025,
+    "minlon": -0.1125321,
+    "maxlat": 51.4820094,
+    "maxlon": -0.1123817
+  },
+  "nodes": [
+    6470898680,
+    8960572192,
+    481643776,
+    8960473858,
+    8982713136
+  ],
+  "geometry": [
+    { "lat": 51.4818025, "lon": -0.1125321 },
+    { "lat": 51.4818698, "lon": -0.1124949 },
+    { "lat": 51.4818911, "lon": -0.1124738 },
+    { "lat": 51.4819467, "lon": -0.1124302 },
+    { "lat": 51.4820094, "lon": -0.1123817 }
+  ],
+  "tags": {
+    "cycleway:est_width": "1.2",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 968531509,
+  "bounds": {
+    "minlat": 51.4816519,
+    "minlon": -0.1125826,
+    "maxlat": 51.4818025,
+    "maxlon": -0.1125321
+  },
+  "nodes": [
+    8960473860,
+    8960473852,
+    6470898680
+  ],
+  "geometry": [
+    { "lat": 51.4816519, "lon": -0.1125826 },
+    { "lat": 51.4817259, "lon": -0.1125632 },
+    { "lat": 51.4818025, "lon": -0.1125321 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:est_width": "1.2",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 968531510,
+  "bounds": {
+    "minlat": 51.4819475,
+    "minlon": -0.1122525,
+    "maxlat": 51.4820008,
+    "maxlon": -0.1122119
+  },
+  "nodes": [
+    8982713133,
+    8982713135
+  ],
+  "geometry": [
+    { "lat": 51.4820008, "lon": -0.1122119 },
+    { "lat": 51.4819475, "lon": -0.1122525 }
+  ],
+  "tags": {
+    "cycleway:est_width": "1.2",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 968550258,
+  "bounds": {
+    "minlat": 51.4817783,
+    "minlon": -0.1119874,
+    "maxlat": 51.4818347,
+    "maxlon": -0.1118503
+  },
+  "nodes": [
+    6470898677,
+    8960661013
+  ],
+  "geometry": [
+    { "lat": 51.4818347, "lon": -0.1119874 },
+    { "lat": 51.4817783, "lon": -0.1118503 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 968550259,
+  "bounds": {
+    "minlat": 51.4818347,
+    "minlon": -0.1121369,
+    "maxlat": 51.4818928,
+    "maxlon": -0.1119874
+  },
+  "nodes": [
+    9239173446,
+    8960473859,
+    6470898677
+  ],
+  "geometry": [
+    { "lat": 51.4818928, "lon": -0.1121369 },
+    { "lat": 51.4818675, "lon": -0.1120766 },
+    { "lat": 51.4818347, "lon": -0.1119874 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:right": "lane",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 970591110,
+  "bounds": {
+    "minlat": 51.4819475,
+    "minlon": -0.1123817,
+    "maxlat": 51.4820094,
+    "maxlon": -0.1122525
+  },
+  "nodes": [
+    8982713136,
+    8982713135
+  ],
+  "geometry": [
+    { "lat": 51.4820094, "lon": -0.1123817 },
+    { "lat": 51.4819475, "lon": -0.1122525 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Harleyford Street",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk": "no",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 970591111,
+  "bounds": {
+    "minlat": 51.4820094,
+    "minlon": -0.1123817,
+    "maxlat": 51.4820260,
+    "maxlon": -0.1123689
+  },
+  "nodes": [
+    8982713136,
+    8982713134
+  ],
+  "geometry": [
+    { "lat": 51.4820094, "lon": -0.1123817 },
+    { "lat": 51.4820260, "lon": -0.1123689 }
+  ],
+  "tags": {
+    "cycleway:est_width": "1.2",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk": "left",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 970591112,
+  "bounds": {
+    "minlat": 51.4817557,
+    "minlon": -0.1124176,
+    "maxlat": 51.4819475,
+    "maxlon": -0.1122525
+  },
+  "nodes": [
+    8982713135,
+    8960473851,
+    8960473857,
+    9239141905
+  ],
+  "geometry": [
+    { "lat": 51.4819475, "lon": -0.1122525 },
+    { "lat": 51.4818927, "lon": -0.1122875 },
+    { "lat": 51.4818024, "lon": -0.1123740 },
+    { "lat": 51.4817557, "lon": -0.1124176 }
+  ],
+  "tags": {
+    "cycleway:est_width": "1.2",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 974018054,
+  "bounds": {
+    "minlat": 51.4804246,
+    "minlon": -0.1087058,
+    "maxlat": 51.4804704,
+    "maxlon": -0.1085900
+  },
+  "nodes": [
+    1821820223,
+    7995309665
+  ],
+  "geometry": [
+    { "lat": 51.4804704, "lon": -0.1087058 },
+    { "lat": 51.4804246, "lon": -0.1085900 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:width": "1.25",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 1000858513,
+  "bounds": {
+    "minlat": 51.4813730,
+    "minlon": -0.1138691,
+    "maxlat": 51.4818332,
+    "maxlon": -0.1128241
+  },
+  "nodes": [
+    110247941,
+    1937709530,
+    9217208282,
+    2996746238,
+    2996746237,
+    110247942,
+    2996746233,
+    2996745032,
+    9217208285,
+    9217208272,
+    110247943
+  ],
+  "geometry": [
+    { "lat": 51.4818332, "lon": -0.1138691 },
+    { "lat": 51.4817156, "lon": -0.1136789 },
+    { "lat": 51.4816924, "lon": -0.1136121 },
+    { "lat": 51.4816801, "lon": -0.1135472 },
+    { "lat": 51.4816698, "lon": -0.1134664 },
+    { "lat": 51.4816337, "lon": -0.1133877 },
+    { "lat": 51.4815074, "lon": -0.1131688 },
+    { "lat": 51.4814682, "lon": -0.1130893 },
+    { "lat": 51.4814247, "lon": -0.1130011 },
+    { "lat": 51.4814093, "lon": -0.1129699 },
+    { "lat": 51.4813730, "lon": -0.1128241 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Hanover Gardens",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1004755339,
+  "bounds": {
+    "minlat": 51.4816035,
+    "minlon": -0.1074890,
+    "maxlat": 51.4817658,
+    "maxlon": -0.1073686
+  },
+  "nodes": [
+    9270318560,
+    105893940,
+    105893922
+  ],
+  "geometry": [
+    { "lat": 51.4817658, "lon": -0.1073686 },
+    { "lat": 51.4816856, "lon": -0.1074436 },
+    { "lat": 51.4816035, "lon": -0.1074890 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St. Agnes Place",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "traffic_calming": "cushion",
+    "wikidata": "Q3434779"
+  }
+},
+{
+  "type": "way",
+  "id": 1004755340,
+  "bounds": {
+    "minlat": 51.4817658,
+    "minlon": -0.1073686,
+    "maxlat": 51.4822344,
+    "maxlon": -0.1072569
+  },
+  "nodes": [
+    9270318561,
+    9358081700,
+    370407042,
+    9358081698,
+    9358081699,
+    26546294,
+    6380796253,
+    9270318562,
+    4785226422,
+    4785226421,
+    9270318560
+  ],
+  "geometry": [
+    { "lat": 51.4822344, "lon": -0.1073114 },
+    { "lat": 51.4822066, "lon": -0.1073168 },
+    { "lat": 51.4821817, "lon": -0.1073094 },
+    { "lat": 51.4821577, "lon": -0.1073032 },
+    { "lat": 51.4821349, "lon": -0.1072838 },
+    { "lat": 51.4820176, "lon": -0.1072668 },
+    { "lat": 51.4819733, "lon": -0.1072569 },
+    { "lat": 51.4819207, "lon": -0.1072671 },
+    { "lat": 51.4818778, "lon": -0.1072815 },
+    { "lat": 51.4817930, "lon": -0.1073345 },
+    { "lat": 51.4817658, "lon": -0.1073686 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St. Agnes Place",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "paving_stones",
+    "traffic_calming": "cushion",
+    "wikidata": "Q3434779"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801469,
+  "bounds": {
+    "minlat": 51.4804463,
+    "minlon": -0.1138491,
+    "maxlat": 51.4807532,
+    "maxlon": -0.1134906
+  },
+  "nodes": [
+    9288710210,
+    10238060807
+  ],
+  "geometry": [
+    { "lat": 51.4807532, "lon": -0.1134906 },
+    { "lat": 51.4804463, "lon": -0.1138491 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801470,
+  "bounds": {
+    "minlat": 51.4807532,
+    "minlon": -0.1134906,
+    "maxlat": 51.4808799,
+    "maxlon": -0.1133425
+  },
+  "nodes": [
+    9288710216,
+    9288710210
+  ],
+  "geometry": [
+    { "lat": 51.4808799, "lon": -0.1133425 },
+    { "lat": 51.4807532, "lon": -0.1134906 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:right": "lane",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801471,
+  "bounds": {
+    "minlat": 51.4815845,
+    "minlon": -0.1126370,
+    "maxlat": 51.4816519,
+    "maxlon": -0.1125826
+  },
+  "nodes": [
+    8960473860,
+    4225998613
+  ],
+  "geometry": [
+    { "lat": 51.4816519, "lon": -0.1125826 },
+    { "lat": 51.4815845, "lon": -0.1126370 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "lane",
+    "cycleway:left:est_width": "1.2",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801472,
+  "bounds": {
+    "minlat": 51.4811096,
+    "minlon": -0.1130843,
+    "maxlat": 51.4811854,
+    "maxlon": -0.1130033
+  },
+  "nodes": [
+    9288710212,
+    9288710215
+  ],
+  "geometry": [
+    { "lat": 51.4811854, "lon": -0.1130033 },
+    { "lat": 51.4811096, "lon": -0.1130843 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "lane",
+    "cycleway:left:est_width": "1.2",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801473,
+  "bounds": {
+    "minlat": 51.4811854,
+    "minlon": -0.1130033,
+    "maxlat": 51.4812777,
+    "maxlon": -0.1129171
+  },
+  "nodes": [
+    9288710213,
+    9239173468,
+    9288710212
+  ],
+  "geometry": [
+    { "lat": 51.4812777, "lon": -0.1129171 },
+    { "lat": 51.4812106, "lon": -0.1129790 },
+    { "lat": 51.4811854, "lon": -0.1130033 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:left:est_width": "1.2",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801474,
+  "bounds": {
+    "minlat": 51.4812777,
+    "minlon": -0.1129171,
+    "maxlat": 51.4814262,
+    "maxlon": -0.1127741
+  },
+  "nodes": [
+    9288710214,
+    110247943,
+    9288710213
+  ],
+  "geometry": [
+    { "lat": 51.4814262, "lon": -0.1127741 },
+    { "lat": 51.4813730, "lon": -0.1128241 },
+    { "lat": 51.4812777, "lon": -0.1129171 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801475,
+  "bounds": {
+    "minlat": 51.4810259,
+    "minlon": -0.1131777,
+    "maxlat": 51.4811096,
+    "maxlon": -0.1130843
+  },
+  "nodes": [
+    9288710215,
+    110248120,
+    33213272
+  ],
+  "geometry": [
+    { "lat": 51.4811096, "lon": -0.1130843 },
+    { "lat": 51.4810435, "lon": -0.1131595 },
+    { "lat": 51.4810259, "lon": -0.1131777 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:est_width": "1.2",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1006801476,
+  "bounds": {
+    "minlat": 51.4809465,
+    "minlon": -0.1132615,
+    "maxlat": 51.4810259,
+    "maxlon": -0.1131777
+  },
+  "nodes": [
+    33213272,
+    9288713217
+  ],
+  "geometry": [
+    { "lat": 51.4810259, "lon": -0.1131777 },
+    { "lat": 51.4809465, "lon": -0.1132615 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1007077103,
+  "bounds": {
+    "minlat": 51.4816519,
+    "minlon": -0.1125826,
+    "maxlat": 51.4817557,
+    "maxlon": -0.1124176
+  },
+  "nodes": [
+    9239141905,
+    10957797503,
+    8960473850,
+    8960473860
+  ],
+  "geometry": [
+    { "lat": 51.4817557, "lon": -0.1124176 },
+    { "lat": 51.4817228, "lon": -0.1124637 },
+    { "lat": 51.4816874, "lon": -0.1125344 },
+    { "lat": 51.4816519, "lon": -0.1125826 }
+  ],
+  "tags": {
+    "cycleway:est_width": "1.2",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1014324826,
+  "bounds": {
+    "minlat": 51.4829849,
+    "minlon": -0.1073400,
+    "maxlat": 51.4830553,
+    "maxlon": -0.1071724
+  },
+  "nodes": [
+    9358081686,
+    9358081687
+  ],
+  "geometry": [
+    { "lat": 51.4830553, "lon": -0.1073400 },
+    { "lat": 51.4829849, "lon": -0.1071724 }
+  ],
+  "tags": {
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 1014324827,
+  "bounds": {
+    "minlat": 51.4830830,
+    "minlon": -0.1068174,
+    "maxlat": 51.4831477,
+    "maxlon": -0.1067270
+  },
+  "nodes": [
+    9358081705,
+    9358081706
+  ],
+  "geometry": [
+    { "lat": 51.4830830, "lon": -0.1068174 },
+    { "lat": 51.4831477, "lon": -0.1067270 }
+  ],
+  "tags": {
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 1021328794,
+  "bounds": {
+    "minlat": 51.4825389,
+    "minlon": -0.1134908,
+    "maxlat": 51.4827750,
+    "maxlon": -0.1130395
+  },
+  "nodes": [
+    3654005550,
+    1344187936,
+    6029529950,
+    6029529951,
+    5437105193,
+    3654005553
+  ],
+  "geometry": [
+    { "lat": 51.4827750, "lon": -0.1134908 },
+    { "lat": 51.4827567, "lon": -0.1134122 },
+    { "lat": 51.4827118, "lon": -0.1132866 },
+    { "lat": 51.4826304, "lon": -0.1131571 },
+    { "lat": 51.4825748, "lon": -0.1130817 },
+    { "lat": 51.4825389, "lon": -0.1130395 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Harleyford Street",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1065476894,
+  "bounds": {
+    "minlat": 51.4818928,
+    "minlon": -0.1122525,
+    "maxlat": 51.4819475,
+    "maxlon": -0.1121369
+  },
+  "nodes": [
+    8982713135,
+    9239173446
+  ],
+  "geometry": [
+    { "lat": 51.4819475, "lon": -0.1122525 },
+    { "lat": 51.4818928, "lon": -0.1121369 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 1109963720,
+  "bounds": {
+    "minlat": 51.4823764,
+    "minlon": -0.1115111,
+    "maxlat": 51.4824131,
+    "maxlon": -0.1114504
+  },
+  "nodes": [
+    6967968855,
+    10957797504,
+    10957854605,
+    10957854606,
+    9754243271,
+    9754243272,
+    9754243270
+  ],
+  "geometry": [
+    { "lat": 51.4823764, "lon": -0.1114504 },
+    { "lat": 51.4823836, "lon": -0.1114558 },
+    { "lat": 51.4823907, "lon": -0.1114682 },
+    { "lat": 51.4823970, "lon": -0.1114870 },
+    { "lat": 51.4824013, "lon": -0.1114991 },
+    { "lat": 51.4824055, "lon": -0.1115070 },
+    { "lat": 51.4824131, "lon": -0.1115111 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway": "separate",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1117228784,
+  "bounds": {
+    "minlat": 51.4812977,
+    "minlon": -0.1107568,
+    "maxlat": 51.4813180,
+    "maxlon": -0.1107099
+  },
+  "nodes": [
+    10218369045,
+    6391501625
+  ],
+  "geometry": [
+    { "lat": 51.4813180, "lon": -0.1107568 },
+    { "lat": 51.4812977, "lon": -0.1107099 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 1118018425,
+  "bounds": {
+    "minlat": 51.4805978,
+    "minlon": -0.1110104,
+    "maxlat": 51.4809530,
+    "maxlon": -0.1108220
+  },
+  "nodes": [
+    6391501604,
+    10225291083,
+    33213267,
+    4703199275,
+    10225291093
+  ],
+  "geometry": [
+    { "lat": 51.4809530, "lon": -0.1108220 },
+    { "lat": 51.4809184, "lon": -0.1108345 },
+    { "lat": 51.4808904, "lon": -0.1108497 },
+    { "lat": 51.4806783, "lon": -0.1109638 },
+    { "lat": 51.4805978, "lon": -0.1110104 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "cycleway": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1118018426,
+  "bounds": {
+    "minlat": 51.4797024,
+    "minlon": -0.1115853,
+    "maxlat": 51.4805978,
+    "maxlon": -0.1110104
+  },
+  "nodes": [
+    10225291093,
+    4703199274,
+    4703199273,
+    4703199272,
+    10181100258,
+    33213275
+  ],
+  "geometry": [
+    { "lat": 51.4805978, "lon": -0.1110104 },
+    { "lat": 51.4805805, "lon": -0.1110212 },
+    { "lat": 51.4804537, "lon": -0.1111027 },
+    { "lat": 51.4803315, "lon": -0.1111795 },
+    { "lat": 51.4801035, "lon": -0.1113266 },
+    { "lat": 51.4797024, "lon": -0.1115853 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "class:bicycle:commute": "1",
+    "cycleway": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1118018427,
+  "bounds": {
+    "minlat": 51.4792324,
+    "minlon": -0.1117827,
+    "maxlat": 51.4797024,
+    "maxlon": -0.1115853
+  },
+  "nodes": [
+    33213275,
+    33213285,
+    6391501613,
+    3022266653,
+    6391501627,
+    33213265
+  ],
+  "geometry": [
+    { "lat": 51.4797024, "lon": -0.1115853 },
+    { "lat": 51.4795956, "lon": -0.1116440 },
+    { "lat": 51.4794617, "lon": -0.1116943 },
+    { "lat": 51.4794215, "lon": -0.1117100 },
+    { "lat": 51.4793814, "lon": -0.1117252 },
+    { "lat": 51.4792324, "lon": -0.1117827 }
+  ],
+  "tags": {
+    "class:bicycle:commute": "1",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1118663176,
+  "bounds": {
+    "minlat": 51.4784402,
+    "minlon": -0.1120719,
+    "maxlat": 51.4792324,
+    "maxlon": -0.1117827
+  },
+  "nodes": [
+    33213265,
+    10225291112,
+    33213252,
+    33213249
+  ],
+  "geometry": [
+    { "lat": 51.4792324, "lon": -0.1117827 },
+    { "lat": 51.4790404, "lon": -0.1118485 },
+    { "lat": 51.4787336, "lon": -0.1119646 },
+    { "lat": 51.4784402, "lon": -0.1120719 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "class:bicycle:commute": "1",
+    "cycleway": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Brixton Road",
+    "name:etymology:wikidata": "Q146690",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A23",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1119387876,
+  "bounds": {
+    "minlat": 51.4797906,
+    "minlon": -0.1145817,
+    "maxlat": 51.4801884,
+    "maxlon": -0.1141367
+  },
+  "nodes": [
+    4222655651,
+    5437105191,
+    10238030965
+  ],
+  "geometry": [
+    { "lat": 51.4801884, "lon": -0.1141367 },
+    { "lat": 51.4800196, "lon": -0.1143255 },
+    { "lat": 51.4797906, "lon": -0.1145817 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1119392135,
+  "bounds": {
+    "minlat": 51.4803084,
+    "minlon": -0.1140045,
+    "maxlat": 51.4803950,
+    "maxlon": -0.1139091
+  },
+  "nodes": [
+    33228960,
+    10238059988
+  ],
+  "geometry": [
+    { "lat": 51.4803950, "lon": -0.1139091 },
+    { "lat": 51.4803084, "lon": -0.1140045 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "lane",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1119392347,
+  "bounds": {
+    "minlat": 51.4803950,
+    "minlon": -0.1139091,
+    "maxlat": 51.4804463,
+    "maxlon": -0.1138491
+  },
+  "nodes": [
+    10238060807,
+    33228960
+  ],
+  "geometry": [
+    { "lat": 51.4804463, "lon": -0.1138491 },
+    { "lat": 51.4803950, "lon": -0.1139091 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "lane",
+    "highway": "trunk",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Clapham Road",
+    "name:etymology:wikidata": "Q146659",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1208348680,
+  "bounds": {
+    "minlat": 51.4802702,
+    "minlon": -0.1082572,
+    "maxlat": 51.4802908,
+    "maxlon": -0.1082116
+  },
+  "nodes": [
+    5374083438,
+    5374083459
+  ],
+  "geometry": [
+    { "lat": 51.4802908, "lon": -0.1082572 },
+    { "lat": 51.4802702, "lon": -0.1082116 }
+  ],
+  "tags": {
+    "cycleway:width": "1.25",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Camberwell New Road",
+    "name:etymology:wikidata": "Q385060",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q66809727"
+  }
+},
+{
+  "type": "way",
+  "id": 1219733097,
+  "bounds": {
+    "minlat": 51.4834143,
+    "minlon": -0.1111289,
+    "maxlat": 51.4834795,
+    "maxlon": -0.1109782
+  },
+  "nodes": [
+    11302024715,
+    10176603240,
+    3818612776,
+    289009576
+  ],
+  "geometry": [
+    { "lat": 51.4834795, "lon": -0.1111289 },
+    { "lat": 51.4834700, "lon": -0.1111095 },
+    { "lat": 51.4834548, "lon": -0.1110745 },
+    { "lat": 51.4834143, "lon": -0.1109782 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Magee Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "traffic_intervention": "school_street"
+  }
+},
+{
+  "type": "way",
+  "id": 1219733098,
+  "bounds": {
+    "minlat": 51.4834795,
+    "minlon": -0.1111653,
+    "maxlat": 51.4834972,
+    "maxlon": -0.1111289
+  },
+  "nodes": [
+    11302024714,
+    10176603241,
+    11302024715
+  ],
+  "geometry": [
+    { "lat": 51.4834972, "lon": -0.1111653 },
+    { "lat": 51.4834829, "lon": -0.1111359 },
+    { "lat": 51.4834795, "lon": -0.1111289 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:oneway": "-1",
+    "highway": "residential",
+    "lanes": "1",
+    "maxspeed": "20 mph",
+    "name": "Magee Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "traffic_intervention": "school_street"
+  }
+},
+{
+  "type": "way",
+  "id": 1234357010,
+  "bounds": {
+    "minlat": 51.4838090,
+    "minlon": -0.1123659,
+    "maxlat": 51.4840850,
+    "maxlon": -0.1118232
+  },
+  "nodes": [
+    33228986,
+    10154314315,
+    12666671877,
+    12583299047,
+    672965191
+  ],
+  "geometry": [
+    { "lat": 51.4840850, "lon": -0.1123659 },
+    { "lat": 51.4840700, "lon": -0.1123479 },
+    { "lat": 51.4840446, "lon": -0.1123175 },
+    { "lat": 51.4840256, "lon": -0.1122946 },
+    { "lat": 51.4838090, "lon": -0.1118232 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "foot": "yes",
+    "highway": "residential",
+    "horse": "yes",
+    "lanes": "1",
+    "maxspeed": "20 mph",
+    "motor_vehicle": "yes",
+    "motor_vehicle:conditional": "no @ (Mo-Fr 08:15-09:15 \"term times\"; Mo-Fr 14:45-15:45 \"term times\")",
+    "name": "Magee Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "traffic_intervention": "school_street"
+  }
+},
+{
+  "type": "way",
+  "id": 1235286912,
+  "bounds": {
+    "minlat": 51.4803982,
+    "minlon": -0.1082666,
+    "maxlat": 51.4804193,
+    "maxlon": -0.1079757
+  },
+  "nodes": [
+    5374083452,
+    5374083466,
+    5374083441
+  ],
+  "geometry": [
+    { "lat": 51.4803982, "lon": -0.1082666 },
+    { "lat": 51.4804193, "lon": -0.1080537 },
+    { "lat": 51.4804124, "lon": -0.1079757 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Bolton Crescent",
+    "old_name": "St Marks Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1263631549,
+  "bounds": {
+    "minlat": 51.4845284,
+    "minlon": -0.1097885,
+    "maxlat": 51.4845606,
+    "maxlon": -0.1097507
+  },
+  "nodes": [
+    3818612778,
+    11740332027
+  ],
+  "geometry": [
+    { "lat": 51.4845606, "lon": -0.1097507 },
+    { "lat": 51.4845284, "lon": -0.1097885 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1263631550,
+  "bounds": {
+    "minlat": 51.4841821,
+    "minlon": -0.1102057,
+    "maxlat": 51.4842858,
+    "maxlon": -0.1100932
+  },
+  "nodes": [
+    5267096379,
+    11740332026
+  ],
+  "geometry": [
+    { "lat": 51.4842858, "lon": -0.1100932 },
+    { "lat": 51.4841821, "lon": -0.1102057 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:both": "separate",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1263642518,
+  "bounds": {
+    "minlat": 51.4834143,
+    "minlon": -0.1109782,
+    "maxlat": 51.4838153,
+    "maxlon": -0.1105699
+  },
+  "nodes": [
+    11740387938,
+    5437105197,
+    289009576
+  ],
+  "geometry": [
+    { "lat": 51.4838153, "lon": -0.1105699 },
+    { "lat": 51.4837765, "lon": -0.1106077 },
+    { "lat": 51.4834143, "lon": -0.1109782 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:both": "separate",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1422836162,
+  "bounds": {
+    "minlat": 51.4818332,
+    "minlon": -0.1139551,
+    "maxlat": 51.4819271,
+    "maxlon": -0.1138691
+  },
+  "nodes": [
+    261698797,
+    9217208275,
+    9217260348,
+    110247941
+  ],
+  "geometry": [
+    { "lat": 51.4819271, "lon": -0.1139551 },
+    { "lat": 51.4819127, "lon": -0.1139441 },
+    { "lat": 51.4818920, "lon": -0.1139318 },
+    { "lat": 51.4818332, "lon": -0.1138691 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "motor_vehicle:conditional": "no @ (Mo-Fr 08:30-09:30,15:00-16:00)",
+    "name": "Hanover Gardens",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1474856308,
+  "bounds": {
+    "minlat": 51.4806974,
+    "minlon": -0.1145431,
+    "maxlat": 51.4807358,
+    "maxlon": -0.1144971
+  },
+  "nodes": [
+    261698798,
+    9248922943,
+    9248922937,
+    13530064259
+  ],
+  "geometry": [
+    { "lat": 51.4807358, "lon": -0.1145431 },
+    { "lat": 51.4807164, "lon": -0.1145324 },
+    { "lat": 51.4807073, "lon": -0.1145164 },
+    { "lat": 51.4806974, "lon": -0.1144971 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Claylands Road",
+    "sidewalk": "both",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1474856309,
+  "bounds": {
+    "minlat": 51.4807358,
+    "minlon": -0.1145431,
+    "maxlat": 51.4807831,
+    "maxlon": -0.1145084
+  },
+  "nodes": [
+    261698798,
+    9248922938,
+    13530064260
+  ],
+  "geometry": [
+    { "lat": 51.4807358, "lon": -0.1145431 },
+    { "lat": 51.4807663, "lon": -0.1145280 },
+    { "lat": 51.4807831, "lon": -0.1145084 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Claylands Place",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1474856310,
+  "bounds": {
+    "minlat": 51.4807557,
+    "minlon": -0.1146836,
+    "maxlat": 51.4807954,
+    "maxlon": -0.1146297
+  },
+  "nodes": [
+    13530064261,
+    10247383404,
+    9248922942,
+    2995050503
+  ],
+  "geometry": [
+    { "lat": 51.4807954, "lon": -0.1146836 },
+    { "lat": 51.4807813, "lon": -0.1146568 },
+    { "lat": 51.4807732, "lon": -0.1146415 },
+    { "lat": 51.4807557, "lon": -0.1146297 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Claylands Road",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1474856311,
+  "bounds": {
+    "minlat": 51.4807229,
+    "minlon": -0.1146674,
+    "maxlat": 51.4807557,
+    "maxlon": -0.1146297
+  },
+  "nodes": [
+    2995050503,
+    9248922941,
+    13530064262
+  ],
+  "geometry": [
+    { "lat": 51.4807557, "lon": -0.1146297 },
+    { "lat": 51.4807240, "lon": -0.1146662 },
+    { "lat": 51.4807229, "lon": -0.1146674 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Palfrey Place",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1505096955,
+  "bounds": {
+    "minlat": 51.4815443,
+    "minlon": -0.1126698,
+    "maxlat": 51.4815845,
+    "maxlon": -0.1126370
+  },
+  "nodes": [
+    4225998613,
+    9288710211
+  ],
+  "geometry": [
+    { "lat": 51.4815845, "lon": -0.1126370 },
+    { "lat": 51.4815443, "lon": -0.1126698 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "lane",
+    "cycleway:left:est_width": "1.2",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1505096956,
+  "bounds": {
+    "minlat": 51.4814262,
+    "minlon": -0.1127741,
+    "maxlat": 51.4815203,
+    "maxlon": -0.1126877
+  },
+  "nodes": [
+    1030633308,
+    5437105194,
+    9288710214
+  ],
+  "geometry": [
+    { "lat": 51.4815203, "lon": -0.1126877 },
+    { "lat": 51.4814501, "lon": -0.1127470 },
+    { "lat": 51.4814262, "lon": -0.1127741 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:left:est_width": "1.2",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Park Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q6390917"
+  }
+},
+{
+  "type": "way",
+  "id": 1571911057,
+  "bounds": {
+    "minlat": 51.4845284,
+    "minlon": -0.1098734,
+    "maxlat": 51.4845701,
+    "maxlon": -0.1097885
+  },
+  "nodes": [
+    8960473844,
+    11740332027
+  ],
+  "geometry": [
+    { "lat": 51.4845701, "lon": -0.1098734 },
+    { "lat": 51.4845284, "lon": -0.1097885 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Road",
+    "name:etymology:wikidata": "Q146696",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE11",
+    "ref": "A23",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6390920"
+  }
+},
+{
+  "type": "way",
+  "id": 1596561728,
+  "bounds": {
+    "minlat": 51.4827658,
+    "minlon": -0.1141234,
+    "maxlat": 51.4827763,
+    "maxlon": -0.1140231
+  },
+  "nodes": [
+    6350010644,
+    10865144
+  ],
+  "geometry": [
+    { "lat": 51.4827763, "lon": -0.1140231 },
+    { "lat": 51.4827658, "lon": -0.1141234 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Kennington Oval",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE11",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1596689041,
+  "bounds": {
+    "minlat": 51.4822444,
+    "minlon": -0.1128606,
+    "maxlat": 51.4823851,
+    "maxlon": -0.1127164
+  },
+  "nodes": [
+    4259478160,
+    3810382601
+  ],
+  "geometry": [
+    { "lat": 51.4823851, "lon": -0.1128606 },
+    { "lat": 51.4822444, "lon": -0.1127164 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Harleyford Street",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1596689042,
+  "bounds": {
+    "minlat": 51.4823851,
+    "minlon": -0.1130395,
+    "maxlat": 51.4825389,
+    "maxlon": -0.1128606
+  },
+  "nodes": [
+    3654005553,
+    4259478162,
+    5437105192,
+    4259478160
+  ],
+  "geometry": [
+    { "lat": 51.4825389, "lon": -0.1130395 },
+    { "lat": 51.4825239, "lon": -0.1130194 },
+    { "lat": 51.4824609, "lon": -0.1129474 },
+    { "lat": 51.4823851, "lon": -0.1128606 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "busway:right": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Harleyford Street",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A202",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "THE VARIOUS ROADS (LONDON BOROUGHS OF LAMBETH AND WANDSWORTH, TEMPORARY SPEED LIMIT AND PROHIBITION OF TRAFFIC AND STOPPING) ORDER 2016",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 110247281,
+  "lat": 51.4811629,
+  "lon": -0.1103807,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 2751695457,
+  "lat": 51.4824375,
+  "lon": -0.1115146,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 5267096381,
+  "lat": 51.4843818,
+  "lon": -0.1101340,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 5374083454,
+  "lat": 51.4801278,
+  "lon": -0.1082710,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "forward",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6350010637,
+  "lat": 51.4827992,
+  "lon": -0.1137616,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391501611,
+  "lat": 51.4811573,
+  "lon": -0.1108554,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391501613,
+  "lat": 51.4794617,
+  "lon": -0.1116943,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391501619,
+  "lat": 51.4816336,
+  "lon": -0.1114926,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391501627,
+  "lat": 51.4793814,
+  "lon": -0.1117252,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391557081,
+  "lat": 51.4811264,
+  "lon": -0.1107180,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391557082,
+  "lat": 51.4815594,
+  "lon": -0.1113157,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6391557485,
+  "lat": 51.4812395,
+  "lon": -0.1105689,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6470898677,
+  "lat": 51.4818347,
+  "lon": -0.1119874,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6470898678,
+  "lat": 51.4821391,
+  "lon": -0.1120975,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6470898679,
+  "lat": 51.4821899,
+  "lon": -0.1126532,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6470898680,
+  "lat": 51.4818025,
+  "lon": -0.1125321,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6967968847,
+  "lat": 51.4828689,
+  "lon": -0.1114195,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6967968854,
+  "lat": 51.4820776,
+  "lon": -0.1125191,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6967980879,
+  "lat": 51.4815696,
+  "lon": -0.1110545,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 7995309665,
+  "lat": 51.4804246,
+  "lon": -0.1085900,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8412947515,
+  "lat": 51.4803938,
+  "lon": -0.1080477,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8412978817,
+  "lat": 51.4801937,
+  "lon": -0.1080319,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 8412981594,
+  "lat": 51.4808621,
+  "lon": -0.1096608,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8412981595,
+  "lat": 51.4808182,
+  "lon": -0.1095575,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 8960473837,
+  "lat": 51.4825288,
+  "lon": -0.1119004,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8960572205,
+  "lat": 51.4844437,
+  "lon": -0.1099896,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8960609688,
+  "lat": 51.4828567,
+  "lon": -0.1115129,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 9288710216,
+  "lat": 51.4808799,
+  "lon": -0.1133425,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 9288713217,
+  "lat": 51.4809465,
+  "lon": -0.1132615,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 10238111078,
+  "lat": 51.4827894,
+  "lon": -0.1138965,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "backward"
+  }
+}
+
+  ]
+}

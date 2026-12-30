@@ -1,0 +1,7725 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T16:07:56Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4253524,
+  "bounds": {
+    "minlat": 51.4965453,
+    "minlon": -0.1013140,
+    "maxlat": 51.4971998,
+    "maxlon": -0.1009025
+  },
+  "nodes": [
+    25472574,
+    25472572,
+    9136430549,
+    12628281659,
+    12628281657,
+    2482745465,
+    2684327428
+  ],
+  "geometry": [
+    { "lat": 51.4965453, "lon": -0.1013140 },
+    { "lat": 51.4966723, "lon": -0.1012023 },
+    { "lat": 51.4967056, "lon": -0.1011751 },
+    { "lat": 51.4971034, "lon": -0.1009538 },
+    { "lat": 51.4971601, "lon": -0.1009077 },
+    { "lat": 51.4971666, "lon": -0.1009025 },
+    { "lat": 51.4971998, "lon": -0.1009028 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "exclusive",
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Ontario Street",
+    "oneway": "no",
+    "parking:both": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4253572,
+  "bounds": {
+    "minlat": 51.4935197,
+    "minlon": -0.1047261,
+    "maxlat": 51.4957659,
+    "maxlon": -0.1036748
+  },
+  "nodes": [
+    96619946,
+    10175400722,
+    10175400725,
+    2105133338,
+    25472728,
+    730857382,
+    10278399435,
+    25472727,
+    25472726,
+    7563141810,
+    669880037,
+    9855995933,
+    8942262354,
+    25472725
+  ],
+  "geometry": [
+    { "lat": 51.4935197, "lon": -0.1047228 },
+    { "lat": 51.4935518, "lon": -0.1047253 },
+    { "lat": 51.4935799, "lon": -0.1047261 },
+    { "lat": 51.4936140, "lon": -0.1047153 },
+    { "lat": 51.4939299, "lon": -0.1045940 },
+    { "lat": 51.4939967, "lon": -0.1045633 },
+    { "lat": 51.4943205, "lon": -0.1044390 },
+    { "lat": 51.4946338, "lon": -0.1043187 },
+    { "lat": 51.4949681, "lon": -0.1041757 },
+    { "lat": 51.4951963, "lon": -0.1040549 },
+    { "lat": 51.4955445, "lon": -0.1038267 },
+    { "lat": 51.4957045, "lon": -0.1037162 },
+    { "lat": 51.4957376, "lon": -0.1036942 },
+    { "lat": 51.4957659, "lon": -0.1036748 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Hayles Street",
+    "postal_code": "SE11",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4253573,
+  "bounds": {
+    "minlat": 51.4946338,
+    "minlon": -0.1045539,
+    "maxlat": 51.4946691,
+    "maxlon": -0.1043187
+  },
+  "nodes": [
+    25472727,
+    13922918494
+  ],
+  "geometry": [
+    { "lat": 51.4946338, "lon": -0.1043187 },
+    { "lat": 51.4946691, "lon": -0.1045539 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Fives Court",
+    "postal_code": "SE11"
+  }
+},
+{
+  "type": "way",
+  "id": 4253575,
+  "bounds": {
+    "minlat": 51.4935396,
+    "minlon": -0.1035972,
+    "maxlat": 51.4955398,
+    "maxlon": -0.1029629
+  },
+  "nodes": [
+    25472731,
+    9855995935,
+    25472730,
+    1186174622,
+    10278399456,
+    10278399478,
+    25472732,
+    25472733,
+    25472734,
+    1186174556,
+    3476430375,
+    9855995932,
+    287248398
+  ],
+  "geometry": [
+    { "lat": 51.4935396, "lon": -0.1035972 },
+    { "lat": 51.4935865, "lon": -0.1035881 },
+    { "lat": 51.4939006, "lon": -0.1035300 },
+    { "lat": 51.4940420, "lon": -0.1035008 },
+    { "lat": 51.4941766, "lon": -0.1034670 },
+    { "lat": 51.4947320, "lon": -0.1033411 },
+    { "lat": 51.4949350, "lon": -0.1032974 },
+    { "lat": 51.4950250, "lon": -0.1032807 },
+    { "lat": 51.4951048, "lon": -0.1032485 },
+    { "lat": 51.4953489, "lon": -0.1030990 },
+    { "lat": 51.4954199, "lon": -0.1030520 },
+    { "lat": 51.4954744, "lon": -0.1030121 },
+    { "lat": 51.4955398, "lon": -0.1029629 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elliott's Row",
+    "postal_code": "SE11",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "traffic_calming": "cushion"
+  }
+},
+{
+  "type": "way",
+  "id": 4253668,
+  "bounds": {
+    "minlat": 51.4936326,
+    "minlon": -0.1027427,
+    "maxlat": 51.4953913,
+    "maxlon": -0.1023605
+  },
+  "nodes": [
+    25472738,
+    3390681162,
+    3390681161,
+    25472954,
+    10278399476,
+    10278399457,
+    25472955,
+    7728093176,
+    2105133250,
+    12650902490,
+    14252943135,
+    25472956
+  ],
+  "geometry": [
+    { "lat": 51.4936326, "lon": -0.1027374 },
+    { "lat": 51.4936788, "lon": -0.1027427 },
+    { "lat": 51.4938503, "lon": -0.1027174 },
+    { "lat": 51.4942090, "lon": -0.1026527 },
+    { "lat": 51.4943348, "lon": -0.1026267 },
+    { "lat": 51.4948408, "lon": -0.1025219 },
+    { "lat": 51.4950824, "lon": -0.1024719 },
+    { "lat": 51.4951220, "lon": -0.1024637 },
+    { "lat": 51.4952622, "lon": -0.1024347 },
+    { "lat": 51.4953363, "lon": -0.1023899 },
+    { "lat": 51.4953649, "lon": -0.1023747 },
+    { "lat": 51.4953913, "lon": -0.1023605 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Oswin Street",
+    "postal_code": "SE11",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 4253669,
+  "bounds": {
+    "minlat": 51.4954586,
+    "minlon": -0.1026358,
+    "maxlat": 51.4955222,
+    "maxlon": -0.1025876
+  },
+  "nodes": [
+    25472957,
+    8942262360,
+    8942262359,
+    2464418698
+  ],
+  "geometry": [
+    { "lat": 51.4954586, "lon": -0.1026358 },
+    { "lat": 51.4954837, "lon": -0.1026163 },
+    { "lat": 51.4955051, "lon": -0.1026003 },
+    { "lat": 51.4955222, "lon": -0.1025876 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Princess Street",
+    "postal_code": "SE1",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4253670,
+  "bounds": {
+    "minlat": 51.4971998,
+    "minlon": -0.1013740,
+    "maxlat": 51.4975143,
+    "maxlon": -0.1009028
+  },
+  "nodes": [
+    6807415495,
+    2684401375,
+    2684327428
+  ],
+  "geometry": [
+    { "lat": 51.4975143, "lon": -0.1013740 },
+    { "lat": 51.4972491, "lon": -0.1010070 },
+    { "lat": 51.4971998, "lon": -0.1009028 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Keyworth Street",
+    "parking:both": "no",
+    "postal_code": "SE1",
+    "sidewalk:both": "separate",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4253673,
+  "bounds": {
+    "minlat": 51.4931128,
+    "minlon": -0.1040500,
+    "maxlat": 51.4932658,
+    "maxlon": -0.1029520
+  },
+  "nodes": [
+    25472965,
+    14254292631,
+    986832196,
+    8936697597,
+    3390681166,
+    6339517690
+  ],
+  "geometry": [
+    { "lat": 51.4931128, "lon": -0.1040500 },
+    { "lat": 51.4931362, "lon": -0.1039784 },
+    { "lat": 51.4931829, "lon": -0.1038352 },
+    { "lat": 51.4932077, "lon": -0.1035836 },
+    { "lat": 51.4932612, "lon": -0.1030407 },
+    { "lat": 51.4932658, "lon": -0.1029520 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Longville Road",
+    "postal_code": "SE11",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 4255803,
+  "bounds": {
+    "minlat": 51.4963788,
+    "minlon": -0.0994661,
+    "maxlat": 51.4965160,
+    "maxlon": -0.0989449
+  },
+  "nodes": [
+    264781905,
+    11364297477
+  ],
+  "geometry": [
+    { "lat": 51.4963788, "lon": -0.0989449 },
+    { "lat": 51.4965160, "lon": -0.0994661 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "name": "Rockingham Street",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4255873,
+  "bounds": {
+    "minlat": 51.4962992,
+    "minlon": -0.1017643,
+    "maxlat": 51.4963615,
+    "maxlon": -0.1017154
+  },
+  "nodes": [
+    8952846024,
+    8952758817,
+    74027695
+  ],
+  "geometry": [
+    { "lat": 51.4963615, "lon": -0.1017643 },
+    { "lat": 51.4963317, "lon": -0.1017281 },
+    { "lat": 51.4962992, "lon": -0.1017154 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 4356988,
+  "bounds": {
+    "minlat": 51.4930294,
+    "minlon": -0.0988578,
+    "maxlat": 51.4930834,
+    "maxlon": -0.0987893
+  },
+  "nodes": [
+    5984271043,
+    26546062
+  ],
+  "geometry": [
+    { "lat": 51.4930294, "lon": -0.0988578 },
+    { "lat": 51.4930834, "lon": -0.0987893 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant Road",
+    "note": "One-way sign is north of where contraflow cycleway joins",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 5130992,
+  "bounds": {
+    "minlat": 51.4922620,
+    "minlon": -0.1018575,
+    "maxlat": 51.4926643,
+    "maxlon": -0.1012312
+  },
+  "nodes": [
+    1184333768,
+    6339483822,
+    8958613745,
+    6339483796,
+    6339483802
+  ],
+  "geometry": [
+    { "lat": 51.4926643, "lon": -0.1012312 },
+    { "lat": 51.4923668, "lon": -0.1016821 },
+    { "lat": 51.4923103, "lon": -0.1017753 },
+    { "lat": 51.4922934, "lon": -0.1018051 },
+    { "lat": 51.4922620, "lon": -0.1018575 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q15030884",
+    "wikipedia": "en:Newington Butts"
+  }
+},
+{
+  "type": "way",
+  "id": 8028086,
+  "bounds": {
+    "minlat": 51.4933939,
+    "minlon": -0.1003956,
+    "maxlat": 51.4934816,
+    "maxlon": -0.1000204
+  },
+  "nodes": [
+    1032792732,
+    2150864355,
+    2150864350,
+    2150864351,
+    2180700891
+  ],
+  "geometry": [
+    { "lat": 51.4934816, "lon": -0.1003956 },
+    { "lat": 51.4934758, "lon": -0.1003303 },
+    { "lat": 51.4934568, "lon": -0.1002598 },
+    { "lat": 51.4934317, "lon": -0.1001878 },
+    { "lat": 51.4933939, "lon": -0.1000204 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "ref": "A215",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 8032768,
+  "bounds": {
+    "minlat": 51.4935743,
+    "minlon": -0.1007235,
+    "maxlat": 51.4941543,
+    "maxlon": -0.1006901
+  },
+  "nodes": [
+    108192,
+    9784220814,
+    8936739094,
+    4856385019,
+    4856385017
+  ],
+  "geometry": [
+    { "lat": 51.4935743, "lon": -0.1007024 },
+    { "lat": 51.4937198, "lon": -0.1006901 },
+    { "lat": 51.4938695, "lon": -0.1006984 },
+    { "lat": 51.4939443, "lon": -0.1007037 },
+    { "lat": 51.4941543, "lon": -0.1007235 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 8364312,
+  "bounds": {
+    "minlat": 51.4947464,
+    "minlon": -0.0970324,
+    "maxlat": 51.4957079,
+    "maxlon": -0.0967179
+  },
+  "nodes": [
+    25499269,
+    7728093167,
+    2513309258,
+    796995067,
+    2153275046,
+    8951745693,
+    10177410506,
+    8951745691
+  ],
+  "geometry": [
+    { "lat": 51.4957079, "lon": -0.0967179 },
+    { "lat": 51.4956609, "lon": -0.0967380 },
+    { "lat": 51.4953757, "lon": -0.0968225 },
+    { "lat": 51.4952891, "lon": -0.0968510 },
+    { "lat": 51.4952216, "lon": -0.0968709 },
+    { "lat": 51.4951803, "lon": -0.0968840 },
+    { "lat": 51.4949464, "lon": -0.0969547 },
+    { "lat": 51.4947464, "lon": -0.0970324 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Meadow Row",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 8496965,
+  "bounds": {
+    "minlat": 51.4915705,
+    "minlon": -0.0998128,
+    "maxlat": 51.4918216,
+    "maxlon": -0.0995657
+  },
+  "nodes": [
+    7076646848,
+    7728093168,
+    33657927,
+    2105133328,
+    33657928,
+    33657929
+  ],
+  "geometry": [
+    { "lat": 51.4918216, "lon": -0.0998128 },
+    { "lat": 51.4917633, "lon": -0.0997718 },
+    { "lat": 51.4916216, "lon": -0.0996642 },
+    { "lat": 51.4916011, "lon": -0.0996401 },
+    { "lat": 51.4915829, "lon": -0.0996010 },
+    { "lat": 51.4915705, "lon": -0.0995657 }
+  ],
+  "tags": {
+    "cycleway": "opposite",
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Steedman Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 8616441,
+  "bounds": {
+    "minlat": 51.4958876,
+    "minlon": -0.1001960,
+    "maxlat": 51.4961094,
+    "maxlon": -0.0999962
+  },
+  "nodes": [
+    7004860395,
+    9289142892,
+    9289142891,
+    7004860407
+  ],
+  "geometry": [
+    { "lat": 51.4958876, "lon": -0.1001960 },
+    { "lat": 51.4959870, "lon": -0.1000762 },
+    { "lat": 51.4960610, "lon": -0.1000118 },
+    { "lat": 51.4961094, "lon": -0.0999962 }
+  ],
+  "tags": {
+    "cycleway:both": "separate",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 10494980,
+  "bounds": {
+    "minlat": 51.4935908,
+    "minlon": -0.1030377,
+    "maxlat": 51.4937799,
+    "maxlon": -0.1020519
+  },
+  "nodes": [
+    3390681165,
+    25472738,
+    10278399451,
+    3390681164,
+    8936698167
+  ],
+  "geometry": [
+    { "lat": 51.4935908, "lon": -0.1030377 },
+    { "lat": 51.4936326, "lon": -0.1027374 },
+    { "lat": 51.4936906, "lon": -0.1024401 },
+    { "lat": 51.4937616, "lon": -0.1020788 },
+    { "lat": 51.4937799, "lon": -0.1020519 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brook Drive",
+    "postal_code": "SE11",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 10494984,
+  "bounds": {
+    "minlat": 51.4935396,
+    "minlon": -0.1035972,
+    "maxlat": 51.4935908,
+    "maxlon": -0.1030377
+  },
+  "nodes": [
+    25472731,
+    2547407941,
+    3390681165
+  ],
+  "geometry": [
+    { "lat": 51.4935396, "lon": -0.1035972 },
+    { "lat": 51.4935672, "lon": -0.1032337 },
+    { "lat": 51.4935908, "lon": -0.1030377 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brook Drive",
+    "postal_code": "SE11",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "traffic_calming": "cushion"
+  }
+},
+{
+  "type": "way",
+  "id": 10494993,
+  "bounds": {
+    "minlat": 51.4916304,
+    "minlon": -0.1009179,
+    "maxlat": 51.4919745,
+    "maxlon": -0.0999211
+  },
+  "nodes": [
+    90223122,
+    90223123,
+    2598267027,
+    33657926
+  ],
+  "geometry": [
+    { "lat": 51.4916304, "lon": -0.1009179 },
+    { "lat": 51.4918448, "lon": -0.1002935 },
+    { "lat": 51.4918608, "lon": -0.1002448 },
+    { "lat": 51.4919745, "lon": -0.0999211 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "maxspeed:type": "GB:zone20",
+    "name": "Hampton Street",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 10873089,
+  "bounds": {
+    "minlat": 51.4956163,
+    "minlon": -0.1035415,
+    "maxlat": 51.4966403,
+    "maxlon": -0.1025643
+  },
+  "nodes": [
+    96619952,
+    8942262357,
+    8942262356,
+    3799274007,
+    8942262355,
+    12650902467,
+    96619953,
+    9136430528,
+    730857178,
+    9136430547,
+    730857196,
+    11225092214,
+    730857210
+  ],
+  "geometry": [
+    { "lat": 51.4956163, "lon": -0.1032117 },
+    { "lat": 51.4956509, "lon": -0.1031851 },
+    { "lat": 51.4956699, "lon": -0.1031705 },
+    { "lat": 51.4956794, "lon": -0.1031632 },
+    { "lat": 51.4957048, "lon": -0.1031430 },
+    { "lat": 51.4957201, "lon": -0.1031306 },
+    { "lat": 51.4963808, "lon": -0.1025949 },
+    { "lat": 51.4964425, "lon": -0.1025643 },
+    { "lat": 51.4964703, "lon": -0.1026137 },
+    { "lat": 51.4964722, "lon": -0.1028467 },
+    { "lat": 51.4964733, "lon": -0.1029729 },
+    { "lat": 51.4965563, "lon": -0.1032555 },
+    { "lat": 51.4966403, "lon": -0.1035415 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Gaywood Street",
+    "postal_code": "SE1",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 24396763,
+  "bounds": {
+    "minlat": 51.4945969,
+    "minlon": -0.0953822,
+    "maxlat": 51.4947515,
+    "maxlon": -0.0927562
+  },
+  "nodes": [
+    264781863,
+    13719911613,
+    13634813813,
+    13634813814,
+    13634813816,
+    13634813819,
+    13634813815,
+    13634813812,
+    1701070101,
+    13170602508,
+    264781865
+  ],
+  "geometry": [
+    { "lat": 51.4947515, "lon": -0.0953822 },
+    { "lat": 51.4947310, "lon": -0.0949928 },
+    { "lat": 51.4947262, "lon": -0.0948881 },
+    { "lat": 51.4947483, "lon": -0.0948286 },
+    { "lat": 51.4947330, "lon": -0.0944577 },
+    { "lat": 51.4947174, "lon": -0.0941142 },
+    { "lat": 51.4946931, "lon": -0.0937707 },
+    { "lat": 51.4946591, "lon": -0.0933522 },
+    { "lat": 51.4946336, "lon": -0.0932923 },
+    { "lat": 51.4946029, "lon": -0.0928509 },
+    { "lat": 51.4945969, "lon": -0.0927562 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "name": "County Street",
+    "sidewalk:left": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 24396766,
+  "bounds": {
+    "minlat": 51.4943903,
+    "minlon": -0.0956112,
+    "maxlat": 51.4944400,
+    "maxlon": -0.0955806
+  },
+  "nodes": [
+    264781875,
+    4735339867
+  ],
+  "geometry": [
+    { "lat": 51.4943903, "lon": -0.0956112 },
+    { "lat": 51.4944400, "lon": -0.0955806 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "20 mph",
+    "name": "Falmouth Road",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 24396774,
+  "bounds": {
+    "minlat": 51.4963788,
+    "minlon": -0.0989449,
+    "maxlat": 51.4976893,
+    "maxlon": -0.0972248
+  },
+  "nodes": [
+    264781905,
+    9855995957,
+    10177435826,
+    264781907,
+    10177435828,
+    264781908,
+    1039760426,
+    1039760380,
+    264781909
+  ],
+  "geometry": [
+    { "lat": 51.4963788, "lon": -0.0989449 },
+    { "lat": 51.4964242, "lon": -0.0988932 },
+    { "lat": 51.4969575, "lon": -0.0983494 },
+    { "lat": 51.4974657, "lon": -0.0977856 },
+    { "lat": 51.4973883, "lon": -0.0976142 },
+    { "lat": 51.4973809, "lon": -0.0975313 },
+    { "lat": 51.4974764, "lon": -0.0974268 },
+    { "lat": 51.4975965, "lon": -0.0972994 },
+    { "lat": 51.4976893, "lon": -0.0972248 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Tiverton Street",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 24453392,
+  "bounds": {
+    "minlat": 51.4921084,
+    "minlon": -0.0995673,
+    "maxlat": 51.4924695,
+    "maxlon": -0.0984153
+  },
+  "nodes": [
+    265770504,
+    2105133304,
+    2105133312,
+    7076646849,
+    8937018018,
+    1159156508
+  ],
+  "geometry": [
+    { "lat": 51.4924695, "lon": -0.0984153 },
+    { "lat": 51.4924339, "lon": -0.0985453 },
+    { "lat": 51.4924188, "lon": -0.0985975 },
+    { "lat": 51.4922820, "lon": -0.0990006 },
+    { "lat": 51.4921758, "lon": -0.0993394 },
+    { "lat": 51.4921084, "lon": -0.0995673 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Hampton Street",
+    "oneway": "yes",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 24568107,
+  "bounds": {
+    "minlat": 51.4955761,
+    "minlon": -0.0967179,
+    "maxlat": 51.4971457,
+    "maxlon": -0.0942912
+  },
+  "nodes": [
+    25499269,
+    7728093164,
+    7728093165,
+    25499282,
+    7728093166,
+    2139113693,
+    9129573788,
+    10275812986,
+    1701240413,
+    2139113705,
+    9129531564,
+    5971980417,
+    5971980418,
+    10177435858,
+    33657987
+  ],
+  "geometry": [
+    { "lat": 51.4957079, "lon": -0.0967179 },
+    { "lat": 51.4956207, "lon": -0.0964370 },
+    { "lat": 51.4955802, "lon": -0.0963002 },
+    { "lat": 51.4955761, "lon": -0.0962074 },
+    { "lat": 51.4955995, "lon": -0.0961724 },
+    { "lat": 51.4956965, "lon": -0.0960450 },
+    { "lat": 51.4957920, "lon": -0.0959326 },
+    { "lat": 51.4962789, "lon": -0.0953544 },
+    { "lat": 51.4966865, "lon": -0.0948704 },
+    { "lat": 51.4968703, "lon": -0.0946355 },
+    { "lat": 51.4968806, "lon": -0.0946288 },
+    { "lat": 51.4969521, "lon": -0.0945555 },
+    { "lat": 51.4970959, "lon": -0.0943696 },
+    { "lat": 51.4971138, "lon": -0.0943441 },
+    { "lat": 51.4971457, "lon": -0.0942912 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Rockingham Street",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 24935826,
+  "bounds": {
+    "minlat": 51.4950422,
+    "minlon": -0.1013137,
+    "maxlat": 51.4951541,
+    "maxlon": -0.1012418
+  },
+  "nodes": [
+    2180693488,
+    2105133210,
+    2180693490
+  ],
+  "geometry": [
+    { "lat": 51.4950422, "lon": -0.1012418 },
+    { "lat": 51.4951058, "lon": -0.1012882 },
+    { "lat": 51.4951541, "lon": -0.1013137 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 25755914,
+  "bounds": {
+    "minlat": 51.4967060,
+    "minlon": -0.1003099,
+    "maxlat": 51.4969133,
+    "maxlon": -0.0998186
+  },
+  "nodes": [
+    2482806164,
+    9289122741,
+    6001787523,
+    2684347255
+  ],
+  "geometry": [
+    { "lat": 51.4967060, "lon": -0.0998186 },
+    { "lat": 51.4967223, "lon": -0.0998508 },
+    { "lat": 51.4968955, "lon": -0.1002642 },
+    { "lat": 51.4969133, "lon": -0.1003099 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Southwark Bridge Road",
+    "name:etymology:wikidata": "Q1324578",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "A300",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7571130"
+  }
+},
+{
+  "type": "way",
+  "id": 31233403,
+  "bounds": {
+    "minlat": 51.4928564,
+    "minlon": -0.0988578,
+    "maxlat": 51.4930294,
+    "maxlon": -0.0986649
+  },
+  "nodes": [
+    5984271043,
+    2105133330,
+    2105133267,
+    945446394
+  ],
+  "geometry": [
+    { "lat": 51.4930294, "lon": -0.0988578 },
+    { "lat": 51.4929776, "lon": -0.0987759 },
+    { "lat": 51.4929324, "lon": -0.0987194 },
+    { "lat": 51.4928564, "lon": -0.0986649 }
+  ],
+  "tags": {
+    "cycleway:right": "share_busway",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "ref": "A215",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 38893561,
+  "bounds": {
+    "minlat": 51.4944696,
+    "minlon": -0.1009886,
+    "maxlat": 51.4948388,
+    "maxlon": -0.1007469
+  },
+  "nodes": [
+    3071561909,
+    3071561908,
+    9407365810,
+    7004860390,
+    12239824,
+    3891865759,
+    4175070886,
+    3890206831
+  ],
+  "geometry": [
+    { "lat": 51.4944696, "lon": -0.1007469 },
+    { "lat": 51.4945198, "lon": -0.1007555 },
+    { "lat": 51.4945692, "lon": -0.1007733 },
+    { "lat": 51.4946222, "lon": -0.1007992 },
+    { "lat": 51.4946760, "lon": -0.1008282 },
+    { "lat": 51.4947262, "lon": -0.1008622 },
+    { "lat": 51.4947834, "lon": -0.1009157 },
+    { "lat": 51.4948388, "lon": -0.1009886 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 43873683,
+  "bounds": {
+    "minlat": 51.4956211,
+    "minlon": -0.1009656,
+    "maxlat": 51.4956749,
+    "maxlon": -0.1006026
+  },
+  "nodes": [
+    1868411754,
+    3880960418,
+    8952708204,
+    2180693495,
+    108190,
+    3880960420
+  ],
+  "geometry": [
+    { "lat": 51.4956211, "lon": -0.1009656 },
+    { "lat": 51.4956465, "lon": -0.1008980 },
+    { "lat": 51.4956600, "lon": -0.1008383 },
+    { "lat": 51.4956646, "lon": -0.1007965 },
+    { "lat": 51.4956723, "lon": -0.1007179 },
+    { "lat": 51.4956749, "lon": -0.1006026 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 65100644,
+  "bounds": {
+    "minlat": 51.4952891,
+    "minlon": -0.0981888,
+    "maxlat": 51.4955686,
+    "maxlon": -0.0968510
+  },
+  "nodes": [
+    264781897,
+    2153262583,
+    13668665601,
+    796995067
+  ],
+  "geometry": [
+    { "lat": 51.4955686, "lon": -0.0981888 },
+    { "lat": 51.4954893, "lon": -0.0978814 },
+    { "lat": 51.4952996, "lon": -0.0969050 },
+    { "lat": 51.4952891, "lon": -0.0968510 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "maxspeed": "20 mph",
+    "name": "Arch Street",
+    "source": "OS"
+  }
+},
+{
+  "type": "way",
+  "id": 68665874,
+  "bounds": {
+    "minlat": 51.4971998,
+    "minlon": -0.1009283,
+    "maxlat": 51.4978121,
+    "maxlon": -0.1007861
+  },
+  "nodes": [
+    2684327428,
+    2684327436,
+    13396392141,
+    25472568,
+    25472570,
+    10973931255
+  ],
+  "geometry": [
+    { "lat": 51.4971998, "lon": -0.1009028 },
+    { "lat": 51.4972388, "lon": -0.1009063 },
+    { "lat": 51.4972479, "lon": -0.1009039 },
+    { "lat": 51.4975612, "lon": -0.1008232 },
+    { "lat": 51.4977183, "lon": -0.1007861 },
+    { "lat": 51.4978121, "lon": -0.1009283 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "maxspeed": "20 mph",
+    "name": "Ontario Street",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 68665875,
+  "bounds": {
+    "minlat": 51.4969826,
+    "minlon": -0.1009028,
+    "maxlat": 51.4971998,
+    "maxlon": -0.1003857
+  },
+  "nodes": [
+    2684327428,
+    6001787529,
+    2684327425,
+    6338845950
+  ],
+  "geometry": [
+    { "lat": 51.4971998, "lon": -0.1009028 },
+    { "lat": 51.4970102, "lon": -0.1004950 },
+    { "lat": 51.4969844, "lon": -0.1004170 },
+    { "lat": 51.4969826, "lon": -0.1003857 }
+  ],
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Keyworth Street",
+    "parking:both": "no",
+    "postal_code": "SE1",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 69216974,
+  "bounds": {
+    "minlat": 51.4920967,
+    "minlon": -0.1008035,
+    "maxlat": 51.4923694,
+    "maxlon": -0.1007349
+  },
+  "nodes": [
+    1184333715,
+    3541548060,
+    3541542220,
+    3541542218
+  ],
+  "geometry": [
+    { "lat": 51.4923694, "lon": -0.1007865 },
+    { "lat": 51.4923332, "lon": -0.1007487 },
+    { "lat": 51.4921373, "lon": -0.1007349 },
+    { "lat": 51.4920967, "lon": -0.1008035 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Howell Walk",
+    "sidewalk:both": "no",
+    "source": "OS"
+  }
+},
+{
+  "type": "way",
+  "id": 73342925,
+  "bounds": {
+    "minlat": 51.4938411,
+    "minlon": -0.1020258,
+    "maxlat": 51.4942271,
+    "maxlon": -0.1019639
+  },
+  "nodes": [
+    2048284323,
+    8942303236,
+    25472740
+  ],
+  "geometry": [
+    { "lat": 51.4938411, "lon": -0.1020258 },
+    { "lat": 51.4941944, "lon": -0.1019691 },
+    { "lat": 51.4942271, "lon": -0.1019639 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "maxspeed": "20 mph",
+    "name": "Pastor Street",
+    "postal_code": "SE11",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 88998807,
+  "bounds": {
+    "minlat": 51.4929844,
+    "minlon": -0.1008643,
+    "maxlat": 51.4931025,
+    "maxlon": -0.1008505
+  },
+  "nodes": [
+    108193,
+    4169636069
+  ],
+  "geometry": [
+    { "lat": 51.4929844, "lon": -0.1008505 },
+    { "lat": 51.4931025, "lon": -0.1008643 }
+  ],
+  "tags": {
+    "busway": "lane",
+    "cycleway:left": "share_busway",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 88998810,
+  "bounds": {
+    "minlat": 51.4930294,
+    "minlon": -0.0991786,
+    "maxlat": 51.4931654,
+    "maxlon": -0.0988578
+  },
+  "nodes": [
+    930531404,
+    13365894149,
+    364302,
+    5984271043
+  ],
+  "geometry": [
+    { "lat": 51.4931654, "lon": -0.0991786 },
+    { "lat": 51.4931191, "lon": -0.0990488 },
+    { "lat": 51.4930677, "lon": -0.0989297 },
+    { "lat": 51.4930294, "lon": -0.0988578 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "ref": "A215",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 88998812,
+  "bounds": {
+    "minlat": 51.4931654,
+    "minlon": -0.0997597,
+    "maxlat": 51.4932301,
+    "maxlon": -0.0991786
+  },
+  "nodes": [
+    930531404,
+    2180702681,
+    2180702682
+  ],
+  "geometry": [
+    { "lat": 51.4931654, "lon": -0.0991786 },
+    { "lat": 51.4932094, "lon": -0.0994406 },
+    { "lat": 51.4932301, "lon": -0.0997597 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "ref": "A215",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 89213976,
+  "bounds": {
+    "minlat": 51.4932609,
+    "minlon": -0.1005940,
+    "maxlat": 51.4932867,
+    "maxlon": -0.1004246
+  },
+  "nodes": [
+    1032792781,
+    2150868155
+  ],
+  "geometry": [
+    { "lat": 51.4932609, "lon": -0.1004246 },
+    { "lat": 51.4932867, "lon": -0.1005940 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A215",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 89719949,
+  "bounds": {
+    "minlat": 51.4961684,
+    "minlon": -0.0981062,
+    "maxlat": 51.4972533,
+    "maxlon": -0.0971101
+  },
+  "nodes": [
+    1039761165,
+    4899503411,
+    6638565967,
+    264781904,
+    11245463644,
+    1039760495,
+    1039761059,
+    11245446080,
+    1039761372
+  ],
+  "geometry": [
+    { "lat": 51.4961684, "lon": -0.0973793 },
+    { "lat": 51.4962049, "lon": -0.0974271 },
+    { "lat": 51.4963483, "lon": -0.0976383 },
+    { "lat": 51.4963704, "lon": -0.0976945 },
+    { "lat": 51.4964953, "lon": -0.0978808 },
+    { "lat": 51.4966463, "lon": -0.0981062 },
+    { "lat": 51.4966907, "lon": -0.0981031 },
+    { "lat": 51.4967560, "lon": -0.0980269 },
+    { "lat": 51.4972533, "lon": -0.0971101 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 89720023,
+  "bounds": {
+    "minlat": 51.4967455,
+    "minlon": -0.0974268,
+    "maxlat": 51.4974764,
+    "maxlon": -0.0967053
+  },
+  "nodes": [
+    1039760426,
+    10177435835,
+    10177435836,
+    1039761372,
+    1039760079,
+    1039760648,
+    1039761056,
+    1039761504,
+    1039760270
+  ],
+  "geometry": [
+    { "lat": 51.4974764, "lon": -0.0974268 },
+    { "lat": 51.4974337, "lon": -0.0973301 },
+    { "lat": 51.4973857, "lon": -0.0972716 },
+    { "lat": 51.4972533, "lon": -0.0971101 },
+    { "lat": 51.4970874, "lon": -0.0969110 },
+    { "lat": 51.4969465, "lon": -0.0967053 },
+    { "lat": 51.4968756, "lon": -0.0967143 },
+    { "lat": 51.4968027, "lon": -0.0967503 },
+    { "lat": 51.4967455, "lon": -0.0968577 }
+  ],
+  "tags": {
+    "cycleway": "no",
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 116357613,
+  "bounds": {
+    "minlat": 51.4933895,
+    "minlon": -0.1003956,
+    "maxlat": 51.4934816,
+    "maxlon": -0.1003877
+  },
+  "nodes": [
+    1032792732,
+    2150871631,
+    1032792753
+  ],
+  "geometry": [
+    { "lat": 51.4934816, "lon": -0.1003956 },
+    { "lat": 51.4934220, "lon": -0.1003877 },
+    { "lat": 51.4933895, "lon": -0.1003889 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 195555965,
+  "bounds": {
+    "minlat": 51.4970702,
+    "minlon": -0.0993045,
+    "maxlat": 51.4971542,
+    "maxlon": -0.0992196
+  },
+  "nodes": [
+    9289142894,
+    364290
+  ],
+  "geometry": [
+    { "lat": 51.4971542, "lon": -0.0992196 },
+    { "lat": 51.4970702, "lon": -0.0993045 }
+  ],
+  "tags": {
+    "busway:both": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 205116193,
+  "bounds": {
+    "minlat": 51.4934516,
+    "minlon": -0.1007210,
+    "maxlat": 51.4935743,
+    "maxlon": -0.1007024
+  },
+  "nodes": [
+    5984285052,
+    8936739095,
+    108192
+  ],
+  "geometry": [
+    { "lat": 51.4934516, "lon": -0.1007210 },
+    { "lat": 51.4935152, "lon": -0.1007122 },
+    { "lat": 51.4935743, "lon": -0.1007024 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 205143332,
+  "bounds": {
+    "minlat": 51.4930806,
+    "minlon": -0.1006613,
+    "maxlat": 51.4932609,
+    "maxlon": -0.1004246
+  },
+  "nodes": [
+    1032792781,
+    8942161072,
+    2150871634,
+    1032792746,
+    2150871636,
+    1032792770,
+    7031034858,
+    6338833509
+  ],
+  "geometry": [
+    { "lat": 51.4932609, "lon": -0.1004246 },
+    { "lat": 51.4932505, "lon": -0.1004300 },
+    { "lat": 51.4932272, "lon": -0.1004447 },
+    { "lat": 51.4932057, "lon": -0.1004680 },
+    { "lat": 51.4931762, "lon": -0.1005115 },
+    { "lat": 51.4931453, "lon": -0.1005605 },
+    { "lat": 51.4931081, "lon": -0.1006165 },
+    { "lat": 51.4930806, "lon": -0.1006613 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "not:name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 205351984,
+  "bounds": {
+    "minlat": 51.4939278,
+    "minlon": -0.0983640,
+    "maxlat": 51.4947268,
+    "maxlon": -0.0982258
+  },
+  "nodes": [
+    9064258747,
+    2153248541,
+    13021363429,
+    12346504480,
+    2153248531,
+    12346504481,
+    26546060,
+    26546059,
+    2153248568,
+    2153248526,
+    2153248561,
+    5984269106
+  ],
+  "geometry": [
+    { "lat": 51.4939278, "lon": -0.0983640 },
+    { "lat": 51.4939924, "lon": -0.0983360 },
+    { "lat": 51.4940179, "lon": -0.0983265 },
+    { "lat": 51.4940875, "lon": -0.0983006 },
+    { "lat": 51.4941256, "lon": -0.0982895 },
+    { "lat": 51.4941649, "lon": -0.0982800 },
+    { "lat": 51.4942629, "lon": -0.0982666 },
+    { "lat": 51.4944288, "lon": -0.0982578 },
+    { "lat": 51.4945102, "lon": -0.0982528 },
+    { "lat": 51.4945880, "lon": -0.0982459 },
+    { "lat": 51.4946584, "lon": -0.0982279 },
+    { "lat": 51.4947268, "lon": -0.0982258 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:oneway": "-1",
+    "highway": "unclassified",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant Road",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 205353821,
+  "bounds": {
+    "minlat": 51.4948115,
+    "minlon": -0.0983839,
+    "maxlat": 51.4949315,
+    "maxlon": -0.0976771
+  },
+  "nodes": [
+    26546054,
+    7004860409,
+    10708154224,
+    10708154229,
+    10203255634,
+    4418546514,
+    2904256678
+  ],
+  "geometry": [
+    { "lat": 51.4949315, "lon": -0.0983839 },
+    { "lat": 51.4949280, "lon": -0.0983030 },
+    { "lat": 51.4949254, "lon": -0.0982451 },
+    { "lat": 51.4949185, "lon": -0.0981914 },
+    { "lat": 51.4949056, "lon": -0.0981280 },
+    { "lat": 51.4948534, "lon": -0.0978893 },
+    { "lat": 51.4948115, "lon": -0.0976771 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 205355021,
+  "bounds": {
+    "minlat": 51.4946276,
+    "minlon": -0.0976771,
+    "maxlat": 51.4948115,
+    "maxlon": -0.0967519
+  },
+  "nodes": [
+    2904256678,
+    8951745692,
+    6329067836,
+    264781889
+  ],
+  "geometry": [
+    { "lat": 51.4948115, "lon": -0.0976771 },
+    { "lat": 51.4946898, "lon": -0.0970581 },
+    { "lat": 51.4946384, "lon": -0.0968069 },
+    { "lat": 51.4946276, "lon": -0.0967519 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 207815830,
+  "bounds": {
+    "minlat": 51.4952073,
+    "minlon": -0.1025324,
+    "maxlat": 51.4954323,
+    "maxlon": -0.1017269
+  },
+  "nodes": [
+    2105133362,
+    2511061904,
+    13922918493,
+    5424175761,
+    25472956,
+    12967233771
+  ],
+  "geometry": [
+    { "lat": 51.4952073, "lon": -0.1017269 },
+    { "lat": 51.4952543, "lon": -0.1018679 },
+    { "lat": 51.4953257, "lon": -0.1021250 },
+    { "lat": 51.4953446, "lon": -0.1021933 },
+    { "lat": 51.4953913, "lon": -0.1023605 },
+    { "lat": 51.4954323, "lon": -0.1025324 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 207816746,
+  "bounds": {
+    "minlat": 51.4954033,
+    "minlon": -0.1012848,
+    "maxlat": 51.4955503,
+    "maxlon": -0.1011548
+  },
+  "nodes": [
+    29158929,
+    6493276013,
+    29158923,
+    3881302130
+  ],
+  "geometry": [
+    { "lat": 51.4954033, "lon": -0.1012848 },
+    { "lat": 51.4954730, "lon": -0.1012400 },
+    { "lat": 51.4955085, "lon": -0.1012044 },
+    { "lat": 51.4955503, "lon": -0.1011548 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|yes|yes",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through",
+    "vehicle:lanes": "no|yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 207820042,
+  "bounds": {
+    "minlat": 51.4937997,
+    "minlon": -0.1005238,
+    "maxlat": 51.4939315,
+    "maxlon": -0.1005092
+  },
+  "nodes": [
+    8942161087,
+    2150876413,
+    2150876411
+  ],
+  "geometry": [
+    { "lat": 51.4939315, "lon": -0.1005238 },
+    { "lat": 51.4938994, "lon": -0.1005213 },
+    { "lat": 51.4937997, "lon": -0.1005092 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 207820045,
+  "bounds": {
+    "minlat": 51.4935873,
+    "minlon": -0.1004637,
+    "maxlat": 51.4936523,
+    "maxlon": -0.1004421
+  },
+  "nodes": [
+    2513324846,
+    8952708195,
+    6329033234,
+    2150864354
+  ],
+  "geometry": [
+    { "lat": 51.4936523, "lon": -0.1004637 },
+    { "lat": 51.4936304, "lon": -0.1004573 },
+    { "lat": 51.4936069, "lon": -0.1004496 },
+    { "lat": 51.4935873, "lon": -0.1004421 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 207820051,
+  "bounds": {
+    "minlat": 51.4942497,
+    "minlon": -0.1005690,
+    "maxlat": 51.4945816,
+    "maxlon": -0.1005481
+  },
+  "nodes": [
+    2150876412,
+    7004860392,
+    4856385018
+  ],
+  "geometry": [
+    { "lat": 51.4945816, "lon": -0.1005690 },
+    { "lat": 51.4944812, "lon": -0.1005605 },
+    { "lat": 51.4942497, "lon": -0.1005481 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 207820434,
+  "bounds": {
+    "minlat": 51.4932609,
+    "minlon": -0.1004246,
+    "maxlat": 51.4933895,
+    "maxlon": -0.1003889
+  },
+  "nodes": [
+    1032792753,
+    2150871632,
+    1032792781
+  ],
+  "geometry": [
+    { "lat": 51.4933895, "lon": -0.1003889 },
+    { "lat": 51.4933176, "lon": -0.1004017 },
+    { "lat": 51.4932609, "lon": -0.1004246 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 207821412,
+  "bounds": {
+    "minlat": 51.4934816,
+    "minlon": -0.1004421,
+    "maxlat": 51.4935873,
+    "maxlon": -0.1003956
+  },
+  "nodes": [
+    2150864354,
+    1032792732
+  ],
+  "geometry": [
+    { "lat": 51.4935873, "lon": -0.1004421 },
+    { "lat": 51.4934816, "lon": -0.1003956 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 208168558,
+  "bounds": {
+    "minlat": 51.4950677,
+    "minlon": -0.0995624,
+    "maxlat": 51.4951517,
+    "maxlon": -0.0991998
+  },
+  "nodes": [
+    2180661938,
+    5318855688,
+    2180661925
+  ],
+  "geometry": [
+    { "lat": 51.4951517, "lon": -0.0995624 },
+    { "lat": 51.4951099, "lon": -0.0993066 },
+    { "lat": 51.4950677, "lon": -0.0991998 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "merge_to_right|",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 211569638,
+  "bounds": {
+    "minlat": 51.4962684,
+    "minlon": -0.0989449,
+    "maxlat": 51.4963788,
+    "maxlon": -0.0985674
+  },
+  "nodes": [
+    264781905,
+    3379282702
+  ],
+  "geometry": [
+    { "lat": 51.4963788, "lon": -0.0989449 },
+    { "lat": 51.4962684, "lon": -0.0985674 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Rockingham Street",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 215320295,
+  "bounds": {
+    "minlat": 51.4950228,
+    "minlon": -0.0991998,
+    "maxlat": 51.4950677,
+    "maxlon": -0.0988795
+  },
+  "nodes": [
+    540284665,
+    11159373413,
+    2247277129,
+    2180661925
+  ],
+  "geometry": [
+    { "lat": 51.4950228, "lon": -0.0988795 },
+    { "lat": 51.4950423, "lon": -0.0990077 },
+    { "lat": 51.4950542, "lon": -0.0990922 },
+    { "lat": 51.4950677, "lon": -0.0991998 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes:forward": "designated|",
+    "cycleway:left": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 232744692,
+  "bounds": {
+    "minlat": 51.4966512,
+    "minlon": -0.0997407,
+    "maxlat": 51.4967216,
+    "maxlon": -0.0996886
+  },
+  "nodes": [
+    2684369336,
+    2684369324
+  ],
+  "geometry": [
+    { "lat": 51.4966512, "lon": -0.0997407 },
+    { "lat": 51.4967216, "lon": -0.0996886 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 240819246,
+  "bounds": {
+    "minlat": 51.4970213,
+    "minlon": -0.0993474,
+    "maxlat": 51.4970702,
+    "maxlon": -0.0993045
+  },
+  "nodes": [
+    4839279233,
+    364290
+  ],
+  "geometry": [
+    { "lat": 51.4970213, "lon": -0.0993474 },
+    { "lat": 51.4970702, "lon": -0.0993045 }
+  ],
+  "tags": {
+    "busway:both": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 243977844,
+  "bounds": {
+    "minlat": 51.4932500,
+    "minlon": -0.1004246,
+    "maxlat": 51.4932609,
+    "maxlon": -0.1000854
+  },
+  "nodes": [
+    2150868153,
+    2513324842,
+    1032792757,
+    1032792781
+  ],
+  "geometry": [
+    { "lat": 51.4932500, "lon": -0.1000854 },
+    { "lat": 51.4932520, "lon": -0.1001629 },
+    { "lat": 51.4932515, "lon": -0.1002463 },
+    { "lat": 51.4932609, "lon": -0.1004246 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "ref": "A215",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 243977848,
+  "bounds": {
+    "minlat": 51.4931654,
+    "minlon": -0.0999001,
+    "maxlat": 51.4933655,
+    "maxlon": -0.0991786
+  },
+  "nodes": [
+    2150868154,
+    2180700890,
+    930531404
+  ],
+  "geometry": [
+    { "lat": 51.4933655, "lon": -0.0999001 },
+    { "lat": 51.4932459, "lon": -0.0993770 },
+    { "lat": 51.4931654, "lon": -0.0991786 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "ref": "A215",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 243977850,
+  "bounds": {
+    "minlat": 51.4932301,
+    "minlon": -0.1000854,
+    "maxlat": 51.4932500,
+    "maxlon": -0.0997597
+  },
+  "nodes": [
+    2180702682,
+    2150868153
+  ],
+  "geometry": [
+    { "lat": 51.4932301, "lon": -0.0997597 },
+    { "lat": 51.4932500, "lon": -0.1000854 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "ref": "A215",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 243977851,
+  "bounds": {
+    "minlat": 51.4929844,
+    "minlon": -0.1008505,
+    "maxlat": 51.4930470,
+    "maxlon": -0.1007128
+  },
+  "nodes": [
+    2513324854,
+    108193
+  ],
+  "geometry": [
+    { "lat": 51.4930470, "lon": -0.1007128 },
+    { "lat": 51.4929844, "lon": -0.1008505 }
+  ],
+  "tags": {
+    "cycleway:lane": "left",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 243978521,
+  "bounds": {
+    "minlat": 51.4941543,
+    "minlon": -0.1007469,
+    "maxlat": 51.4944696,
+    "maxlon": -0.1007235
+  },
+  "nodes": [
+    4856385017,
+    3071561909
+  ],
+  "geometry": [
+    { "lat": 51.4941543, "lon": -0.1007235 },
+    { "lat": 51.4944696, "lon": -0.1007469 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 247886584,
+  "bounds": {
+    "minlat": 51.4916304,
+    "minlon": -0.1015105,
+    "maxlat": 51.4921355,
+    "maxlon": -0.1009179
+  },
+  "nodes": [
+    2547407935,
+    2598230826,
+    6339483808,
+    6339483812,
+    829868873,
+    7728093170,
+    90223122
+  ],
+  "geometry": [
+    { "lat": 51.4921355, "lon": -0.1015105 },
+    { "lat": 51.4920836, "lon": -0.1014296 },
+    { "lat": 51.4920244, "lon": -0.1013324 },
+    { "lat": 51.4919478, "lon": -0.1012283 },
+    { "lat": 51.4918945, "lon": -0.1011541 },
+    { "lat": 51.4917965, "lon": -0.1010498 },
+    { "lat": 51.4916304, "lon": -0.1009179 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Hampton Street",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 262780750,
+  "bounds": {
+    "minlat": 51.4969826,
+    "minlon": -0.1003857,
+    "maxlat": 51.4969977,
+    "maxlon": -0.1003531
+  },
+  "nodes": [
+    6338845950,
+    6001787526
+  ],
+  "geometry": [
+    { "lat": 51.4969826, "lon": -0.1003857 },
+    { "lat": 51.4969977, "lon": -0.1003531 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Southwark Bridge Road",
+    "name:etymology:wikidata": "Q1324578",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "A300",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7571130"
+  }
+},
+{
+  "type": "way",
+  "id": 262783478,
+  "bounds": {
+    "minlat": 51.4964550,
+    "minlon": -0.0998006,
+    "maxlat": 51.4964845,
+    "maxlon": -0.0997848
+  },
+  "nodes": [
+    4839279234,
+    9289122745
+  ],
+  "geometry": [
+    { "lat": 51.4964550, "lon": -0.0998006 },
+    { "lat": 51.4964845, "lon": -0.0997848 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 262783481,
+  "bounds": {
+    "minlat": 51.4965800,
+    "minlon": -0.0996577,
+    "maxlat": 51.4966580,
+    "maxlon": -0.0995934
+  },
+  "nodes": [
+    2684369308,
+    2684369319
+  ],
+  "geometry": [
+    { "lat": 51.4966580, "lon": -0.0995934 },
+    { "lat": 51.4965800, "lon": -0.0996577 }
+  ],
+  "tags": {
+    "cycleway": "separate",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 262786349,
+  "bounds": {
+    "minlat": 51.4967216,
+    "minlon": -0.0996886,
+    "maxlat": 51.4968090,
+    "maxlon": -0.0996175
+  },
+  "nodes": [
+    2684369324,
+    2684369311,
+    2684369309
+  ],
+  "geometry": [
+    { "lat": 51.4967216, "lon": -0.0996886 },
+    { "lat": 51.4967741, "lon": -0.0996490 },
+    { "lat": 51.4968090, "lon": -0.0996175 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 347942991,
+  "bounds": {
+    "minlat": 51.4920756,
+    "minlon": -0.1008035,
+    "maxlat": 51.4920967,
+    "maxlon": -0.1005498
+  },
+  "nodes": [
+    3541542219,
+    7728093171,
+    3541542218
+  ],
+  "geometry": [
+    { "lat": 51.4920816, "lon": -0.1005498 },
+    { "lat": 51.4920756, "lon": -0.1007747 },
+    { "lat": 51.4920967, "lon": -0.1008035 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Howell Walk",
+    "sidewalk:both": "no",
+    "source": "OS"
+  }
+},
+{
+  "type": "way",
+  "id": 347944643,
+  "bounds": {
+    "minlat": 51.4923705,
+    "minlon": -0.0996366,
+    "maxlat": 51.4927082,
+    "maxlon": -0.0996118
+  },
+  "nodes": [
+    1159156514,
+    8937018020,
+    13716542281,
+    3541513545
+  ],
+  "geometry": [
+    { "lat": 51.4927082, "lon": -0.0996366 },
+    { "lat": 51.4926237, "lon": -0.0996291 },
+    { "lat": 51.4925862, "lon": -0.0996274 },
+    { "lat": 51.4923705, "lon": -0.0996118 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Wollaston Close",
+    "oneway": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 370853782,
+  "bounds": {
+    "minlat": 51.4960766,
+    "minlon": -0.0985674,
+    "maxlat": 51.4962684,
+    "maxlon": -0.0981443
+  },
+  "nodes": [
+    3379282702,
+    3054882676,
+    4899503399,
+    25499264
+  ],
+  "geometry": [
+    { "lat": 51.4962684, "lon": -0.0985674 },
+    { "lat": 51.4962326, "lon": -0.0984100 },
+    { "lat": 51.4961994, "lon": -0.0983577 },
+    { "lat": 51.4960766, "lon": -0.0981443 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Rockingham Street",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 370853783,
+  "bounds": {
+    "minlat": 51.4957079,
+    "minlon": -0.0981443,
+    "maxlat": 51.4960766,
+    "maxlon": -0.0967179
+  },
+  "nodes": [
+    25499264,
+    2482806166,
+    264781895,
+    25499268,
+    2482806168,
+    2482806162,
+    2482806165,
+    25499269
+  ],
+  "geometry": [
+    { "lat": 51.4960766, "lon": -0.0981443 },
+    { "lat": 51.4960313, "lon": -0.0980461 },
+    { "lat": 51.4959876, "lon": -0.0979327 },
+    { "lat": 51.4959213, "lon": -0.0977573 },
+    { "lat": 51.4958511, "lon": -0.0975771 },
+    { "lat": 51.4957890, "lon": -0.0971970 },
+    { "lat": 51.4957470, "lon": -0.0969170 },
+    { "lat": 51.4957079, "lon": -0.0967179 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Rockingham Street",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 370853922,
+  "bounds": {
+    "minlat": 51.4919745,
+    "minlon": -0.0999211,
+    "maxlat": 51.4921084,
+    "maxlon": -0.0995673
+  },
+  "nodes": [
+    1159156508,
+    3541587988,
+    33657926
+  ],
+  "geometry": [
+    { "lat": 51.4921084, "lon": -0.0995673 },
+    { "lat": 51.4920877, "lon": -0.0996220 },
+    { "lat": 51.4919745, "lon": -0.0999211 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Hampton Street",
+    "oneway": "yes",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 374431954,
+  "bounds": {
+    "minlat": 51.4973941,
+    "minlon": -0.0989625,
+    "maxlat": 51.4977487,
+    "maxlon": -0.0985933
+  },
+  "nodes": [
+    3778231037,
+    900967216
+  ],
+  "geometry": [
+    { "lat": 51.4973941, "lon": -0.0989625 },
+    { "lat": 51.4977487, "lon": -0.0985933 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 384169727,
+  "bounds": {
+    "minlat": 51.4954847,
+    "minlon": -0.1009656,
+    "maxlat": 51.4956211,
+    "maxlon": -0.1008789
+  },
+  "nodes": [
+    1868411754,
+    3874597641
+  ],
+  "geometry": [
+    { "lat": 51.4956211, "lon": -0.1009656 },
+    { "lat": 51.4954847, "lon": -0.1008789 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bus:backward": "designated",
+    "cycleway:left": "lane",
+    "foot": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Elephant and Castle",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "vehicle:backward": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 384169728,
+  "bounds": {
+    "minlat": 51.4950749,
+    "minlon": -0.0998620,
+    "maxlat": 51.4951446,
+    "maxlon": -0.0996669
+  },
+  "nodes": [
+    3874597626,
+    12346578333,
+    6502869045,
+    12346578334,
+    12346578335,
+    3880960384,
+    6502869038
+  ],
+  "geometry": [
+    { "lat": 51.4950749, "lon": -0.0996669 },
+    { "lat": 51.4950855, "lon": -0.0997394 },
+    { "lat": 51.4950951, "lon": -0.0997748 },
+    { "lat": 51.4951043, "lon": -0.0997988 },
+    { "lat": 51.4951161, "lon": -0.0998219 },
+    { "lat": 51.4951311, "lon": -0.0998444 },
+    { "lat": 51.4951446, "lon": -0.0998620 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "wikidata": "Q7009649"
+  }
+},
+{
+  "type": "way",
+  "id": 384169730,
+  "bounds": {
+    "minlat": 51.4950422,
+    "minlon": -0.1012418,
+    "maxlat": 51.4951474,
+    "maxlon": -0.1010834
+  },
+  "nodes": [
+    3874597627,
+    3880960381,
+    9407365811,
+    2180693488
+  ],
+  "geometry": [
+    { "lat": 51.4951474, "lon": -0.1010834 },
+    { "lat": 51.4950705, "lon": -0.1011418 },
+    { "lat": 51.4950522, "lon": -0.1011837 },
+    { "lat": 51.4950422, "lon": -0.1012418 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "foot": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 384614786,
+  "bounds": {
+    "minlat": 51.4949113,
+    "minlon": -0.1010834,
+    "maxlat": 51.4951474,
+    "maxlon": -0.1008080
+  },
+  "nodes": [
+    3874597627,
+    9407365814,
+    6493276016,
+    9407365813,
+    3880960379,
+    3880960378,
+    8952790002
+  ],
+  "geometry": [
+    { "lat": 51.4951474, "lon": -0.1010834 },
+    { "lat": 51.4951062, "lon": -0.1010551 },
+    { "lat": 51.4950694, "lon": -0.1010238 },
+    { "lat": 51.4950242, "lon": -0.1009801 },
+    { "lat": 51.4949924, "lon": -0.1009448 },
+    { "lat": 51.4949485, "lon": -0.1008842 },
+    { "lat": 51.4949113, "lon": -0.1008080 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 384614787,
+  "bounds": {
+    "minlat": 51.4951474,
+    "minlon": -0.1011064,
+    "maxlat": 51.4954310,
+    "maxlon": -0.1010222
+  },
+  "nodes": [
+    3874597634,
+    6493276021,
+    3880960393,
+    3891865760,
+    7009968813,
+    3874597627
+  ],
+  "geometry": [
+    { "lat": 51.4954310, "lon": -0.1010222 },
+    { "lat": 51.4953685, "lon": -0.1010788 },
+    { "lat": 51.4953334, "lon": -0.1010955 },
+    { "lat": 51.4953067, "lon": -0.1011064 },
+    { "lat": 51.4952221, "lon": -0.1011016 },
+    { "lat": 51.4951474, "lon": -0.1010834 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 384736844,
+  "bounds": {
+    "minlat": 51.4951517,
+    "minlon": -0.0998596,
+    "maxlat": 51.4953298,
+    "maxlon": -0.0995624
+  },
+  "nodes": [
+    3880960394,
+    12346504489,
+    12346504485,
+    3880960389,
+    7005084422,
+    12346504486,
+    3880960387,
+    12346504487,
+    8936830392,
+    2180661938
+  ],
+  "geometry": [
+    { "lat": 51.4953298, "lon": -0.0998596 },
+    { "lat": 51.4952943, "lon": -0.0998429 },
+    { "lat": 51.4952738, "lon": -0.0998315 },
+    { "lat": 51.4952477, "lon": -0.0998136 },
+    { "lat": 51.4952266, "lon": -0.0997962 },
+    { "lat": 51.4952091, "lon": -0.0997748 },
+    { "lat": 51.4951959, "lon": -0.0997534 },
+    { "lat": 51.4951851, "lon": -0.0997286 },
+    { "lat": 51.4951704, "lon": -0.0996738 },
+    { "lat": 51.4951517, "lon": -0.0995624 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 384736846,
+  "bounds": {
+    "minlat": 51.4957430,
+    "minlon": -0.1002982,
+    "maxlat": 51.4958876,
+    "maxlon": -0.1001960
+  },
+  "nodes": [
+    7004860395,
+    3880960431,
+    7004860405,
+    8952708199,
+    8936830371
+  ],
+  "geometry": [
+    { "lat": 51.4958876, "lon": -0.1001960 },
+    { "lat": 51.4958329, "lon": -0.1002131 },
+    { "lat": 51.4957923, "lon": -0.1002656 },
+    { "lat": 51.4957771, "lon": -0.1002828 },
+    { "lat": 51.4957430, "lon": -0.1002982 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 384736850,
+  "bounds": {
+    "minlat": 51.4950422,
+    "minlon": -0.1016292,
+    "maxlat": 51.4951697,
+    "maxlon": -0.1012418
+  },
+  "nodes": [
+    2180693488,
+    3880960380,
+    3874597625,
+    6502835824,
+    3890206825
+  ],
+  "geometry": [
+    { "lat": 51.4950422, "lon": -0.1012418 },
+    { "lat": 51.4950440, "lon": -0.1013110 },
+    { "lat": 51.4950582, "lon": -0.1013746 },
+    { "lat": 51.4951451, "lon": -0.1015705 },
+    { "lat": 51.4951697, "lon": -0.1016292 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "cycleway:left:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 384775330,
+  "bounds": {
+    "minlat": 51.4956628,
+    "minlon": -0.1004160,
+    "maxlat": 51.4957430,
+    "maxlon": -0.1002982
+  },
+  "nodes": [
+    8936830371,
+    8936830391,
+    8936830372
+  ],
+  "geometry": [
+    { "lat": 51.4957430, "lon": -0.1002982 },
+    { "lat": 51.4956962, "lon": -0.1003581 },
+    { "lat": 51.4956628, "lon": -0.1004160 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 384775331,
+  "bounds": {
+    "minlat": 51.4954956,
+    "minlon": -0.1004149,
+    "maxlat": 51.4955355,
+    "maxlon": -0.1001344
+  },
+  "nodes": [
+    12346578325,
+    12346578324,
+    3892047496,
+    12346578323,
+    12346578321,
+    5455869750
+  ],
+  "geometry": [
+    { "lat": 51.4954956, "lon": -0.1001344 },
+    { "lat": 51.4955107, "lon": -0.1001806 },
+    { "lat": 51.4955230, "lon": -0.1002332 },
+    { "lat": 51.4955299, "lon": -0.1002898 },
+    { "lat": 51.4955338, "lon": -0.1003536 },
+    { "lat": 51.4955355, "lon": -0.1004149 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "yes|yes|designated",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "vehicle:lanes": "yes|yes|no"
+  }
+},
+{
+  "type": "way",
+  "id": 384775332,
+  "bounds": {
+    "minlat": 51.4953298,
+    "minlon": -0.1003450,
+    "maxlat": 51.4956501,
+    "maxlon": -0.0998596
+  },
+  "nodes": [
+    3892042406,
+    12346578338,
+    1503756250,
+    12346504490,
+    12346504491,
+    1503756249,
+    12346504492,
+    12346504493,
+    2485078232,
+    12346504494,
+    12346504495,
+    12346504496,
+    2485078243,
+    12346504488,
+    3880960396,
+    3880960394
+  ],
+  "geometry": [
+    { "lat": 51.4956501, "lon": -0.1003450 },
+    { "lat": 51.4956297, "lon": -0.1002490 },
+    { "lat": 51.4956084, "lon": -0.1001558 },
+    { "lat": 51.4955943, "lon": -0.1000990 },
+    { "lat": 51.4955834, "lon": -0.1000620 },
+    { "lat": 51.4955715, "lon": -0.1000270 },
+    { "lat": 51.4955601, "lon": -0.1000024 },
+    { "lat": 51.4955471, "lon": -0.0999819 },
+    { "lat": 51.4955381, "lon": -0.0999696 },
+    { "lat": 51.4955294, "lon": -0.0999608 },
+    { "lat": 51.4955188, "lon": -0.0999518 },
+    { "lat": 51.4955075, "lon": -0.0999431 },
+    { "lat": 51.4954954, "lon": -0.0999357 },
+    { "lat": 51.4954774, "lon": -0.0999262 },
+    { "lat": 51.4954381, "lon": -0.0999073 },
+    { "lat": 51.4953298, "lon": -0.0998596 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 385685032,
+  "bounds": {
+    "minlat": 51.4951446,
+    "minlon": -0.0999365,
+    "maxlat": 51.4952474,
+    "maxlon": -0.0998620
+  },
+  "nodes": [
+    6502869038,
+    12346578336,
+    8936830373,
+    12346578337,
+    3874597633
+  ],
+  "geometry": [
+    { "lat": 51.4951446, "lon": -0.0998620 },
+    { "lat": 51.4951778, "lon": -0.0998956 },
+    { "lat": 51.4951966, "lon": -0.0999096 },
+    { "lat": 51.4952117, "lon": -0.0999183 },
+    { "lat": 51.4952474, "lon": -0.0999365 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:both": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt",
+    "wikidata": "Q7009649"
+  }
+},
+{
+  "type": "way",
+  "id": 385869003,
+  "bounds": {
+    "minlat": 51.4956501,
+    "minlon": -0.1006026,
+    "maxlat": 51.4956749,
+    "maxlon": -0.1003450
+  },
+  "nodes": [
+    3880960420,
+    2485078240,
+    8936830372,
+    3892042406
+  ],
+  "geometry": [
+    { "lat": 51.4956749, "lon": -0.1006026 },
+    { "lat": 51.4956708, "lon": -0.1005027 },
+    { "lat": 51.4956628, "lon": -0.1004160 },
+    { "lat": 51.4956501, "lon": -0.1003450 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "lane",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 385869004,
+  "bounds": {
+    "minlat": 51.4956749,
+    "minlon": -0.1006026,
+    "maxlat": 51.4958654,
+    "maxlon": -0.1003335
+  },
+  "nodes": [
+    3880960420,
+    1503756260,
+    7004860398,
+    2485078206
+  ],
+  "geometry": [
+    { "lat": 51.4956749, "lon": -0.1006026 },
+    { "lat": 51.4957141, "lon": -0.1005467 },
+    { "lat": 51.4958286, "lon": -0.1003846 },
+    { "lat": 51.4958654, "lon": -0.1003335 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 385869005,
+  "bounds": {
+    "minlat": 51.4957311,
+    "minlon": -0.1011056,
+    "maxlat": 51.4958102,
+    "maxlon": -0.1009800
+  },
+  "nodes": [
+    8952789997,
+    1868411758,
+    3880960427,
+    9754446000
+  ],
+  "geometry": [
+    { "lat": 51.4958102, "lon": -0.1011056 },
+    { "lat": 51.4957862, "lon": -0.1010356 },
+    { "lat": 51.4957579, "lon": -0.1010026 },
+    { "lat": 51.4957311, "lon": -0.1009800 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "vehicle:lanes": "yes|no|yes|yes",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 414489474,
+  "bounds": {
+    "minlat": 51.4955222,
+    "minlon": -0.1025876,
+    "maxlat": 51.4961252,
+    "maxlon": -0.1020399
+  },
+  "nodes": [
+    2464418698,
+    8942262358,
+    6491174845,
+    2461091236,
+    6491174844,
+    25472958,
+    264341502
+  ],
+  "geometry": [
+    { "lat": 51.4955222, "lon": -0.1025876 },
+    { "lat": 51.4955393, "lon": -0.1025769 },
+    { "lat": 51.4955603, "lon": -0.1025643 },
+    { "lat": 51.4957092, "lon": -0.1024693 },
+    { "lat": 51.4957608, "lon": -0.1024268 },
+    { "lat": 51.4959862, "lon": -0.1021940 },
+    { "lat": 51.4961252, "lon": -0.1020399 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Princess Street",
+    "postal_code": "SE1",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 480540211,
+  "bounds": {
+    "minlat": 51.4919957,
+    "minlon": -0.0977458,
+    "maxlat": 51.4921980,
+    "maxlon": -0.0967276
+  },
+  "nodes": [
+    4523191656,
+    12998289932,
+    12998289934,
+    12998289929,
+    12998289935,
+    10278399491,
+    7199020057,
+    7076669865
+  ],
+  "geometry": [
+    { "lat": 51.4921980, "lon": -0.0967276 },
+    { "lat": 51.4921897, "lon": -0.0967635 },
+    { "lat": 51.4921896, "lon": -0.0967653 },
+    { "lat": 51.4921814, "lon": -0.0968518 },
+    { "lat": 51.4921712, "lon": -0.0969239 },
+    { "lat": 51.4921489, "lon": -0.0970253 },
+    { "lat": 51.4920842, "lon": -0.0973284 },
+    { "lat": 51.4919957, "lon": -0.0977458 }
+  ],
+  "tags": {
+    "cycleway:left": "share_busway",
+    "highway": "tertiary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Heygate Street",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 480543082,
+  "bounds": {
+    "minlat": 51.4944400,
+    "minlon": -0.0955806,
+    "maxlat": 51.4964524,
+    "maxlon": -0.0933835
+  },
+  "nodes": [
+    4735339867,
+    6482319220,
+    7728093151,
+    264781863,
+    7728093161,
+    289427334,
+    13719911605,
+    1701070012,
+    13719911606,
+    7728093147,
+    13924158875,
+    158859221,
+    10275812946,
+    158859222,
+    2139113702,
+    1701069988,
+    5264924868,
+    13473558715,
+    10177435859,
+    158859223
+  ],
+  "geometry": [
+    { "lat": 51.4944400, "lon": -0.0955806 },
+    { "lat": 51.4945381, "lon": -0.0955258 },
+    { "lat": 51.4945551, "lon": -0.0955165 },
+    { "lat": 51.4947515, "lon": -0.0953822 },
+    { "lat": 51.4950272, "lon": -0.0952012 },
+    { "lat": 51.4951195, "lon": -0.0951415 },
+    { "lat": 51.4953250, "lon": -0.0950072 },
+    { "lat": 51.4953557, "lon": -0.0949832 },
+    { "lat": 51.4953841, "lon": -0.0949581 },
+    { "lat": 51.4955033, "lon": -0.0948383 },
+    { "lat": 51.4955764, "lon": -0.0947640 },
+    { "lat": 51.4956311, "lon": -0.0946939 },
+    { "lat": 51.4958885, "lon": -0.0943006 },
+    { "lat": 51.4961295, "lon": -0.0939429 },
+    { "lat": 51.4961933, "lon": -0.0938449 },
+    { "lat": 51.4962165, "lon": -0.0938056 },
+    { "lat": 51.4963670, "lon": -0.0935477 },
+    { "lat": 51.4964101, "lon": -0.0934646 },
+    { "lat": 51.4964265, "lon": -0.0934350 },
+    { "lat": 51.4964524, "lon": -0.0933835 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Falmouth Road",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 491839316,
+  "bounds": {
+    "minlat": 51.4962184,
+    "minlon": -0.0999225,
+    "maxlat": 51.4963521,
+    "maxlon": -0.0998508
+  },
+  "nodes": [
+    2485078181,
+    2684369306,
+    4839279235
+  ],
+  "geometry": [
+    { "lat": 51.4962184, "lon": -0.0999225 },
+    { "lat": 51.4963078, "lon": -0.0998771 },
+    { "lat": 51.4963521, "lon": -0.0998508 }
+  ],
+  "tags": {
+    "cycleway:left": "shared_lane",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 491839317,
+  "bounds": {
+    "minlat": 51.4965543,
+    "minlon": -0.0997898,
+    "maxlat": 51.4966512,
+    "maxlon": -0.0997407
+  },
+  "nodes": [
+    2684369316,
+    9289142895,
+    9289122750,
+    2684369336
+  ],
+  "geometry": [
+    { "lat": 51.4965543, "lon": -0.0997898 },
+    { "lat": 51.4965741, "lon": -0.0997809 },
+    { "lat": 51.4965900, "lon": -0.0997717 },
+    { "lat": 51.4966512, "lon": -0.0997407 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 503194108,
+  "bounds": {
+    "minlat": 51.4966922,
+    "minlon": -0.0995648,
+    "maxlat": 51.4967735,
+    "maxlon": -0.0994898
+  },
+  "nodes": [
+    2684369321,
+    2684369330,
+    10274616792
+  ],
+  "geometry": [
+    { "lat": 51.4967735, "lon": -0.0994898 },
+    { "lat": 51.4967346, "lon": -0.0995219 },
+    { "lat": 51.4966922, "lon": -0.0995648 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 504903036,
+  "bounds": {
+    "minlat": 51.4945816,
+    "minlon": -0.1006217,
+    "maxlat": 51.4947748,
+    "maxlon": -0.1005690
+  },
+  "nodes": [
+    3879228783,
+    375790617,
+    6493291444,
+    2150876412
+  ],
+  "geometry": [
+    { "lat": 51.4947748, "lon": -0.1006217 },
+    { "lat": 51.4947125, "lon": -0.1005893 },
+    { "lat": 51.4946715, "lon": -0.1005801 },
+    { "lat": 51.4945816, "lon": -0.1005690 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 567023139,
+  "bounds": {
+    "minlat": 51.4960159,
+    "minlon": -0.1015830,
+    "maxlat": 51.4962015,
+    "maxlon": -0.1013334
+  },
+  "nodes": [
+    4418546509,
+    4418546512,
+    4418546510
+  ],
+  "geometry": [
+    { "lat": 51.4962015, "lon": -0.1015830 },
+    { "lat": 51.4961319, "lon": -0.1014827 },
+    { "lat": 51.4960159, "lon": -0.1013334 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bus:backward": "designated",
+    "bus:lanes:backward": "designated",
+    "cycleway:right": "share_busway",
+    "cycleway:right:oneway": "-1",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "vehicle:backward": "no",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 616545425,
+  "bounds": {
+    "minlat": 51.4963762,
+    "minlon": -0.1025949,
+    "maxlat": 51.4963915,
+    "maxlon": -0.1024477
+  },
+  "nodes": [
+    96619953,
+    5828990484,
+    5828997785
+  ],
+  "geometry": [
+    { "lat": 51.4963808, "lon": -0.1025949 },
+    { "lat": 51.4963915, "lon": -0.1025070 },
+    { "lat": 51.4963762, "lon": -0.1024477 }
+  ],
+  "tags": {
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 634031018,
+  "bounds": {
+    "minlat": 51.4947268,
+    "minlon": -0.0982540,
+    "maxlat": 51.4948685,
+    "maxlon": -0.0982258
+  },
+  "nodes": [
+    5984269106,
+    10203255643,
+    264781882,
+    7004860408
+  ],
+  "geometry": [
+    { "lat": 51.4947268, "lon": -0.0982258 },
+    { "lat": 51.4947778, "lon": -0.0982277 },
+    { "lat": 51.4948199, "lon": -0.0982339 },
+    { "lat": 51.4948685, "lon": -0.0982540 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "highway": "unclassified",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant Road",
+    "oneway": "yes",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 634031262,
+  "bounds": {
+    "minlat": 51.4930834,
+    "minlon": -0.0987893,
+    "maxlat": 51.4936164,
+    "maxlon": -0.0985524
+  },
+  "nodes": [
+    26546062,
+    2105133307,
+    2105133326,
+    2105133316,
+    5828979854,
+    2105133243,
+    5984269104,
+    2105133377,
+    12346504478,
+    2153248551,
+    26546061,
+    2105133322,
+    12346504477,
+    6486284684,
+    1035501160
+  ],
+  "geometry": [
+    { "lat": 51.4930834, "lon": -0.0987893 },
+    { "lat": 51.4930976, "lon": -0.0987710 },
+    { "lat": 51.4931194, "lon": -0.0987476 },
+    { "lat": 51.4931387, "lon": -0.0987303 },
+    { "lat": 51.4931583, "lon": -0.0987186 },
+    { "lat": 51.4931798, "lon": -0.0987132 },
+    { "lat": 51.4932087, "lon": -0.0987118 },
+    { "lat": 51.4932355, "lon": -0.0987113 },
+    { "lat": 51.4932578, "lon": -0.0987067 },
+    { "lat": 51.4932989, "lon": -0.0986951 },
+    { "lat": 51.4933534, "lon": -0.0986781 },
+    { "lat": 51.4934012, "lon": -0.0986594 },
+    { "lat": 51.4934435, "lon": -0.0986413 },
+    { "lat": 51.4935157, "lon": -0.0986066 },
+    { "lat": 51.4936164, "lon": -0.0985524 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "highway": "unclassified",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant Road",
+    "oneway": "yes",
+    "sidewalk": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 634033086,
+  "bounds": {
+    "minlat": 51.4934516,
+    "minlon": -0.1007210,
+    "maxlat": 51.4934861,
+    "maxlon": -0.1003956
+  },
+  "nodes": [
+    5984285052,
+    2150864353,
+    2105133265,
+    1032792732
+  ],
+  "geometry": [
+    { "lat": 51.4934516, "lon": -0.1007210 },
+    { "lat": 51.4934850, "lon": -0.1005459 },
+    { "lat": 51.4934861, "lon": -0.1004558 },
+    { "lat": 51.4934816, "lon": -0.1003956 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A215",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 675826859,
+  "bounds": {
+    "minlat": 51.4943903,
+    "minlon": -0.0967519,
+    "maxlat": 51.4946276,
+    "maxlon": -0.0956112
+  },
+  "nodes": [
+    264781889,
+    264781875
+  ],
+  "geometry": [
+    { "lat": 51.4946276, "lon": -0.0967519 },
+    { "lat": 51.4943903, "lon": -0.0956112 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 675826860,
+  "bounds": {
+    "minlat": 51.4945395,
+    "minlon": -0.0974031,
+    "maxlat": 51.4946948,
+    "maxlon": -0.0966403
+  },
+  "nodes": [
+    6329067837,
+    6329067833,
+    264781887,
+    2153243252
+  ],
+  "geometry": [
+    { "lat": 51.4945395, "lon": -0.0966403 },
+    { "lat": 51.4945539, "lon": -0.0967086 },
+    { "lat": 51.4945696, "lon": -0.0967833 },
+    { "lat": 51.4946948, "lon": -0.0974031 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 675827648,
+  "bounds": {
+    "minlat": 51.4942330,
+    "minlon": -0.0955277,
+    "maxlat": 51.4942965,
+    "maxlon": -0.0950361
+  },
+  "nodes": [
+    693439367,
+    8493368943,
+    1499863913,
+    6338828446
+  ],
+  "geometry": [
+    { "lat": 51.4942352, "lon": -0.0950361 },
+    { "lat": 51.4942330, "lon": -0.0951746 },
+    { "lat": 51.4942427, "lon": -0.0952309 },
+    { "lat": 51.4942965, "lon": -0.0955277 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 676940690,
+  "bounds": {
+    "minlat": 51.4969133,
+    "minlon": -0.1003857,
+    "maxlat": 51.4969826,
+    "maxlon": -0.1003099
+  },
+  "nodes": [
+    2684347255,
+    7957525271,
+    7957525274,
+    6338845950
+  ],
+  "geometry": [
+    { "lat": 51.4969133, "lon": -0.1003099 },
+    { "lat": 51.4969462, "lon": -0.1003710 },
+    { "lat": 51.4969623, "lon": -0.1003811 },
+    { "lat": 51.4969826, "lon": -0.1003857 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Southwark Bridge Road",
+    "name:etymology:wikidata": "Q1324578",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "A300",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7571130"
+  }
+},
+{
+  "type": "way",
+  "id": 676940691,
+  "bounds": {
+    "minlat": 51.4969977,
+    "minlon": -0.1003531,
+    "maxlat": 51.4976673,
+    "maxlon": -0.1002200
+  },
+  "nodes": [
+    6001787526,
+    7957525272,
+    13171845420,
+    6001787522,
+    2684347234,
+    25499056,
+    2684347230,
+    2485090657
+  ],
+  "geometry": [
+    { "lat": 51.4969977, "lon": -0.1003531 },
+    { "lat": 51.4970142, "lon": -0.1003362 },
+    { "lat": 51.4970294, "lon": -0.1003334 },
+    { "lat": 51.4970564, "lon": -0.1003285 },
+    { "lat": 51.4972768, "lon": -0.1003008 },
+    { "lat": 51.4973868, "lon": -0.1002768 },
+    { "lat": 51.4975423, "lon": -0.1002452 },
+    { "lat": 51.4976673, "lon": -0.1002200 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:left:width": "1.25",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Southwark Bridge Road",
+    "name:etymology:wikidata": "Q1324578",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "A300",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7571130"
+  }
+},
+{
+  "type": "way",
+  "id": 677008390,
+  "bounds": {
+    "minlat": 51.4920187,
+    "minlon": -0.1022100,
+    "maxlat": 51.4921537,
+    "maxlon": -0.1020169
+  },
+  "nodes": [
+    8958613748,
+    6339483803,
+    6339483797
+  ],
+  "geometry": [
+    { "lat": 51.4921537, "lon": -0.1020169 },
+    { "lat": 51.4920941, "lon": -0.1021093 },
+    { "lat": 51.4920187, "lon": -0.1022100 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:right": "share_busway",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q15030884",
+    "wikipedia": "en:Newington Butts"
+  }
+},
+{
+  "type": "way",
+  "id": 677008394,
+  "bounds": {
+    "minlat": 51.4921896,
+    "minlon": -0.1019646,
+    "maxlat": 51.4922620,
+    "maxlon": -0.1018575
+  },
+  "nodes": [
+    6339483802,
+    6339483814,
+    6339483795
+  ],
+  "geometry": [
+    { "lat": 51.4922620, "lon": -0.1018575 },
+    { "lat": 51.4922141, "lon": -0.1019283 },
+    { "lat": 51.4921896, "lon": -0.1019646 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q15030884",
+    "wikipedia": "en:Newington Butts"
+  }
+},
+{
+  "type": "way",
+  "id": 677009689,
+  "bounds": {
+    "minlat": 51.4922710,
+    "minlon": -0.1030407,
+    "maxlat": 51.4932612,
+    "maxlon": -0.1022837
+  },
+  "nodes": [
+    25472970,
+    13115967934,
+    6339497413,
+    13253820923,
+    6339497419,
+    8936697554,
+    13267267632,
+    6339497417,
+    8936697553,
+    6339497415,
+    8936698162,
+    6339497418,
+    3390681166
+  ],
+  "geometry": [
+    { "lat": 51.4922710, "lon": -0.1026321 },
+    { "lat": 51.4922763, "lon": -0.1026234 },
+    { "lat": 51.4923074, "lon": -0.1025759 },
+    { "lat": 51.4924332, "lon": -0.1023697 },
+    { "lat": 51.4924587, "lon": -0.1023176 },
+    { "lat": 51.4924756, "lon": -0.1022959 },
+    { "lat": 51.4924814, "lon": -0.1022901 },
+    { "lat": 51.4924911, "lon": -0.1022847 },
+    { "lat": 51.4925183, "lon": -0.1022837 },
+    { "lat": 51.4925452, "lon": -0.1022925 },
+    { "lat": 51.4931958, "lon": -0.1030033 },
+    { "lat": 51.4932097, "lon": -0.1030184 },
+    { "lat": 51.4932612, "lon": -0.1030407 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Churchyard Row",
+    "oneway": "yes",
+    "sidewalk": "right"
+  }
+},
+{
+  "type": "way",
+  "id": 679140562,
+  "bounds": {
+    "minlat": 51.4942965,
+    "minlon": -0.0966403,
+    "maxlat": 51.4945395,
+    "maxlon": -0.0955277
+  },
+  "nodes": [
+    6338828446,
+    6329067835,
+    8948600523,
+    6329067837
+  ],
+  "geometry": [
+    { "lat": 51.4942965, "lon": -0.0955277 },
+    { "lat": 51.4943405, "lon": -0.0957412 },
+    { "lat": 51.4943651, "lon": -0.0958586 },
+    { "lat": 51.4945395, "lon": -0.0966403 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 679140563,
+  "bounds": {
+    "minlat": 51.4942352,
+    "minlon": -0.0956112,
+    "maxlat": 51.4943903,
+    "maxlon": -0.0950361
+  },
+  "nodes": [
+    264781875,
+    12357143466,
+    8493368940,
+    1499863910,
+    13924165307,
+    693439367
+  ],
+  "geometry": [
+    { "lat": 51.4943903, "lon": -0.0956112 },
+    { "lat": 51.4943396, "lon": -0.0953414 },
+    { "lat": 51.4943236, "lon": -0.0952597 },
+    { "lat": 51.4943103, "lon": -0.0951964 },
+    { "lat": 51.4942994, "lon": -0.0951439 },
+    { "lat": 51.4942352, "lon": -0.0950361 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 691837727,
+  "bounds": {
+    "minlat": 51.4931025,
+    "minlon": -0.1008643,
+    "maxlat": 51.4933372,
+    "maxlon": -0.1007556
+  },
+  "nodes": [
+    4169636069,
+    8942161074,
+    6329033236,
+    1032792773,
+    8942161070
+  ],
+  "geometry": [
+    { "lat": 51.4931025, "lon": -0.1008643 },
+    { "lat": 51.4931277, "lon": -0.1008558 },
+    { "lat": 51.4931683, "lon": -0.1008383 },
+    { "lat": 51.4932295, "lon": -0.1008107 },
+    { "lat": 51.4933372, "lon": -0.1007556 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 692656160,
+  "bounds": {
+    "minlat": 51.4951697,
+    "minlon": -0.1017269,
+    "maxlat": 51.4952073,
+    "maxlon": -0.1016292
+  },
+  "nodes": [
+    3890206825,
+    2105133362
+  ],
+  "geometry": [
+    { "lat": 51.4951697, "lon": -0.1016292 },
+    { "lat": 51.4952073, "lon": -0.1017269 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 692657140,
+  "bounds": {
+    "minlat": 51.4948388,
+    "minlon": -0.1012418,
+    "maxlat": 51.4950422,
+    "maxlon": -0.1009886
+  },
+  "nodes": [
+    3890206831,
+    108191,
+    2180693488
+  ],
+  "geometry": [
+    { "lat": 51.4948388, "lon": -0.1009886 },
+    { "lat": 51.4949621, "lon": -0.1011500 },
+    { "lat": 51.4950422, "lon": -0.1012418 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 692658555,
+  "bounds": {
+    "minlat": 51.4947748,
+    "minlon": -0.1007549,
+    "maxlat": 51.4948891,
+    "maxlon": -0.1006217
+  },
+  "nodes": [
+    8936830402,
+    12346578352,
+    9407365812,
+    3874597624,
+    3879228783
+  ],
+  "geometry": [
+    { "lat": 51.4948891, "lon": -0.1007549 },
+    { "lat": 51.4948657, "lon": -0.1007168 },
+    { "lat": 51.4948506, "lon": -0.1006935 },
+    { "lat": 51.4948302, "lon": -0.1006688 },
+    { "lat": 51.4947748, "lon": -0.1006217 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 706468339,
+  "bounds": {
+    "minlat": 51.4963483,
+    "minlon": -0.0976383,
+    "maxlat": 51.4964571,
+    "maxlon": -0.0974184
+  },
+  "nodes": [
+    6638565967,
+    6638565966
+  ],
+  "geometry": [
+    { "lat": 51.4963483, "lon": -0.0976383 },
+    { "lat": 51.4964571, "lon": -0.0974184 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 749067261,
+  "bounds": {
+    "minlat": 51.4950390,
+    "minlon": -0.0996669,
+    "maxlat": 51.4950749,
+    "maxlon": -0.0991998
+  },
+  "nodes": [
+    2180661925,
+    12346578332,
+    6502869046,
+    3879228785,
+    3874597626
+  ],
+  "geometry": [
+    { "lat": 51.4950677, "lon": -0.0991998 },
+    { "lat": 51.4950390, "lon": -0.0993149 },
+    { "lat": 51.4950545, "lon": -0.0994774 },
+    { "lat": 51.4950649, "lon": -0.0995864 },
+    { "lat": 51.4950749, "lon": -0.0996669 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 749067265,
+  "bounds": {
+    "minlat": 51.4949315,
+    "minlon": -0.0986241,
+    "maxlat": 51.4949807,
+    "maxlon": -0.0983839
+  },
+  "nodes": [
+    26546054,
+    12346504499,
+    2572223840
+  ],
+  "geometry": [
+    { "lat": 51.4949315, "lon": -0.0983839 },
+    { "lat": 51.4949531, "lon": -0.0984816 },
+    { "lat": 51.4949807, "lon": -0.0986241 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes:backward": "designated|",
+    "bus:lanes:forward": "designated|",
+    "cycleway": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxheight": "default",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 749074724,
+  "bounds": {
+    "minlat": 51.4955022,
+    "minlon": -0.1007454,
+    "maxlat": 51.4955155,
+    "maxlon": -0.1006561
+  },
+  "nodes": [
+    3880960401,
+    8936830404
+  ],
+  "geometry": [
+    { "lat": 51.4955155, "lon": -0.1006561 },
+    { "lat": 51.4955022, "lon": -0.1007454 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 749104026,
+  "bounds": {
+    "minlat": 51.4930470,
+    "minlon": -0.1007128,
+    "maxlat": 51.4930806,
+    "maxlon": -0.1006613
+  },
+  "nodes": [
+    6338833509,
+    2513324854
+  ],
+  "geometry": [
+    { "lat": 51.4930806, "lon": -0.1006613 },
+    { "lat": 51.4930470, "lon": -0.1007128 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "not:name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 749104027,
+  "bounds": {
+    "minlat": 51.4936771,
+    "minlon": -0.1005092,
+    "maxlat": 51.4937997,
+    "maxlon": -0.1004723
+  },
+  "nodes": [
+    2150876411,
+    295317701
+  ],
+  "geometry": [
+    { "lat": 51.4937997, "lon": -0.1005092 },
+    { "lat": 51.4936771, "lon": -0.1004723 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bicycle:lanes": "yes|designated|yes|yes",
+    "cycleway:lanes": "nonelane|none|none",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "motor_vehicle:lanes": "yes|no|yes|yes",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 749104028,
+  "bounds": {
+    "minlat": 51.4933655,
+    "minlon": -0.1000204,
+    "maxlat": 51.4933939,
+    "maxlon": -0.0999001
+  },
+  "nodes": [
+    2180700891,
+    2150868154
+  ],
+  "geometry": [
+    { "lat": 51.4933939, "lon": -0.1000204 },
+    { "lat": 51.4933655, "lon": -0.0999001 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "ref": "A215",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 749104029,
+  "bounds": {
+    "minlat": 51.4961094,
+    "minlon": -0.0999962,
+    "maxlat": 51.4962184,
+    "maxlon": -0.0999225
+  },
+  "nodes": [
+    7004860407,
+    2485078181
+  ],
+  "geometry": [
+    { "lat": 51.4961094, "lon": -0.0999962 },
+    { "lat": 51.4962184, "lon": -0.0999225 }
+  ],
+  "tags": {
+    "cycleway:left": "shared_lane",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 749104030,
+  "bounds": {
+    "minlat": 51.4953219,
+    "minlon": -0.1013209,
+    "maxlat": 51.4954033,
+    "maxlon": -0.1012848
+  },
+  "nodes": [
+    2180693485,
+    3880960392,
+    29158929
+  ],
+  "geometry": [
+    { "lat": 51.4953219, "lon": -0.1013209 },
+    { "lat": 51.4953585, "lon": -0.1013065 },
+    { "lat": 51.4954033, "lon": -0.1012848 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|yes|yes",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "vehicle:lanes": "no|yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 757746359,
+  "bounds": {
+    "minlat": 51.4918787,
+    "minlon": -0.0983273,
+    "maxlat": 51.4919313,
+    "maxlon": -0.0980590
+  },
+  "nodes": [
+    7076669870,
+    7076669873,
+    2547407933,
+    33657939
+  ],
+  "geometry": [
+    { "lat": 51.4918787, "lon": -0.0983273 },
+    { "lat": 51.4918951, "lon": -0.0982714 },
+    { "lat": 51.4919103, "lon": -0.0982016 },
+    { "lat": 51.4919313, "lon": -0.0980590 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Steedman Street",
+    "oneway": "yes",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 757746360,
+  "bounds": {
+    "minlat": 51.4918197,
+    "minlon": -0.0985124,
+    "maxlat": 51.4918787,
+    "maxlon": -0.0983273
+  },
+  "nodes": [
+    7076669871,
+    7076669867,
+    7076669870
+  ],
+  "geometry": [
+    { "lat": 51.4918197, "lon": -0.0985124 },
+    { "lat": 51.4918415, "lon": -0.0984684 },
+    { "lat": 51.4918787, "lon": -0.0983273 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Steedman Street",
+    "oneway": "yes",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 757747147,
+  "bounds": {
+    "minlat": 51.4916921,
+    "minlon": -0.0989898,
+    "maxlat": 51.4918197,
+    "maxlon": -0.0985124
+  },
+  "nodes": [
+    7076646847,
+    7076669871
+  ],
+  "geometry": [
+    { "lat": 51.4916921, "lon": -0.0989898 },
+    { "lat": 51.4918197, "lon": -0.0985124 }
+  ],
+  "tags": {
+    "cycleway": "opposite",
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Steedman Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 816846646,
+  "bounds": {
+    "minlat": 51.4946948,
+    "minlon": -0.0983839,
+    "maxlat": 51.4949315,
+    "maxlon": -0.0974031
+  },
+  "nodes": [
+    2153243252,
+    4418546515,
+    10708154231,
+    10708154230,
+    10203255635,
+    7004860408,
+    10203255631,
+    26546054
+  ],
+  "geometry": [
+    { "lat": 51.4946948, "lon": -0.0974031 },
+    { "lat": 51.4947771, "lon": -0.0978526 },
+    { "lat": 51.4948186, "lon": -0.0980500 },
+    { "lat": 51.4948265, "lon": -0.0980875 },
+    { "lat": 51.4948444, "lon": -0.0981646 },
+    { "lat": 51.4948685, "lon": -0.0982540 },
+    { "lat": 51.4948906, "lon": -0.0983194 },
+    { "lat": 51.4949315, "lon": -0.0983839 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 816846647,
+  "bounds": {
+    "minlat": 51.4949807,
+    "minlon": -0.0988795,
+    "maxlat": 51.4950228,
+    "maxlon": -0.0986241
+  },
+  "nodes": [
+    2572223840,
+    4418546513,
+    4418546516,
+    540284665
+  ],
+  "geometry": [
+    { "lat": 51.4949807, "lon": -0.0986241 },
+    { "lat": 51.4949991, "lon": -0.0987299 },
+    { "lat": 51.4950119, "lon": -0.0988138 },
+    { "lat": 51.4950228, "lon": -0.0988795 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes:backward": "designated|",
+    "bus:lanes:forward": "designated|",
+    "cycleway": "share_busway",
+    "highway": "trunk",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "New Kent Road",
+    "name:etymology:wikidata": "Q23298",
+    "nat_name": "Ring Road",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7009649",
+    "wikipedia": "en:New Kent Road"
+  }
+},
+{
+  "type": "way",
+  "id": 881484635,
+  "bounds": {
+    "minlat": 51.4920444,
+    "minlon": -0.0984153,
+    "maxlat": 51.4924695,
+    "maxlon": -0.0981335
+  },
+  "nodes": [
+    265770504,
+    693439524,
+    364303
+  ],
+  "geometry": [
+    { "lat": 51.4924695, "lon": -0.0984153 },
+    { "lat": 51.4923368, "lon": -0.0983244 },
+    { "lat": 51.4920444, "lon": -0.0981335 }
+  ],
+  "tags": {
+    "cycleway:right": "share_busway",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "ref": "A215",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 967715632,
+  "bounds": {
+    "minlat": 51.4936523,
+    "minlon": -0.1004723,
+    "maxlat": 51.4936771,
+    "maxlon": -0.1004637
+  },
+  "nodes": [
+    295317701,
+    2513324846
+  ],
+  "geometry": [
+    { "lat": 51.4936771, "lon": -0.1004723 },
+    { "lat": 51.4936523, "lon": -0.1004637 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 967715633,
+  "bounds": {
+    "minlat": 51.4958804,
+    "minlon": -0.1003114,
+    "maxlat": 51.4958876,
+    "maxlon": -0.1001960
+  },
+  "nodes": [
+    8942161095,
+    7004860395
+  ],
+  "geometry": [
+    { "lat": 51.4958804, "lon": -0.1003114 },
+    { "lat": 51.4958876, "lon": -0.1001960 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 967715634,
+  "bounds": {
+    "minlat": 51.4955155,
+    "minlon": -0.1006561,
+    "maxlat": 51.4956628,
+    "maxlon": -0.1004160
+  },
+  "nodes": [
+    8936830372,
+    7004860403,
+    3880960401
+  ],
+  "geometry": [
+    { "lat": 51.4956628, "lon": -0.1004160 },
+    { "lat": 51.4955974, "lon": -0.1005265 },
+    { "lat": 51.4955155, "lon": -0.1006561 }
+  ],
+  "tags": {
+    "cycleway:left": "separate",
+    "foot": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 967715635,
+  "bounds": {
+    "minlat": 51.4954847,
+    "minlon": -0.1008789,
+    "maxlat": 51.4955022,
+    "maxlon": -0.1007454
+  },
+  "nodes": [
+    8936830404,
+    3874597641
+  ],
+  "geometry": [
+    { "lat": 51.4955022, "lon": -0.1007454 },
+    { "lat": 51.4954847, "lon": -0.1008789 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 967715636,
+  "bounds": {
+    "minlat": 51.4955155,
+    "minlon": -0.1006561,
+    "maxlat": 51.4955323,
+    "maxlon": -0.1005116
+  },
+  "nodes": [
+    8936830384,
+    3880960401
+  ],
+  "geometry": [
+    { "lat": 51.4955323, "lon": -0.1005116 },
+    { "lat": 51.4955155, "lon": -0.1006561 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 967715639,
+  "bounds": {
+    "minlat": 51.4956211,
+    "minlon": -0.1010090,
+    "maxlat": 51.4956740,
+    "maxlon": -0.1009656
+  },
+  "nodes": [
+    8942217481,
+    8952708203,
+    1868411754
+  ],
+  "geometry": [
+    { "lat": 51.4956740, "lon": -0.1010090 },
+    { "lat": 51.4956492, "lon": -0.1009865 },
+    { "lat": 51.4956211, "lon": -0.1009656 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bicycle:lanes": "yes|designated|yes!yes",
+    "bus:backward": "designated",
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "vehicle:backward": "no",
+    "vehicle:lanes": "yes|no|yes|yes",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 967715640,
+  "bounds": {
+    "minlat": 51.4955503,
+    "minlon": -0.1011548,
+    "maxlat": 51.4956211,
+    "maxlon": -0.1009656
+  },
+  "nodes": [
+    3881302130,
+    3892049405,
+    7005097247,
+    1868411754
+  ],
+  "geometry": [
+    { "lat": 51.4955503, "lon": -0.1011548 },
+    { "lat": 51.4955711, "lon": -0.1011159 },
+    { "lat": 51.4955966, "lon": -0.1010536 },
+    { "lat": 51.4956211, "lon": -0.1009656 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 967715644,
+  "bounds": {
+    "minlat": 51.4963868,
+    "minlon": -0.1018666,
+    "maxlat": 51.4964021,
+    "maxlon": -0.1017949
+  },
+  "nodes": [
+    8952758825,
+    14484043055,
+    6470979016
+  ],
+  "geometry": [
+    { "lat": 51.4964021, "lon": -0.1018666 },
+    { "lat": 51.4963959, "lon": -0.1018059 },
+    { "lat": 51.4963868, "lon": -0.1017949 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 967715645,
+  "bounds": {
+    "minlat": 51.4964586,
+    "minlon": -0.1030888,
+    "maxlat": 51.4973848,
+    "maxlon": -0.1019239
+  },
+  "nodes": [
+    8952708214,
+    11640728314,
+    4418546508
+  ],
+  "geometry": [
+    { "lat": 51.4973848, "lon": -0.1030888 },
+    { "lat": 51.4969498, "lon": -0.1025417 },
+    { "lat": 51.4964586, "lon": -0.1019239 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bus:backward": "designated",
+    "bus:lanes:backward": "designated",
+    "bus:lanes:forward": "designated||",
+    "busway:right:oneway": "-1",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "share_busway",
+    "cycleway:right:oneway": "-1",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "vehicle:backward": "no",
+    "wikidata": "Q6670706"
+  }
+},
+{
+  "type": "way",
+  "id": 967715647,
+  "bounds": {
+    "minlat": 51.4962015,
+    "minlon": -0.1016824,
+    "maxlat": 51.4962760,
+    "maxlon": -0.1015830
+  },
+  "nodes": [
+    10816471852,
+    6470979018,
+    4418546509
+  ],
+  "geometry": [
+    { "lat": 51.4962760, "lon": -0.1016824 },
+    { "lat": 51.4962560, "lon": -0.1016540 },
+    { "lat": 51.4962015, "lon": -0.1015830 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bus:backward": "designated",
+    "bus:lanes:backward": "designated",
+    "busway:right:oneway": "-1",
+    "cycleway:right": "share_busway",
+    "cycleway:right:oneway": "-1",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "vehicle:backward": "no",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 967715648,
+  "bounds": {
+    "minlat": 51.4962925,
+    "minlon": -0.1018831,
+    "maxlat": 51.4964021,
+    "maxlon": -0.1017154
+  },
+  "nodes": [
+    74027695,
+    8952758818,
+    8952846025,
+    8952758824,
+    8952758825
+  ],
+  "geometry": [
+    { "lat": 51.4962992, "lon": -0.1017154 },
+    { "lat": 51.4962925, "lon": -0.1017865 },
+    { "lat": 51.4963261, "lon": -0.1018317 },
+    { "lat": 51.4963644, "lon": -0.1018831 },
+    { "lat": 51.4964021, "lon": -0.1018666 }
+  ],
+  "tags": {
+    "bus:lanes": "designated",
+    "highway": "primary_link",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6670706"
+  }
+},
+{
+  "type": "way",
+  "id": 967715650,
+  "bounds": {
+    "minlat": 51.4956738,
+    "minlon": -0.1011583,
+    "maxlat": 51.4958131,
+    "maxlon": -0.1010090
+  },
+  "nodes": [
+    8942217481,
+    8942217480,
+    8952708207,
+    8942217479,
+    8942217478,
+    8952758826
+  ],
+  "geometry": [
+    { "lat": 51.4956740, "lon": -0.1010090 },
+    { "lat": 51.4956738, "lon": -0.1010805 },
+    { "lat": 51.4956828, "lon": -0.1010934 },
+    { "lat": 51.4957105, "lon": -0.1011262 },
+    { "lat": 51.4957427, "lon": -0.1011583 },
+    { "lat": 51.4958131, "lon": -0.1011306 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus": "yes",
+    "highway": "primary_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "vehicle": "no",
+    "wikidata": "Q6670706"
+  }
+},
+{
+  "type": "way",
+  "id": 967715651,
+  "bounds": {
+    "minlat": 51.4964021,
+    "minlon": -0.1019239,
+    "maxlat": 51.4964586,
+    "maxlon": -0.1018666
+  },
+  "nodes": [
+    4418546508,
+    8952758825
+  ],
+  "geometry": [
+    { "lat": 51.4964586, "lon": -0.1019239 },
+    { "lat": 51.4964021, "lon": -0.1018666 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bus:backward": "designated",
+    "bus:lanes:backward": "designated",
+    "bus:lanes:forward": "designated||",
+    "busway:right:oneway": "-1",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "share_busway",
+    "cycleway:right:oneway": "-1",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "vehicle:backward": "no",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 967715653,
+  "bounds": {
+    "minlat": 51.4958131,
+    "minlon": -0.1013334,
+    "maxlat": 51.4960159,
+    "maxlon": -0.1011306
+  },
+  "nodes": [
+    4418546510,
+    4418546511,
+    7005084410,
+    8952758826
+  ],
+  "geometry": [
+    { "lat": 51.4960159, "lon": -0.1013334 },
+    { "lat": 51.4959552, "lon": -0.1012645 },
+    { "lat": 51.4959108, "lon": -0.1012237 },
+    { "lat": 51.4958131, "lon": -0.1011306 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bicycle:lanes:forward": "yes|designated|yes",
+    "bus:backward": "designated",
+    "bus:lanes:backward": "designated",
+    "busway:right:oneway": "-1",
+    "cycleway:lanes:forward": "none|lane|none",
+    "cycleway:right": "share_busway",
+    "cycleway:right:oneway": "-1",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through|through",
+    "vehicle:backward": "no",
+    "vehicle:lanes:forward": "yes|no|yes",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 968326237,
+  "bounds": {
+    "minlat": 51.4932867,
+    "minlon": -0.1007556,
+    "maxlat": 51.4933372,
+    "maxlon": -0.1005940
+  },
+  "nodes": [
+    2150868155,
+    8942161070
+  ],
+  "geometry": [
+    { "lat": 51.4932867, "lon": -0.1005940 },
+    { "lat": 51.4933372, "lon": -0.1007556 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A215",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 968326239,
+  "bounds": {
+    "minlat": 51.4933372,
+    "minlon": -0.1007556,
+    "maxlat": 51.4934516,
+    "maxlon": -0.1007210
+  },
+  "nodes": [
+    8942161070,
+    8958475808,
+    12346578353,
+    5984285052
+  ],
+  "geometry": [
+    { "lat": 51.4933372, "lon": -0.1007556 },
+    { "lat": 51.4933915, "lon": -0.1007365 },
+    { "lat": 51.4934164, "lon": -0.1007300 },
+    { "lat": 51.4934516, "lon": -0.1007210 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "separate",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 968336686,
+  "bounds": {
+    "minlat": 51.4921537,
+    "minlon": -0.1020169,
+    "maxlat": 51.4921896,
+    "maxlon": -0.1019646
+  },
+  "nodes": [
+    6339483795,
+    8958613748
+  ],
+  "geometry": [
+    { "lat": 51.4921896, "lon": -0.1019646 },
+    { "lat": 51.4921537, "lon": -0.1020169 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:right": "lane",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q15030884",
+    "wikipedia": "en:Newington Butts"
+  }
+},
+{
+  "type": "way",
+  "id": 979711630,
+  "bounds": {
+    "minlat": 51.4919438,
+    "minlon": -0.0999211,
+    "maxlat": 51.4919745,
+    "maxlon": -0.0999001
+  },
+  "nodes": [
+    33657926,
+    9063135167
+  ],
+  "geometry": [
+    { "lat": 51.4919745, "lon": -0.0999211 },
+    { "lat": 51.4919438, "lon": -0.0999001 }
+  ],
+  "tags": {
+    "cycleway": "opposite",
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Steedman Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 979711631,
+  "bounds": {
+    "minlat": 51.4918216,
+    "minlon": -0.0999001,
+    "maxlat": 51.4919438,
+    "maxlon": -0.0998128
+  },
+  "nodes": [
+    9063135167,
+    7076646848
+  ],
+  "geometry": [
+    { "lat": 51.4919438, "lon": -0.0999001 },
+    { "lat": 51.4918216, "lon": -0.0998128 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:oneway": "-1",
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Steedman Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 987700474,
+  "bounds": {
+    "minlat": 51.4962522,
+    "minlon": -0.0978283,
+    "maxlat": 51.4963483,
+    "maxlon": -0.0976383
+  },
+  "nodes": [
+    6638565967,
+    13717544231,
+    9129573789
+  ],
+  "geometry": [
+    { "lat": 51.4963483, "lon": -0.0976383 },
+    { "lat": 51.4962827, "lon": -0.0977679 },
+    { "lat": 51.4962522, "lon": -0.0978283 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 1006857199,
+  "bounds": {
+    "minlat": 51.4968677,
+    "minlon": -0.0994879,
+    "maxlat": 51.4970213,
+    "maxlon": -0.0993474
+  },
+  "nodes": [
+    4839279233,
+    2684369333,
+    9289142893
+  ],
+  "geometry": [
+    { "lat": 51.4970213, "lon": -0.0993474 },
+    { "lat": 51.4969186, "lon": -0.0994406 },
+    { "lat": 51.4968677, "lon": -0.0994879 }
+  ],
+  "tags": {
+    "busway:both": "lane",
+    "cycleway:both": "share_busway",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1006857200,
+  "bounds": {
+    "minlat": 51.4971542,
+    "minlon": -0.0992196,
+    "maxlat": 51.4973941,
+    "maxlon": -0.0989625
+  },
+  "nodes": [
+    9289142894,
+    11649247832,
+    3778231037
+  ],
+  "geometry": [
+    { "lat": 51.4971542, "lon": -0.0992196 },
+    { "lat": 51.4973463, "lon": -0.0990137 },
+    { "lat": 51.4973941, "lon": -0.0989625 }
+  ],
+  "tags": {
+    "busway:both": "lane",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "share_busway",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1006857201,
+  "bounds": {
+    "minlat": 51.4963521,
+    "minlon": -0.0998508,
+    "maxlat": 51.4964550,
+    "maxlon": -0.0998006
+  },
+  "nodes": [
+    4839279235,
+    4839279234
+  ],
+  "geometry": [
+    { "lat": 51.4963521, "lon": -0.0998508 },
+    { "lat": 51.4964550, "lon": -0.0998006 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "cycleway:left": "shared_lane",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1006857202,
+  "bounds": {
+    "minlat": 51.4964845,
+    "minlon": -0.0997848,
+    "maxlat": 51.4965800,
+    "maxlon": -0.0996577
+  },
+  "nodes": [
+    2684369319,
+    9289122744,
+    9289122745
+  ],
+  "geometry": [
+    { "lat": 51.4965800, "lon": -0.0996577 },
+    { "lat": 51.4965417, "lon": -0.0996910 },
+    { "lat": 51.4964845, "lon": -0.0997848 }
+  ],
+  "tags": {
+    "cycleway": "separate",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1009303773,
+  "bounds": {
+    "minlat": 51.4935132,
+    "minlon": -0.1058965,
+    "maxlat": 51.4937596,
+    "maxlon": -0.1035972
+  },
+  "nodes": [
+    9320616378,
+    10154535351,
+    6454290177,
+    2547407942,
+    96619945,
+    2105133336,
+    96619946,
+    2547407939,
+    25472736,
+    2547407938,
+    25472731
+  ],
+  "geometry": [
+    { "lat": 51.4937596, "lon": -0.1058965 },
+    { "lat": 51.4937407, "lon": -0.1058328 },
+    { "lat": 51.4937076, "lon": -0.1057216 },
+    { "lat": 51.4936659, "lon": -0.1055813 },
+    { "lat": 51.4936190, "lon": -0.1053866 },
+    { "lat": 51.4935167, "lon": -0.1048488 },
+    { "lat": 51.4935197, "lon": -0.1047228 },
+    { "lat": 51.4935132, "lon": -0.1044327 },
+    { "lat": 51.4935136, "lon": -0.1042197 },
+    { "lat": 51.4935160, "lon": -0.1039254 },
+    { "lat": 51.4935396, "lon": -0.1035972 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Brook Drive",
+    "parking:left": "lane",
+    "parking:left:orientation": "parallel",
+    "parking:right": "no",
+    "parking:right:restriction": "no_stopping",
+    "postal_code": "SE11",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1013619890,
+  "bounds": {
+    "minlat": 51.4946898,
+    "minlon": -0.0970581,
+    "maxlat": 51.4947464,
+    "maxlon": -0.0970324
+  },
+  "nodes": [
+    8951745691,
+    8951745692
+  ],
+  "geometry": [
+    { "lat": 51.4947464, "lon": -0.0970324 },
+    { "lat": 51.4946898, "lon": -0.0970581 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Meadow Row",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1067864761,
+  "bounds": {
+    "minlat": 51.4958181,
+    "minlon": -0.1045407,
+    "maxlat": 51.4960441,
+    "maxlon": -0.1038354
+  },
+  "nodes": [
+    265241531,
+    669880035,
+    8942262346
+  ],
+  "geometry": [
+    { "lat": 51.4958181, "lon": -0.1038354 },
+    { "lat": 51.4958776, "lon": -0.1040204 },
+    { "lat": 51.4960441, "lon": -0.1045407 }
+  ],
+  "tags": {
+    "cycleway:left": "share_busway",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1067864762,
+  "bounds": {
+    "minlat": 51.4956956,
+    "minlon": -0.1036748,
+    "maxlat": 51.4957659,
+    "maxlon": -0.1034580
+  },
+  "nodes": [
+    9803644607,
+    25472725
+  ],
+  "geometry": [
+    { "lat": 51.4956956, "lon": -0.1034580 },
+    { "lat": 51.4957659, "lon": -0.1036748 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1067864763,
+  "bounds": {
+    "minlat": 51.4955683,
+    "minlon": -0.1034580,
+    "maxlat": 51.4956956,
+    "maxlon": -0.1030583
+  },
+  "nodes": [
+    9803644608,
+    96619952,
+    9803644607
+  ],
+  "geometry": [
+    { "lat": 51.4955683, "lon": -0.1030583 },
+    { "lat": 51.4956163, "lon": -0.1032117 },
+    { "lat": 51.4956956, "lon": -0.1034580 }
+  ],
+  "tags": {
+    "cycleway:left": "share_busway",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1067864764,
+  "bounds": {
+    "minlat": 51.4954586,
+    "minlon": -0.1029629,
+    "maxlat": 51.4955398,
+    "maxlon": -0.1026358
+  },
+  "nodes": [
+    25472957,
+    6970648946,
+    4156273392,
+    287248398
+  ],
+  "geometry": [
+    { "lat": 51.4954586, "lon": -0.1026358 },
+    { "lat": 51.4954955, "lon": -0.1027884 },
+    { "lat": 51.4955108, "lon": -0.1028518 },
+    { "lat": 51.4955398, "lon": -0.1029629 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "through;left|through",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1067864765,
+  "bounds": {
+    "minlat": 51.4939315,
+    "minlon": -0.1005481,
+    "maxlat": 51.4942497,
+    "maxlon": -0.1005238
+  },
+  "nodes": [
+    4856385018,
+    8942161087
+  ],
+  "geometry": [
+    { "lat": 51.4942497, "lon": -0.1005481 },
+    { "lat": 51.4939315, "lon": -0.1005238 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1067881654,
+  "bounds": {
+    "minlat": 51.4926643,
+    "minlon": -0.1012312,
+    "maxlat": 51.4929844,
+    "maxlon": -0.1008505
+  },
+  "nodes": [
+    108193,
+    8958475807,
+    10968794336,
+    1184333768
+  ],
+  "geometry": [
+    { "lat": 51.4929844, "lon": -0.1008505 },
+    { "lat": 51.4928726, "lon": -0.1009541 },
+    { "lat": 51.4928028, "lon": -0.1010355 },
+    { "lat": 51.4926643, "lon": -0.1012312 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "trunk",
+    "horse": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Butts",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q15030884",
+    "wikipedia": "en:Newington Butts"
+  }
+},
+{
+  "type": "way",
+  "id": 1067881655,
+  "bounds": {
+    "minlat": 51.4919313,
+    "minlon": -0.0981335,
+    "maxlat": 51.4920444,
+    "maxlon": -0.0980590
+  },
+  "nodes": [
+    364303,
+    7076669868,
+    33657939
+  ],
+  "geometry": [
+    { "lat": 51.4920444, "lon": -0.0981335 },
+    { "lat": 51.4919946, "lon": -0.0981008 },
+    { "lat": 51.4919313, "lon": -0.0980590 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "ref": "A215",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1067881656,
+  "bounds": {
+    "minlat": 51.4917761,
+    "minlon": -0.0980590,
+    "maxlat": 51.4919313,
+    "maxlon": -0.0979506
+  },
+  "nodes": [
+    33657939,
+    7076669874
+  ],
+  "geometry": [
+    { "lat": 51.4919313, "lon": -0.0980590 },
+    { "lat": 51.4917761, "lon": -0.0979506 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "ref": "A215",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1067881657,
+  "bounds": {
+    "minlat": 51.4919313,
+    "minlon": -0.0980590,
+    "maxlat": 51.4919957,
+    "maxlon": -0.0977458
+  },
+  "nodes": [
+    7076669865,
+    10599724919,
+    7076669872,
+    12346504463,
+    33657939
+  ],
+  "geometry": [
+    { "lat": 51.4919957, "lon": -0.0977458 },
+    { "lat": 51.4919810, "lon": -0.0978137 },
+    { "lat": 51.4919667, "lon": -0.0978770 },
+    { "lat": 51.4919432, "lon": -0.0979808 },
+    { "lat": 51.4919313, "lon": -0.0980590 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Heygate Street",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1069976319,
+  "bounds": {
+    "minlat": 51.4957659,
+    "minlon": -0.1038354,
+    "maxlat": 51.4958181,
+    "maxlon": -0.1036748
+  },
+  "nodes": [
+    25472725,
+    265241531
+  ],
+  "geometry": [
+    { "lat": 51.4957659, "lon": -0.1036748 },
+    { "lat": 51.4958181, "lon": -0.1038354 }
+  ],
+  "tags": {
+    "cycleway:left": "share_busway",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1069976330,
+  "bounds": {
+    "minlat": 51.4924695,
+    "minlon": -0.0986649,
+    "maxlat": 51.4928564,
+    "maxlon": -0.0984153
+  },
+  "nodes": [
+    945446394,
+    4523191652,
+    265770504
+  ],
+  "geometry": [
+    { "lat": 51.4928564, "lon": -0.0986649 },
+    { "lat": 51.4925914, "lon": -0.0984942 },
+    { "lat": 51.4924695, "lon": -0.0984153 }
+  ],
+  "tags": {
+    "cycleway:left": "share_busway",
+    "cycleway:right": "share_busway",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Walworth Road",
+    "ref": "A215",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1123501151,
+  "bounds": {
+    "minlat": 51.4964845,
+    "minlon": -0.0997898,
+    "maxlat": 51.4965543,
+    "maxlon": -0.0997848
+  },
+  "nodes": [
+    9289122745,
+    2684369316
+  ],
+  "geometry": [
+    { "lat": 51.4964845, "lon": -0.0997848 },
+    { "lat": 51.4965543, "lon": -0.0997898 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1123501152,
+  "bounds": {
+    "minlat": 51.4968090,
+    "minlon": -0.0996175,
+    "maxlat": 51.4968677,
+    "maxlon": -0.0994879
+  },
+  "nodes": [
+    2684369309,
+    9289142893
+  ],
+  "geometry": [
+    { "lat": 51.4968090, "lon": -0.0996175 },
+    { "lat": 51.4968677, "lon": -0.0994879 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "share_busway",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1123501153,
+  "bounds": {
+    "minlat": 51.4967735,
+    "minlon": -0.0994898,
+    "maxlat": 51.4968677,
+    "maxlon": -0.0994879
+  },
+  "nodes": [
+    9289142893,
+    2684369321
+  ],
+  "geometry": [
+    { "lat": 51.4968677, "lon": -0.0994879 },
+    { "lat": 51.4967735, "lon": -0.0994898 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "cycleway:left": "share_busway",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1123501154,
+  "bounds": {
+    "minlat": 51.4966580,
+    "minlon": -0.0995934,
+    "maxlat": 51.4966922,
+    "maxlon": -0.0995648
+  },
+  "nodes": [
+    10274616792,
+    2684369308
+  ],
+  "geometry": [
+    { "lat": 51.4966922, "lon": -0.0995648 },
+    { "lat": 51.4966580, "lon": -0.0995934 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1136848146,
+  "bounds": {
+    "minlat": 51.4948891,
+    "minlon": -0.1008080,
+    "maxlat": 51.4949113,
+    "maxlon": -0.1007549
+  },
+  "nodes": [
+    8952790002,
+    8936830402
+  ],
+  "geometry": [
+    { "lat": 51.4949113, "lon": -0.1008080 },
+    { "lat": 51.4948891, "lon": -0.1007549 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1145633507,
+  "bounds": {
+    "minlat": 51.4963550,
+    "minlon": -0.1015003,
+    "maxlat": 51.4965453,
+    "maxlon": -0.1013140
+  },
+  "nodes": [
+    25472574,
+    10661168493,
+    10661168494
+  ],
+  "geometry": [
+    { "lat": 51.4965453, "lon": -0.1013140 },
+    { "lat": 51.4964115, "lon": -0.1014012 },
+    { "lat": 51.4963550, "lon": -0.1015003 }
+  ],
+  "tags": {
+    "access": "yes",
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Ontario Street",
+    "oneway": "no",
+    "parking:both": "no",
+    "sidewalk": "left",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1163047683,
+  "bounds": {
+    "minlat": 51.4962760,
+    "minlon": -0.1017154,
+    "maxlat": 51.4962992,
+    "maxlon": -0.1016824
+  },
+  "nodes": [
+    74027695,
+    10816471852
+  ],
+  "geometry": [
+    { "lat": 51.4962992, "lon": -0.1017154 },
+    { "lat": 51.4962760, "lon": -0.1016824 }
+  ],
+  "tags": {
+    "bicycle:backward": "designated",
+    "bus:backward": "designated",
+    "bus:lanes:backward": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "ref": "A201",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "vehicle:backward": "no",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 1256929750,
+  "bounds": {
+    "minlat": 51.4936164,
+    "minlon": -0.0985524,
+    "maxlat": 51.4939278,
+    "maxlon": -0.0983640
+  },
+  "nodes": [
+    1035501160,
+    9010640115,
+    12346504479,
+    2153248538,
+    9064258747
+  ],
+  "geometry": [
+    { "lat": 51.4936164, "lon": -0.0985524 },
+    { "lat": 51.4936356, "lon": -0.0985417 },
+    { "lat": 51.4937274, "lon": -0.0984789 },
+    { "lat": 51.4938763, "lon": -0.0983833 },
+    { "lat": 51.4939278, "lon": -0.0983640 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:lane": "exclusive",
+    "cycleway:right": "no",
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant Road",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1260595953,
+  "bounds": {
+    "minlat": 51.4971542,
+    "minlon": -0.0997467,
+    "maxlat": 51.4975314,
+    "maxlon": -0.0992196
+  },
+  "nodes": [
+    9289142894,
+    12018262771,
+    4114589597,
+    11716661368
+  ],
+  "geometry": [
+    { "lat": 51.4971542, "lon": -0.0992196 },
+    { "lat": 51.4972143, "lon": -0.0993593 },
+    { "lat": 51.4972182, "lon": -0.0993683 },
+    { "lat": 51.4975314, "lon": -0.0997467 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Gaunt Street",
+    "oneway": "yes",
+    "operator": "London Borough of Southwark",
+    "parking:both": "street_side",
+    "parking:both:orientation": "parallel",
+    "ref": "A300",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1262043837,
+  "bounds": {
+    "minlat": 51.4958654,
+    "minlon": -0.1003335,
+    "maxlat": 51.4958804,
+    "maxlon": -0.1003114
+  },
+  "nodes": [
+    2485078206,
+    8942161095
+  ],
+  "geometry": [
+    { "lat": 51.4958654, "lon": -0.1003335 },
+    { "lat": 51.4958804, "lon": -0.1003114 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30 mph",
+    "name": "Newington Causeway",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7018254"
+  }
+},
+{
+  "type": "way",
+  "id": 1363687618,
+  "bounds": {
+    "minlat": 51.4966512,
+    "minlon": -0.0998186,
+    "maxlat": 51.4967060,
+    "maxlon": -0.0997407
+  },
+  "nodes": [
+    2684369336,
+    2684369298,
+    2684369315,
+    2482806164
+  ],
+  "geometry": [
+    { "lat": 51.4966512, "lon": -0.0997407 },
+    { "lat": 51.4966733, "lon": -0.0997632 },
+    { "lat": 51.4966848, "lon": -0.0997806 },
+    { "lat": 51.4967060, "lon": -0.0998186 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Southwark Bridge Road",
+    "name:etymology:wikidata": "Q1324578",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "A300",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1371095484,
+  "bounds": {
+    "minlat": 51.4952474,
+    "minlon": -0.1000218,
+    "maxlat": 51.4954065,
+    "maxlon": -0.0999365
+  },
+  "nodes": [
+    3874597633,
+    12346578329,
+    3880960395,
+    12346578328,
+    3874597635
+  ],
+  "geometry": [
+    { "lat": 51.4952474, "lon": -0.0999365 },
+    { "lat": 51.4952890, "lon": -0.0999558 },
+    { "lat": 51.4953411, "lon": -0.0999801 },
+    { "lat": 51.4953759, "lon": -0.1000003 },
+    { "lat": 51.4954065, "lon": -0.1000218 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A201",
+    "sidewalk:both": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1377748438,
+  "bounds": {
+    "minlat": 51.4963615,
+    "minlon": -0.1017949,
+    "maxlat": 51.4963868,
+    "maxlon": -0.1017643
+  },
+  "nodes": [
+    6470979016,
+    8952846024
+  ],
+  "geometry": [
+    { "lat": 51.4963868, "lon": -0.1017949 },
+    { "lat": 51.4963615, "lon": -0.1017643 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 1382883677,
+  "bounds": {
+    "minlat": 51.4954310,
+    "minlon": -0.1010222,
+    "maxlat": 51.4954847,
+    "maxlon": -0.1008789
+  },
+  "nodes": [
+    3874597641,
+    8952708206,
+    3891864356,
+    3874597634
+  ],
+  "geometry": [
+    { "lat": 51.4954847, "lon": -0.1008789 },
+    { "lat": 51.4954713, "lon": -0.1009389 },
+    { "lat": 51.4954561, "lon": -0.1009814 },
+    { "lat": 51.4954310, "lon": -0.1010222 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1382883678,
+  "bounds": {
+    "minlat": 51.4954065,
+    "minlon": -0.1001344,
+    "maxlat": 51.4954956,
+    "maxlon": -0.1000218
+  },
+  "nodes": [
+    3874597635,
+    12803170364,
+    12803170363,
+    12346578325
+  ],
+  "geometry": [
+    { "lat": 51.4954065, "lon": -0.1000218 },
+    { "lat": 51.4954450, "lon": -0.1000522 },
+    { "lat": 51.4954733, "lon": -0.1000883 },
+    { "lat": 51.4954956, "lon": -0.1001344 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "placement": "transition",
+    "ref": "A201",
+    "sidewalk:both": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1382883679,
+  "bounds": {
+    "minlat": 51.4955323,
+    "minlon": -0.1005116,
+    "maxlat": 51.4955355,
+    "maxlon": -0.1004149
+  },
+  "nodes": [
+    5455869750,
+    12346578343,
+    8936830384
+  ],
+  "geometry": [
+    { "lat": 51.4955355, "lon": -0.1004149 },
+    { "lat": 51.4955347, "lon": -0.1004652 },
+    { "lat": 51.4955323, "lon": -0.1005116 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "start_date": "2015-12-06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1382883680,
+  "bounds": {
+    "minlat": 51.4951541,
+    "minlon": -0.1013326,
+    "maxlat": 51.4953219,
+    "maxlon": -0.1013137
+  },
+  "nodes": [
+    2180693490,
+    6493276006,
+    2180693485
+  ],
+  "geometry": [
+    { "lat": 51.4951541, "lon": -0.1013137 },
+    { "lat": 51.4952229, "lon": -0.1013326 },
+    { "lat": 51.4953219, "lon": -0.1013209 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bus:lanes": "designated|yes|yes",
+    "cycleway:left": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Elephant and Castle",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "parking:both": "no",
+    "ref": "A3",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "vehicle:lanes": "no|yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1411271445,
+  "bounds": {
+    "minlat": 51.4955398,
+    "minlon": -0.1030583,
+    "maxlat": 51.4955683,
+    "maxlon": -0.1029629
+  },
+  "nodes": [
+    287248398,
+    9803644608
+  ],
+  "geometry": [
+    { "lat": 51.4955398, "lon": -0.1029629 },
+    { "lat": 51.4955683, "lon": -0.1030583 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lanes:psv": "1",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1411271446,
+  "bounds": {
+    "minlat": 51.4954323,
+    "minlon": -0.1026358,
+    "maxlat": 51.4954586,
+    "maxlon": -0.1025324
+  },
+  "nodes": [
+    12967233771,
+    25472957
+  ],
+  "geometry": [
+    { "lat": 51.4954323, "lon": -0.1025324 },
+    { "lat": 51.4954586, "lon": -0.1026358 }
+  ],
+  "tags": {
+    "cycleway:right": "separate",
+    "cycleway:right:oneway": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "St George's Road",
+    "name:etymology:wikidata": "Q48438",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A302",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "through;left|through",
+    "wikidata": "Q7593186"
+  }
+},
+{
+  "type": "way",
+  "id": 1433129360,
+  "bounds": {
+    "minlat": 51.4918945,
+    "minlon": -0.1011541,
+    "maxlat": 51.4920967,
+    "maxlon": -0.1008035
+  },
+  "nodes": [
+    3541542218,
+    829868873
+  ],
+  "geometry": [
+    { "lat": 51.4920967, "lon": -0.1008035 },
+    { "lat": 51.4918945, "lon": -0.1011541 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Howell Walk",
+    "sidewalk": "both",
+    "source": "OS"
+  }
+},
+{
+  "type": "way",
+  "id": 1433129361,
+  "bounds": {
+    "minlat": 51.4921084,
+    "minlon": -0.0996118,
+    "maxlat": 51.4923705,
+    "maxlon": -0.0995673
+  },
+  "nodes": [
+    3541513545,
+    2105133371,
+    2105133223,
+    2105133218,
+    1159156508
+  ],
+  "geometry": [
+    { "lat": 51.4923705, "lon": -0.0996118 },
+    { "lat": 51.4921681, "lon": -0.0995949 },
+    { "lat": 51.4921453, "lon": -0.0995908 },
+    { "lat": 51.4921215, "lon": -0.0995752 },
+    { "lat": 51.4921084, "lon": -0.0995673 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Wollaston Close",
+    "oneway": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 1565253536,
+  "bounds": {
+    "minlat": 51.4937799,
+    "minlon": -0.1020519,
+    "maxlat": 51.4938411,
+    "maxlon": -0.1020258
+  },
+  "nodes": [
+    8936698167,
+    8942303231,
+    2048284323
+  ],
+  "geometry": [
+    { "lat": 51.4937799, "lon": -0.1020519 },
+    { "lat": 51.4938032, "lon": -0.1020361 },
+    { "lat": 51.4938411, "lon": -0.1020258 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "20 mph",
+    "name": "Brook Drive",
+    "postal_code": "SE11",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 1566655345,
+  "bounds": {
+    "minlat": 51.4959213,
+    "minlon": -0.0977573,
+    "maxlat": 51.4967878,
+    "maxlon": -0.0962366
+  },
+  "nodes": [
+    6388420825,
+    1701240317,
+    10177410512,
+    6638565962,
+    1039761165,
+    10177410507,
+    9855995958,
+    14266042651,
+    25499268
+  ],
+  "geometry": [
+    { "lat": 51.4967878, "lon": -0.0962366 },
+    { "lat": 51.4967291, "lon": -0.0963416 },
+    { "lat": 51.4964460, "lon": -0.0968734 },
+    { "lat": 51.4964273, "lon": -0.0969082 },
+    { "lat": 51.4961684, "lon": -0.0973793 },
+    { "lat": 51.4960244, "lon": -0.0976431 },
+    { "lat": 51.4959780, "lon": -0.0977064 },
+    { "lat": 51.4959539, "lon": -0.0977280 },
+    { "lat": 51.4959213, "lon": -0.0977573 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "Bath Terrace",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1584215634,
+  "bounds": {
+    "minlat": 51.4956740,
+    "minlon": -0.1010090,
+    "maxlat": 51.4957311,
+    "maxlon": -0.1009759
+  },
+  "nodes": [
+    9754446000,
+    2511061194,
+    8942217481
+  ],
+  "geometry": [
+    { "lat": 51.4957311, "lon": -0.1009800 },
+    { "lat": 51.4957253, "lon": -0.1009759 },
+    { "lat": 51.4956740, "lon": -0.1010090 }
+  ],
+  "tags": {
+    "bicycle:lanes": "yes|designated|yes!yes",
+    "cycleway:left": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "vehicle:lanes": "yes|no|yes|yes",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "way",
+  "id": 1584215635,
+  "bounds": {
+    "minlat": 51.4958102,
+    "minlon": -0.1011306,
+    "maxlat": 51.4958131,
+    "maxlon": -0.1011056
+  },
+  "nodes": [
+    8952758826,
+    8952789997
+  ],
+  "geometry": [
+    { "lat": 51.4958131, "lon": -0.1011306 },
+    { "lat": 51.4958102, "lon": -0.1011056 }
+  ],
+  "tags": {
+    "bicycle:lanes": "yes|designated|yes!yes",
+    "cycleway:lanes": "none|lane|none|none",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "20 mph",
+    "name": "London Road",
+    "name:etymology:wikidata": "Q84",
+    "oneway": "yes",
+    "operator": "Transport for London",
+    "operator:wikidata": "Q682520",
+    "postal_code": "SE1",
+    "ref": "A201",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "vehicle:lanes": "yes|no|yes|yes",
+    "wikidata": "Q6670706",
+    "wikipedia": "en:London Road, Southwark"
+  }
+},
+{
+  "type": "node",
+  "id": 364303,
+  "lat": 51.4920444,
+  "lon": -0.0981335,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 295317701,
+  "lat": 51.4936771,
+  "lon": -0.1004723,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 1032792753,
+  "lat": 51.4933895,
+  "lon": -0.1003889,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2150864350,
+  "lat": 51.4934568,
+  "lon": -0.1002598,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2150864353,
+  "lat": 51.4934850,
+  "lon": -0.1005459,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2150868153,
+  "lat": 51.4932500,
+  "lon": -0.1000854,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2150868155,
+  "lat": 51.4932867,
+  "lon": -0.1005940,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2150871636,
+  "lat": 51.4931762,
+  "lon": -0.1005115,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2684369316,
+  "lat": 51.4965543,
+  "lon": -0.0997898,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 2684369321,
+  "lat": 51.4967735,
+  "lon": -0.0994898,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 3476430375,
+  "lat": 51.4954199,
+  "lon": -0.1030520,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 3881302130,
+  "lat": 51.4955503,
+  "lon": -0.1011548,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 3891865759,
+  "lat": 51.4947262,
+  "lon": -0.1008622,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 5455869750,
+  "lat": 51.4955355,
+  "lon": -0.1004149,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6329067833,
+  "lat": 51.4945539,
+  "lon": -0.0967086,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6329067836,
+  "lat": 51.4946384,
+  "lon": -0.0968069,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6339483796,
+  "lat": 51.4922934,
+  "lon": -0.1018051,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6339483814,
+  "lat": 51.4922141,
+  "lon": -0.1019283,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6470979016,
+  "lat": 51.4963868,
+  "lon": -0.1017949,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6470979018,
+  "lat": 51.4962560,
+  "lon": -0.1016540,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6502835824,
+  "lat": 51.4951451,
+  "lon": -0.1015705,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6502869046,
+  "lat": 51.4950545,
+  "lon": -0.0994774,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6970648946,
+  "lat": 51.4954955,
+  "lon": -0.1027884,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 7004860398,
+  "lat": 51.4958286,
+  "lon": -0.1003846,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 7004860405,
+  "lat": 51.4957923,
+  "lon": -0.1002656,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 7076669865,
+  "lat": 51.4919957,
+  "lon": -0.0977458,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 7076669870,
+  "lat": 51.4918787,
+  "lon": -0.0983273,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8493368940,
+  "lat": 51.4943236,
+  "lon": -0.0952597,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8493368943,
+  "lat": 51.4942330,
+  "lon": -0.0951746,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8936739095,
+  "lat": 51.4935152,
+  "lon": -0.1007122,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8936830392,
+  "lat": 51.4951704,
+  "lon": -0.0996738,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8942161074,
+  "lat": 51.4931277,
+  "lon": -0.1008558,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8942262346,
+  "lat": 51.4960441,
+  "lon": -0.1045407,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8952789997,
+  "lat": 51.4958102,
+  "lon": -0.1011056,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "traffic_lights",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 8952790002,
+  "lat": 51.4949113,
+  "lon": -0.1008080,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "pedestrian_crossing",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 10708154229,
+  "lat": 51.4949185,
+  "lon": -0.0981914,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 10708154230,
+  "lat": 51.4948265,
+  "lon": -0.0980875,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals:direction": "forward"
+  }
+}
+
+  ]
+}

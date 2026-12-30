@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+numpy
+opencv-python
+onnxruntime
+python-multipart
+
+# tests
+pytest

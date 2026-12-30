@@ -1,0 +1,4273 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T16:07:56Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 53793629,
+  "bounds": {
+    "minlat": 22.3072422,
+    "minlon": 114.1698727,
+    "maxlat": 22.3073891,
+    "maxlon": 114.1705312
+  },
+  "nodes": [
+    13340508832,
+    308778511,
+    13340508833
+  ],
+  "geometry": [
+    { "lat": 22.3072422, "lon": 114.1705312 },
+    { "lat": 22.3073167, "lon": 114.1702016 },
+    { "lat": 22.3073891, "lon": 114.1698727 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "西貢街 Saigon Street",
+    "name:en": "Saigon Street",
+    "name:zh": "西貢街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 102640409,
+  "bounds": {
+    "minlat": 22.3031570,
+    "minlon": 114.1696049,
+    "maxlat": 22.3052899,
+    "maxlon": 114.1697705
+  },
+  "nodes": [
+    1625209825,
+    4510286879,
+    11583693043,
+    311744172,
+    14491319197,
+    1625209859,
+    14491319191,
+    14491319190,
+    14491319189,
+    11583693096,
+    1625209880
+  ],
+  "geometry": [
+    { "lat": 22.3031570, "lon": 114.1697705 },
+    { "lat": 22.3032332, "lon": 114.1697234 },
+    { "lat": 22.3041632, "lon": 114.1696533 },
+    { "lat": 22.3042428, "lon": 114.1696473 },
+    { "lat": 22.3043168, "lon": 114.1696416 },
+    { "lat": 22.3047770, "lon": 114.1696059 },
+    { "lat": 22.3048188, "lon": 114.1696049 },
+    { "lat": 22.3048605, "lon": 114.1696085 },
+    { "lat": 22.3049017, "lon": 114.1696166 },
+    { "lat": 22.3052225, "lon": 114.1696980 },
+    { "lat": 22.3052899, "lon": 114.1697148 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "廟街 Temple Street",
+    "name:en": "Temple Street",
+    "name:zh": "廟街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "wikidata": "Q7698673",
+    "wikipedia": "zh:廟街 (香港)"
+  }
+},
+{
+  "type": "way",
+  "id": 102640410,
+  "bounds": {
+    "minlat": 22.3053888,
+    "minlon": 114.1716071,
+    "maxlat": 22.3061248,
+    "maxlon": 114.1716761
+  },
+  "nodes": [
+    1185400433,
+    5057028188,
+    11183165127,
+    11183165126,
+    10213382353,
+    1185400418
+  ],
+  "geometry": [
+    { "lat": 22.3061248, "lon": 114.1716071 },
+    { "lat": 22.3059465, "lon": 114.1716225 },
+    { "lat": 22.3056655, "lon": 114.1716487 },
+    { "lat": 22.3056478, "lon": 114.1716503 },
+    { "lat": 22.3056145, "lon": 114.1716534 },
+    { "lat": 22.3053888, "lon": 114.1716761 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "destination:restriction": "no_left_turn",
+    "destination:turn": "through",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "share_taxi": "no",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "through|through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 102640428,
+  "bounds": {
+    "minlat": 22.3065502,
+    "minlon": 114.1713909,
+    "maxlat": 22.3084001,
+    "maxlon": 114.1715701
+  },
+  "nodes": [
+    1185400587,
+    6359931614,
+    1185400473,
+    11245337830,
+    11245337831,
+    7772335753,
+    11136360150,
+    1185400499,
+    11245337832,
+    9878952168,
+    1185400584
+  ],
+  "geometry": [
+    { "lat": 22.3084001, "lon": 114.1713909 },
+    { "lat": 22.3082737, "lon": 114.1713977 },
+    { "lat": 22.3078270, "lon": 114.1714487 },
+    { "lat": 22.3075788, "lon": 114.1714729 },
+    { "lat": 22.3075520, "lon": 114.1714756 },
+    { "lat": 22.3073730, "lon": 114.1714931 },
+    { "lat": 22.3071493, "lon": 114.1715148 },
+    { "lat": 22.3070030, "lon": 114.1715301 },
+    { "lat": 22.3067869, "lon": 114.1715488 },
+    { "lat": 22.3067063, "lon": 114.1715560 },
+    { "lat": 22.3065502, "lon": 114.1715701 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102640430,
+  "bounds": {
+    "minlat": 22.3067981,
+    "minlon": 114.1683250,
+    "maxlat": 22.3071041,
+    "maxlon": 114.1696157
+  },
+  "nodes": [
+    276374341,
+    308778507,
+    308778506,
+    1624950024
+  ],
+  "geometry": [
+    { "lat": 22.3067981, "lon": 114.1696157 },
+    { "lat": 22.3069005, "lon": 114.1691789 },
+    { "lat": 22.3069957, "lon": 114.1687852 },
+    { "lat": 22.3071041, "lon": 114.1683250 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "寧波街 Ning Po Street",
+    "name:en": "Ning Po Street",
+    "name:zh": "寧波街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102640437,
+  "bounds": {
+    "minlat": 22.3066064,
+    "minlon": 114.1700429,
+    "maxlat": 22.3066972,
+    "maxlon": 114.1704682
+  },
+  "nodes": [
+    1625209907,
+    308778510
+  ],
+  "geometry": [
+    { "lat": 22.3066064, "lon": 114.1704682 },
+    { "lat": 22.3066972, "lon": 114.1700429 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "寧波街 Ning Po Street",
+    "name:en": "Ning Po Street",
+    "name:zh": "寧波街",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 102640442,
+  "bounds": {
+    "minlat": 22.3066972,
+    "minlon": 114.1696157,
+    "maxlat": 22.3067981,
+    "maxlon": 114.1700429
+  },
+  "nodes": [
+    308778510,
+    276374341
+  ],
+  "geometry": [
+    { "lat": 22.3066972, "lon": 114.1700429 },
+    { "lat": 22.3067981, "lon": 114.1696157 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "寧波街 Ning Po Street",
+    "name:en": "Ning Po Street",
+    "name:zh": "寧波街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 102640448,
+  "bounds": {
+    "minlat": 22.3077185,
+    "minlon": 114.1699187,
+    "maxlat": 22.3080225,
+    "maxlon": 114.1713444
+  },
+  "nodes": [
+    308778518,
+    308778519,
+    3742552683,
+    308778520,
+    6384079189,
+    303886708
+  ],
+  "geometry": [
+    { "lat": 22.3080225, "lon": 114.1699187 },
+    { "lat": 22.3079259, "lon": 114.1703611 },
+    { "lat": 22.3078802, "lon": 114.1705612 },
+    { "lat": 22.3078243, "lon": 114.1707831 },
+    { "lat": 22.3077187, "lon": 114.1712881 },
+    { "lat": 22.3077185, "lon": 114.1713444 }
+  ],
+  "tags": {
+    "abutters": "retail",
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "北海街 Pak Hoi Street",
+    "name:en": "Pak Hoi Street",
+    "name:zh": "北海街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102640451,
+  "bounds": {
+    "minlat": 22.3055000,
+    "minlon": 114.1692699,
+    "maxlat": 22.3067981,
+    "maxlon": 114.1696157
+  },
+  "nodes": [
+    276374341,
+    13342444039,
+    1625209896,
+    6516102712,
+    6359931271,
+    11174657112,
+    1185400622
+  ],
+  "geometry": [
+    { "lat": 22.3067981, "lon": 114.1696157 },
+    { "lat": 22.3062684, "lon": 114.1694651 },
+    { "lat": 22.3061874, "lon": 114.1694421 },
+    { "lat": 22.3060115, "lon": 114.1693934 },
+    { "lat": 22.3056462, "lon": 114.1692996 },
+    { "lat": 22.3055942, "lon": 114.1692890 },
+    { "lat": 22.3055000, "lon": 114.1692699 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "上海街 Shanghai Street",
+    "name:en": "Shanghai Street",
+    "name:zh": "上海街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102640456,
+  "bounds": {
+    "minlat": 22.3052682,
+    "minlon": 114.1715687,
+    "maxlat": 22.3053661,
+    "maxlon": 114.1715768
+  },
+  "nodes": [
+    1625209874,
+    1185400620
+  ],
+  "geometry": [
+    { "lat": 22.3052682, "lon": 114.1715768 },
+    { "lat": 22.3053661, "lon": 114.1715687 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 102640465,
+  "bounds": {
+    "minlat": 22.3061874,
+    "minlon": 114.1686107,
+    "maxlat": 22.3063771,
+    "maxlon": 114.1694421
+  },
+  "nodes": [
+    1625209896,
+    4858125136,
+    1624950015,
+    308778508
+  ],
+  "geometry": [
+    { "lat": 22.3061874, "lon": 114.1694421 },
+    { "lat": 22.3062476, "lon": 114.1691871 },
+    { "lat": 22.3062821, "lon": 114.1690210 },
+    { "lat": 22.3063771, "lon": 114.1686107 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "南京街 Nanking Street",
+    "name:en": "Nanking Street",
+    "name:zh": "南京街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674690,
+  "bounds": {
+    "minlat": 22.3032750,
+    "minlon": 114.1716819,
+    "maxlat": 22.3052952,
+    "maxlon": 114.1718146
+  },
+  "nodes": [
+    1185400407,
+    6359931590,
+    10745318868,
+    4407899232,
+    10745318867,
+    9875929117,
+    11036896462,
+    1185808527,
+    6384079215,
+    6384079209,
+    5103929474
+  ],
+  "geometry": [
+    { "lat": 22.3052952, "lon": 114.1716819 },
+    { "lat": 22.3051560, "lon": 114.1716903 },
+    { "lat": 22.3044923, "lon": 114.1717410 },
+    { "lat": 22.3044392, "lon": 114.1717451 },
+    { "lat": 22.3043734, "lon": 114.1717501 },
+    { "lat": 22.3043248, "lon": 114.1717538 },
+    { "lat": 22.3042918, "lon": 114.1717563 },
+    { "lat": 22.3039591, "lon": 114.1717816 },
+    { "lat": 22.3034483, "lon": 114.1718078 },
+    { "lat": 22.3033957, "lon": 114.1718105 },
+    { "lat": 22.3032750, "lon": 114.1718146 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "share_taxi": "no",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674694,
+  "bounds": {
+    "minlat": 22.3039591,
+    "minlon": 114.1717816,
+    "maxlat": 22.3039848,
+    "maxlon": 114.1721808
+  },
+  "nodes": [
+    1185808527,
+    6384079196,
+    13621904389,
+    1625209840
+  ],
+  "geometry": [
+    { "lat": 22.3039591, "lon": 114.1717816 },
+    { "lat": 22.3039641, "lon": 114.1718598 },
+    { "lat": 22.3039802, "lon": 114.1721101 },
+    { "lat": 22.3039848, "lon": 114.1721808 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "德成街 Tak Shing Street",
+    "name:en": "Tak Shing Street",
+    "name:zh": "德成街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674704,
+  "bounds": {
+    "minlat": 22.3052682,
+    "minlon": 114.1715768,
+    "maxlat": 22.3052952,
+    "maxlon": 114.1716819
+  },
+  "nodes": [
+    1185400407,
+    1625209874
+  ],
+  "geometry": [
+    { "lat": 22.3052952, "lon": 114.1716819 },
+    { "lat": 22.3052682, "lon": 114.1715768 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "primary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 102674708,
+  "bounds": {
+    "minlat": 22.3053888,
+    "minlon": 114.1716761,
+    "maxlat": 22.3057070,
+    "maxlon": 114.1723637
+  },
+  "nodes": [
+    1185400418,
+    6359931282,
+    1185400535,
+    8043778320,
+    8043778328
+  ],
+  "geometry": [
+    { "lat": 22.3053888, "lon": 114.1716761 },
+    { "lat": 22.3054396, "lon": 114.1718136 },
+    { "lat": 22.3055300, "lon": 114.1720382 },
+    { "lat": 22.3056010, "lon": 114.1721731 },
+    { "lat": 22.3057070, "lon": 114.1723637 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674716,
+  "bounds": {
+    "minlat": 22.3062233,
+    "minlon": 114.1724652,
+    "maxlat": 22.3078902,
+    "maxlon": 114.1726288
+  },
+  "nodes": [
+    1625209899,
+    1625209910,
+    1625209947,
+    1625209969,
+    6517768654,
+    11583699988,
+    11583699989,
+    745078561
+  ],
+  "geometry": [
+    { "lat": 22.3062233, "lon": 114.1726288 },
+    { "lat": 22.3066248, "lon": 114.1725876 },
+    { "lat": 22.3071152, "lon": 114.1725428 },
+    { "lat": 22.3075251, "lon": 114.1725019 },
+    { "lat": 22.3077812, "lon": 114.1724746 },
+    { "lat": 22.3078129, "lon": 114.1724717 },
+    { "lat": 22.3078352, "lon": 114.1724687 },
+    { "lat": 22.3078902, "lon": 114.1724652 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "志和街 Chi Wo Street",
+    "name:en": "Chi Wo Street",
+    "name:zh": "志和街",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674724,
+  "bounds": {
+    "minlat": 22.3033572,
+    "minlon": 114.1730220,
+    "maxlat": 22.3060769,
+    "maxlon": 114.1735819
+  },
+  "nodes": [
+    1625209894,
+    6359931599,
+    6359931598,
+    6777915844,
+    4862284168,
+    4535594379,
+    1625209864,
+    4862284167,
+    1625209861,
+    1625209841,
+    8711445911,
+    11542491069,
+    1187522454
+  ],
+  "geometry": [
+    { "lat": 22.3060769, "lon": 114.1730220 },
+    { "lat": 22.3060156, "lon": 114.1730504 },
+    { "lat": 22.3059292, "lon": 114.1730923 },
+    { "lat": 22.3052305, "lon": 114.1733823 },
+    { "lat": 22.3051824, "lon": 114.1733977 },
+    { "lat": 22.3051441, "lon": 114.1734063 },
+    { "lat": 22.3051078, "lon": 114.1734121 },
+    { "lat": 22.3050472, "lon": 114.1734191 },
+    { "lat": 22.3049659, "lon": 114.1734251 },
+    { "lat": 22.3040708, "lon": 114.1735183 },
+    { "lat": 22.3037388, "lon": 114.1735508 },
+    { "lat": 22.3035464, "lon": 114.1735665 },
+    { "lat": 22.3033572, "lon": 114.1735819 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "覺士道 Cox's Road",
+    "name:en": "Cox's Road",
+    "name:zh": "覺士道",
+    "name:zh-Hans": "觉士道",
+    "name:zh-Hant": "覺士道",
+    "share_taxi": "no",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "wikidata": "Q5179855"
+  }
+},
+{
+  "type": "way",
+  "id": 102674725,
+  "bounds": {
+    "minlat": 22.3052892,
+    "minlon": 114.1692699,
+    "maxlat": 22.3055000,
+    "maxlon": 114.1705914
+  },
+  "nodes": [
+    1185400622,
+    6359931267,
+    11715663413,
+    1185400476,
+    11715663410,
+    4350616079,
+    1185400414,
+    5119965004,
+    6359931280,
+    1185400613
+  ],
+  "geometry": [
+    { "lat": 22.3055000, "lon": 114.1692699 },
+    { "lat": 22.3054697, "lon": 114.1694025 },
+    { "lat": 22.3054592, "lon": 114.1694444 },
+    { "lat": 22.3053963, "lon": 114.1696942 },
+    { "lat": 22.3053833, "lon": 114.1697714 },
+    { "lat": 22.3053594, "lon": 114.1699134 },
+    { "lat": 22.3053236, "lon": 114.1701366 },
+    { "lat": 22.3052980, "lon": 114.1703521 },
+    { "lat": 22.3052910, "lon": 114.1705282 },
+    { "lat": 22.3052892, "lon": 114.1705914 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674730,
+  "bounds": {
+    "minlat": 22.3071378,
+    "minlon": 114.1718492,
+    "maxlat": 22.3084132,
+    "maxlon": 114.1739661
+  },
+  "nodes": [
+    1185808493,
+    1625209949,
+    13108528150,
+    13108528151,
+    745078557,
+    4353485229,
+    1172757670,
+    6359931609,
+    6359931613,
+    5098573616,
+    745078561,
+    11281410604,
+    1185808526,
+    13108528152,
+    13108528153,
+    485660463,
+    5007660656,
+    5007660667,
+    13108528156,
+    485660462
+  ],
+  "geometry": [
+    { "lat": 22.3071378, "lon": 114.1739661 },
+    { "lat": 22.3072082, "lon": 114.1737377 },
+    { "lat": 22.3072926, "lon": 114.1735018 },
+    { "lat": 22.3073735, "lon": 114.1733001 },
+    { "lat": 22.3074642, "lon": 114.1731123 },
+    { "lat": 22.3075890, "lon": 114.1729029 },
+    { "lat": 22.3076401, "lon": 114.1728254 },
+    { "lat": 22.3077624, "lon": 114.1726436 },
+    { "lat": 22.3077841, "lon": 114.1726137 },
+    { "lat": 22.3078383, "lon": 114.1725349 },
+    { "lat": 22.3078902, "lon": 114.1724652 },
+    { "lat": 22.3079228, "lon": 114.1724203 },
+    { "lat": 22.3079631, "lon": 114.1723751 },
+    { "lat": 22.3080578, "lon": 114.1722737 },
+    { "lat": 22.3081808, "lon": 114.1721489 },
+    { "lat": 22.3082712, "lon": 114.1720598 },
+    { "lat": 22.3083305, "lon": 114.1719992 },
+    { "lat": 22.3083687, "lon": 114.1719486 },
+    { "lat": 22.3083965, "lon": 114.1718959 },
+    { "lat": 22.3084132, "lon": 114.1718492 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "destination:restriction": "no_left_turn",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "加士居道 Gascoigne Road",
+    "name:en": "Gascoigne Road",
+    "name:zh": "加士居道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674733,
+  "bounds": {
+    "minlat": 22.3053661,
+    "minlon": 114.1715141,
+    "maxlat": 22.3059379,
+    "maxlon": 114.1715687
+  },
+  "nodes": [
+    1185400620,
+    10213382356,
+    1625209890
+  ],
+  "geometry": [
+    { "lat": 22.3053661, "lon": 114.1715687 },
+    { "lat": 22.3055280, "lon": 114.1715532 },
+    { "lat": 22.3059379, "lon": 114.1715141 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102674738,
+  "bounds": {
+    "minlat": 22.3051792,
+    "minlon": 114.1692486,
+    "maxlat": 22.3053975,
+    "maxlon": 114.1715768
+  },
+  "nodes": [
+    1625209874,
+    6359931585,
+    1625209863,
+    5119965002,
+    6359931278,
+    6359931276,
+    1625209862,
+    5119965001,
+    1625209865,
+    10797213694,
+    4350650800,
+    1625209880,
+    11715663411,
+    6359931272,
+    6359931268,
+    1624950002
+  ],
+  "geometry": [
+    { "lat": 22.3052682, "lon": 114.1715768 },
+    { "lat": 22.3052450, "lon": 114.1714608 },
+    { "lat": 22.3051974, "lon": 114.1711222 },
+    { "lat": 22.3051847, "lon": 114.1708546 },
+    { "lat": 22.3051817, "lon": 114.1707382 },
+    { "lat": 22.3051797, "lon": 114.1706991 },
+    { "lat": 22.3051792, "lon": 114.1706132 },
+    { "lat": 22.3051949, "lon": 114.1703443 },
+    { "lat": 22.3052080, "lon": 114.1702033 },
+    { "lat": 22.3052382, "lon": 114.1699844 },
+    { "lat": 22.3052512, "lon": 114.1699103 },
+    { "lat": 22.3052899, "lon": 114.1697148 },
+    { "lat": 22.3053003, "lon": 114.1696691 },
+    { "lat": 22.3053588, "lon": 114.1694101 },
+    { "lat": 22.3053670, "lon": 114.1693744 },
+    { "lat": 22.3053975, "lon": 114.1692486 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102821041,
+  "bounds": {
+    "minlat": 22.3048092,
+    "minlon": 114.1685908,
+    "maxlat": 22.3048367,
+    "maxlon": 114.1691002
+  },
+  "nodes": [
+    1624949973,
+    1624949976
+  ],
+  "geometry": [
+    { "lat": 22.3048092, "lon": 114.1685908 },
+    { "lat": 22.3048367, "lon": 114.1691002 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "閩街 Min Street",
+    "name:en": "Min Street",
+    "name:zh": "閩街",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 102821077,
+  "bounds": {
+    "minlat": 22.3043474,
+    "minlon": 114.1711181,
+    "maxlat": 22.3051974,
+    "maxlon": 114.1711360
+  },
+  "nodes": [
+    1625209857,
+    11583693003,
+    11583693055,
+    1625209863
+  ],
+  "geometry": [
+    { "lat": 22.3043474, "lon": 114.1711181 },
+    { "lat": 22.3044026, "lon": 114.1711360 },
+    { "lat": 22.3051251, "lon": 114.1711249 },
+    { "lat": 22.3051974, "lon": 114.1711222 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "庇利金街 Pilkem Street",
+    "name:en": "Pilkem Street",
+    "name:zh": "庇利金街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102826320,
+  "bounds": {
+    "minlat": 22.3031851,
+    "minlon": 114.1702189,
+    "maxlat": 22.3032122,
+    "maxlon": 114.1707284
+  },
+  "nodes": [
+    1625209829,
+    4510286878,
+    1625209830
+  ],
+  "geometry": [
+    { "lat": 22.3031851, "lon": 114.1702189 },
+    { "lat": 22.3031897, "lon": 114.1703159 },
+    { "lat": 22.3032122, "lon": 114.1707284 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102826326,
+  "bounds": {
+    "minlat": 22.3032380,
+    "minlon": 114.1711168,
+    "maxlat": 22.3032687,
+    "maxlon": 114.1717330
+  },
+  "nodes": [
+    4844940406,
+    6384079231,
+    6384079225,
+    5103929473
+  ],
+  "geometry": [
+    { "lat": 22.3032380, "lon": 114.1711168 },
+    { "lat": 22.3032615, "lon": 114.1716015 },
+    { "lat": 22.3032657, "lon": 114.1716575 },
+    { "lat": 22.3032687, "lon": 114.1717330 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 102833832,
+  "bounds": {
+    "minlat": 22.3032687,
+    "minlon": 114.1715768,
+    "maxlat": 22.3052682,
+    "maxlon": 114.1717330
+  },
+  "nodes": [
+    5103929473,
+    6384079211,
+    11141866286,
+    11141866287,
+    4520779951,
+    11141866288,
+    11141866289,
+    11141866290,
+    1625209858,
+    9875923910,
+    11051086286,
+    4109201989,
+    6359931591,
+    6384078825,
+    1625209874
+  ],
+  "geometry": [
+    { "lat": 22.3032687, "lon": 114.1717330 },
+    { "lat": 22.3033942, "lon": 114.1717263 },
+    { "lat": 22.3037358, "lon": 114.1717020 },
+    { "lat": 22.3038613, "lon": 114.1716931 },
+    { "lat": 22.3039330, "lon": 114.1716879 },
+    { "lat": 22.3040450, "lon": 114.1716777 },
+    { "lat": 22.3041569, "lon": 114.1716674 },
+    { "lat": 22.3042644, "lon": 114.1716576 },
+    { "lat": 22.3044104, "lon": 114.1716442 },
+    { "lat": 22.3046310, "lon": 114.1716259 },
+    { "lat": 22.3046925, "lon": 114.1716208 },
+    { "lat": 22.3047751, "lon": 114.1716140 },
+    { "lat": 22.3050012, "lon": 114.1715953 },
+    { "lat": 22.3050547, "lon": 114.1715906 },
+    { "lat": 22.3052682, "lon": 114.1715768 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102833833,
+  "bounds": {
+    "minlat": 22.3033537,
+    "minlon": 114.1734724,
+    "maxlat": 22.3033572,
+    "maxlon": 114.1735819
+  },
+  "nodes": [
+    1625209833,
+    1187522454
+  ],
+  "geometry": [
+    { "lat": 22.3033537, "lon": 114.1734724 },
+    { "lat": 22.3033572, "lon": 114.1735819 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "intersection": "offset",
+    "junction": "intersection",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 102833834,
+  "bounds": {
+    "minlat": 22.3031975,
+    "minlon": 114.1718212,
+    "maxlat": 22.3032521,
+    "maxlon": 114.1719165
+  },
+  "nodes": [
+    5103929475,
+    1185808518
+  ],
+  "geometry": [
+    { "lat": 22.3032521, "lon": 114.1719165 },
+    { "lat": 22.3031975, "lon": 114.1718212 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 102833835,
+  "bounds": {
+    "minlat": 22.2995228,
+    "minlon": 114.1718212,
+    "maxlat": 22.3031975,
+    "maxlon": 114.1720777
+  },
+  "nodes": [
+    1185808518,
+    6384079201,
+    1187353085,
+    1187352627,
+    6776072673,
+    1187352636,
+    6776649530,
+    6776072672,
+    6776054258,
+    1187352917,
+    6746390377,
+    6776054256,
+    6384079249,
+    6384079245,
+    4848060583,
+    276376574,
+    4848060589,
+    4407899231,
+    6384079256,
+    6384079251,
+    1187353101
+  ],
+  "geometry": [
+    { "lat": 22.3031975, "lon": 114.1718212 },
+    { "lat": 22.3031055, "lon": 114.1718240 },
+    { "lat": 22.3026381, "lon": 114.1718560 },
+    { "lat": 22.3023539, "lon": 114.1718769 },
+    { "lat": 22.3018839, "lon": 114.1719038 },
+    { "lat": 22.3017803, "lon": 114.1719119 },
+    { "lat": 22.3016807, "lon": 114.1719187 },
+    { "lat": 22.3016353, "lon": 114.1719218 },
+    { "lat": 22.3013674, "lon": 114.1719430 },
+    { "lat": 22.3012702, "lon": 114.1719508 },
+    { "lat": 22.3010758, "lon": 114.1719637 },
+    { "lat": 22.3009928, "lon": 114.1719691 },
+    { "lat": 22.3005625, "lon": 114.1719976 },
+    { "lat": 22.3005146, "lon": 114.1720023 },
+    { "lat": 22.3004902, "lon": 114.1720041 },
+    { "lat": 22.3003628, "lon": 114.1720176 },
+    { "lat": 22.3003137, "lon": 114.1720203 },
+    { "lat": 22.3002687, "lon": 114.1720246 },
+    { "lat": 22.2996821, "lon": 114.1720668 },
+    { "lat": 22.2996039, "lon": 114.1720709 },
+    { "lat": 22.2995228, "lon": 114.1720777 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 103020555,
+  "bounds": {
+    "minlat": 22.3052283,
+    "minlon": 114.1734877,
+    "maxlat": 22.3064258,
+    "maxlon": 114.1743596
+  },
+  "nodes": [
+    1625209877,
+    6777915848,
+    453963484,
+    6777915847,
+    1360308705,
+    1360308707,
+    1360308708,
+    1189560070,
+    10213382349,
+    1625209902
+  ],
+  "geometry": [
+    { "lat": 22.3052283, "lon": 114.1743596 },
+    { "lat": 22.3052501, "lon": 114.1742794 },
+    { "lat": 22.3052886, "lon": 114.1741794 },
+    { "lat": 22.3053459, "lon": 114.1740698 },
+    { "lat": 22.3054066, "lon": 114.1739764 },
+    { "lat": 22.3054708, "lon": 114.1739011 },
+    { "lat": 22.3055604, "lon": 114.1738305 },
+    { "lat": 22.3056976, "lon": 114.1737527 },
+    { "lat": 22.3063648, "lon": 114.1735099 },
+    { "lat": 22.3064258, "lon": 114.1734877 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "佐敦里 Jordan Path",
+    "name:en": "Jordan Path",
+    "name:zh": "佐敦里",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 103020597,
+  "bounds": {
+    "minlat": 22.3026381,
+    "minlon": 114.1718560,
+    "maxlat": 22.3027621,
+    "maxlon": 114.1735065
+  },
+  "nodes": [
+    1625209816,
+    5983133380,
+    9803351516,
+    1187353085
+  ],
+  "geometry": [
+    { "lat": 22.3027621, "lon": 114.1735065 },
+    { "lat": 22.3026660, "lon": 114.1719395 },
+    { "lat": 22.3026542, "lon": 114.1718937 },
+    { "lat": 22.3026381, "lon": 114.1718560 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "tertiary",
+    "highway:note": "Diverted turn",
+    "highway:reason": "restriction",
+    "lanes": "1",
+    "lanes:unmarked": "3",
+    "name": "山林道 Hillwood Road",
+    "name:en": "Hillwood Road",
+    "name:zh": "山林道",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 124697423,
+  "bounds": {
+    "minlat": 22.2981626,
+    "minlon": 114.1717393,
+    "maxlat": 22.3031921,
+    "maxlon": 114.1720868
+  },
+  "nodes": [
+    1649048114,
+    8974781485,
+    5027216595,
+    11049570679,
+    11049570680,
+    7821537378,
+    5027216594,
+    6384079263,
+    1649048523,
+    6384079254,
+    9875923913,
+    9887809823,
+    1274259711,
+    6384079248,
+    6384079242,
+    290667000,
+    4520779950,
+    11141828762,
+    3742552697,
+    8711379664,
+    9887809821,
+    6384079197,
+    6384079203,
+    1625209832
+  ],
+  "geometry": [
+    { "lat": 22.2981626, "lon": 114.1720868 },
+    { "lat": 22.2981875, "lon": 114.1720844 },
+    { "lat": 22.2983334, "lon": 114.1720744 },
+    { "lat": 22.2986028, "lon": 114.1720568 },
+    { "lat": 22.2987463, "lon": 114.1720475 },
+    { "lat": 22.2987956, "lon": 114.1720443 },
+    { "lat": 22.2988899, "lon": 114.1720381 },
+    { "lat": 22.2994072, "lon": 114.1720001 },
+    { "lat": 22.2995066, "lon": 114.1719939 },
+    { "lat": 22.2995943, "lon": 114.1719890 },
+    { "lat": 22.2998088, "lon": 114.1719761 },
+    { "lat": 22.3000302, "lon": 114.1719627 },
+    { "lat": 22.3003360, "lon": 114.1719443 },
+    { "lat": 22.3004564, "lon": 114.1719345 },
+    { "lat": 22.3005102, "lon": 114.1719296 },
+    { "lat": 22.3013386, "lon": 114.1718718 },
+    { "lat": 22.3017163, "lon": 114.1718433 },
+    { "lat": 22.3017981, "lon": 114.1718372 },
+    { "lat": 22.3022692, "lon": 114.1717977 },
+    { "lat": 22.3023360, "lon": 114.1717935 },
+    { "lat": 22.3028544, "lon": 114.1717609 },
+    { "lat": 22.3030582, "lon": 114.1717480 },
+    { "lat": 22.3031057, "lon": 114.1717454 },
+    { "lat": 22.3031921, "lon": 114.1717393 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:etymology:wikidata": "Q973005",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "smoothness": "good",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149524428,
+  "bounds": {
+    "minlat": 22.3030676,
+    "minlon": 114.1685908,
+    "maxlat": 22.3048092,
+    "maxlon": 114.1687219
+  },
+  "nodes": [
+    1624949938,
+    10216720200,
+    14491319208,
+    11583693041,
+    1624949969,
+    11583692998,
+    1624949973
+  ],
+  "geometry": [
+    { "lat": 22.3030676, "lon": 114.1687219 },
+    { "lat": 22.3031186, "lon": 114.1687180 },
+    { "lat": 22.3031681, "lon": 114.1687142 },
+    { "lat": 22.3040992, "lon": 114.1686442 },
+    { "lat": 22.3041769, "lon": 114.1686384 },
+    { "lat": 22.3042583, "lon": 114.1686329 },
+    { "lat": 22.3048092, "lon": 114.1685908 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "官涌街 Kwun Chung Street",
+    "name:en": "Kwun Chung Street",
+    "name:zh": "官涌街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149524451,
+  "bounds": {
+    "minlat": 22.3067981,
+    "minlon": 114.1696157,
+    "maxlat": 22.3086767,
+    "maxlon": 114.1700929
+  },
+  "nodes": [
+    1624950124,
+    12071295836,
+    308778518,
+    308778513,
+    11158727736,
+    276374341
+  ],
+  "geometry": [
+    { "lat": 22.3086767, "lon": 114.1700929 },
+    { "lat": 22.3086164, "lon": 114.1700768 },
+    { "lat": 22.3080225, "lon": 114.1699187 },
+    { "lat": 22.3074130, "lon": 114.1697644 },
+    { "lat": 22.3071152, "lon": 114.1697061 },
+    { "lat": 22.3067981, "lon": 114.1696157 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "上海街 Shanghai Street",
+    "name:en": "Shanghai Street",
+    "name:zh": "上海街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149524453,
+  "bounds": {
+    "minlat": 22.3030340,
+    "minlon": 114.1691002,
+    "maxlat": 22.3053975,
+    "maxlon": 114.1692486
+  },
+  "nodes": [
+    1624950002,
+    6359931263,
+    1624949976,
+    14491319268,
+    11583692999,
+    311744163,
+    11583693042,
+    4510286876,
+    4510286875,
+    1624949965,
+    4510281038
+  ],
+  "geometry": [
+    { "lat": 22.3053975, "lon": 114.1692486 },
+    { "lat": 22.3053156, "lon": 114.1692226 },
+    { "lat": 22.3048367, "lon": 114.1691002 },
+    { "lat": 22.3047464, "lon": 114.1691069 },
+    { "lat": 22.3042843, "lon": 114.1691412 },
+    { "lat": 22.3042104, "lon": 114.1691466 },
+    { "lat": 22.3041309, "lon": 114.1691525 },
+    { "lat": 22.3032392, "lon": 114.1692192 },
+    { "lat": 22.3032023, "lon": 114.1692237 },
+    { "lat": 22.3031087, "lon": 114.1692329 },
+    { "lat": 22.3030340, "lon": 114.1692403 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "上海街 Shanghai Street",
+    "name:en": "Shanghai Street",
+    "name:zh": "上海街",
+    "oneway": "yes",
+    "share_taxi": "no",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555120,
+  "bounds": {
+    "minlat": 22.3031921,
+    "minlon": 114.1717393,
+    "maxlat": 22.3031975,
+    "maxlon": 114.1718212
+  },
+  "nodes": [
+    1185808518,
+    1625209832
+  ],
+  "geometry": [
+    { "lat": 22.3031975, "lon": 114.1718212 },
+    { "lat": 22.3031921, "lon": 114.1717393 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555121,
+  "bounds": {
+    "minlat": 22.3043153,
+    "minlon": 114.1706582,
+    "maxlat": 22.3043474,
+    "maxlon": 114.1711181
+  },
+  "nodes": [
+    7062561797,
+    1625209857
+  ],
+  "geometry": [
+    { "lat": 22.3043153, "lon": 114.1706582 },
+    { "lat": 22.3043474, "lon": 114.1711181 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "寶靈街 Bowring Street",
+    "name:en": "Bowring Street",
+    "name:zh": "寶靈街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555124,
+  "bounds": {
+    "minlat": 22.3065502,
+    "minlon": 114.1715701,
+    "maxlat": 22.3066248,
+    "maxlon": 114.1725876
+  },
+  "nodes": [
+    1185400584,
+    6384079191,
+    6776072674,
+    11583700022,
+    1625209910
+  ],
+  "geometry": [
+    { "lat": 22.3065502, "lon": 114.1715701 },
+    { "lat": 22.3065573, "lon": 114.1716388 },
+    { "lat": 22.3065687, "lon": 114.1717574 },
+    { "lat": 22.3066195, "lon": 114.1725412 },
+    { "lat": 22.3066248, "lon": 114.1725876 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "長樂街 Cheong Lok Street",
+    "name:en": "Cheong Lok Street",
+    "name:zh": "長樂街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555126,
+  "bounds": {
+    "minlat": 22.3059625,
+    "minlon": 114.1726288,
+    "maxlat": 22.3062233,
+    "maxlon": 114.1727043
+  },
+  "nodes": [
+    1625209899,
+    5119944746,
+    5119944747,
+    10213382346,
+    1185808520,
+    8043778316
+  ],
+  "geometry": [
+    { "lat": 22.3062233, "lon": 114.1726288 },
+    { "lat": 22.3060841, "lon": 114.1726408 },
+    { "lat": 22.3060406, "lon": 114.1726439 },
+    { "lat": 22.3060038, "lon": 114.1726523 },
+    { "lat": 22.3059907, "lon": 114.1726664 },
+    { "lat": 22.3059625, "lon": 114.1727043 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "tertiary",
+    "highway:note": "Diverted turn",
+    "highway:reason": "destination",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "志和街 Chi Wo Street",
+    "name:en": "Chi Wo Street",
+    "name:zh": "志和街",
+    "note": "Diverted turn",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 149555129,
+  "bounds": {
+    "minlat": 22.3060769,
+    "minlon": 114.1729591,
+    "maxlat": 22.3061556,
+    "maxlon": 114.1730220
+  },
+  "nodes": [
+    1625209894,
+    1185808522
+  ],
+  "geometry": [
+    { "lat": 22.3060769, "lon": 114.1730220 },
+    { "lat": 22.3061556, "lon": 114.1729591 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "tertiary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "1",
+    "name": "覺士道 Cox's Road",
+    "name:en": "Cox's Road",
+    "name:zh": "覺士道",
+    "sidewalk:both": "no",
+    "surface": "asphalt",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 149555134,
+  "bounds": {
+    "minlat": 22.3027621,
+    "minlon": 114.1735065,
+    "maxlat": 22.3028212,
+    "maxlon": 114.1745233
+  },
+  "nodes": [
+    1625209821,
+    11826688920,
+    1625209816
+  ],
+  "geometry": [
+    { "lat": 22.3028212, "lon": 114.1745233 },
+    { "lat": 22.3028182, "lon": 114.1744716 },
+    { "lat": 22.3027621, "lon": 114.1735065 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "山林道 Hillwood Road",
+    "name:en": "Hillwood Road",
+    "name:zh": "山林道"
+  }
+},
+{
+  "type": "way",
+  "id": 149555138,
+  "bounds": {
+    "minlat": 22.3074663,
+    "minlon": 114.1718697,
+    "maxlat": 22.3075251,
+    "maxlon": 114.1725019
+  },
+  "nodes": [
+    1625209952,
+    11583700020,
+    1625209969
+  ],
+  "geometry": [
+    { "lat": 22.3074663, "lon": 114.1718697 },
+    { "lat": 22.3075169, "lon": 114.1724384 },
+    { "lat": 22.3075251, "lon": 114.1725019 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "茂林街 Mau Lam Street",
+    "name:en": "Mau Lam Street",
+    "name:zh": "茂林街"
+  }
+},
+{
+  "type": "way",
+  "id": 149555141,
+  "bounds": {
+    "minlat": 22.3059002,
+    "minlon": 114.1709021,
+    "maxlat": 22.3059385,
+    "maxlon": 114.1715141
+  },
+  "nodes": [
+    1625209890,
+    6384079193,
+    13340508849
+  ],
+  "geometry": [
+    { "lat": 22.3059379, "lon": 114.1715141 },
+    { "lat": 22.3059385, "lon": 114.1714748 },
+    { "lat": 22.3059002, "lon": 114.1709021 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "南京街 Nanking Street",
+    "name:en": "Nanking Street",
+    "name:zh": "南京街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 149555143,
+  "bounds": {
+    "minlat": 22.3061248,
+    "minlon": 114.1716071,
+    "maxlat": 22.3062233,
+    "maxlon": 114.1726288
+  },
+  "nodes": [
+    1185400433,
+    6384079190,
+    11583700021,
+    1625209899
+  ],
+  "geometry": [
+    { "lat": 22.3061248, "lon": 114.1716071 },
+    { "lat": 22.3061334, "lon": 114.1716767 },
+    { "lat": 22.3062141, "lon": 114.1725622 },
+    { "lat": 22.3062233, "lon": 114.1726288 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "destination": "佐敦道 Jordan Road",
+    "destination:lang:en": "Jordan Road",
+    "destination:lang:zh": "佐敦道",
+    "destination:turn": "left",
+    "highway": "tertiary",
+    "highway:note": "Diverted turn",
+    "highway:reason": "destination",
+    "lanes": "2",
+    "name": "南京街 Nanking Street",
+    "name:en": "Nanking Street",
+    "name:zh": "南京街",
+    "note": "Diverted turn",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555146,
+  "bounds": {
+    "minlat": 22.3065034,
+    "minlon": 114.1704682,
+    "maxlat": 22.3066064,
+    "maxlon": 114.1714572
+  },
+  "nodes": [
+    1625209907,
+    1168414435,
+    6384079194,
+    11160011525,
+    1625209904
+  ],
+  "geometry": [
+    { "lat": 22.3066064, "lon": 114.1704682 },
+    { "lat": 22.3065034, "lon": 114.1709068 },
+    { "lat": 22.3065324, "lon": 114.1714115 },
+    { "lat": 22.3065331, "lon": 114.1714274 },
+    { "lat": 22.3065345, "lon": 114.1714572 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "寧波街 Ning Po Street",
+    "name:en": "Ning Po Street",
+    "name:zh": "寧波街",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 149555149,
+  "bounds": {
+    "minlat": 22.3063802,
+    "minlon": 114.1708746,
+    "maxlat": 22.3071121,
+    "maxlon": 114.1710666
+  },
+  "nodes": [
+    13340508830,
+    1168414435,
+    7262585714,
+    1625209933
+  ],
+  "geometry": [
+    { "lat": 22.3063802, "lon": 114.1708746 },
+    { "lat": 22.3065034, "lon": 114.1709068 },
+    { "lat": 22.3070907, "lon": 114.1710666 },
+    { "lat": 22.3071121, "lon": 114.1710615 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "白加士街 Parkes Street",
+    "name:en": "Parkes Street",
+    "name:zh": "白加士街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 149555150,
+  "bounds": {
+    "minlat": 22.3032380,
+    "minlon": 114.1710902,
+    "maxlat": 22.3043474,
+    "maxlon": 114.1711613
+  },
+  "nodes": [
+    4844940406,
+    14506060270,
+    9401701826,
+    9401701827,
+    11583673958,
+    11583693046,
+    1625209857
+  ],
+  "geometry": [
+    { "lat": 22.3032380, "lon": 114.1711168 },
+    { "lat": 22.3032536, "lon": 114.1711365 },
+    { "lat": 22.3032734, "lon": 114.1711511 },
+    { "lat": 22.3032961, "lon": 114.1711596 },
+    { "lat": 22.3033200, "lon": 114.1711613 },
+    { "lat": 22.3042615, "lon": 114.1710902 },
+    { "lat": 22.3043474, "lon": 114.1711181 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "庇利金街 Pilkem Street",
+    "name:en": "Pilkem Street",
+    "name:zh": "庇利金街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555151,
+  "bounds": {
+    "minlat": 22.3027621,
+    "minlon": 114.1734724,
+    "maxlat": 22.3033537,
+    "maxlon": 114.1735065
+  },
+  "nodes": [
+    1625209833,
+    11542491080,
+    11542491200,
+    1625209816
+  ],
+  "geometry": [
+    { "lat": 22.3033537, "lon": 114.1734724 },
+    { "lat": 22.3032666, "lon": 114.1734774 },
+    { "lat": 22.3028017, "lon": 114.1735042 },
+    { "lat": 22.3027621, "lon": 114.1735065 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "destination": "彌敦道 Nathan Road",
+    "destination:lang:en": "Nathan Road",
+    "destination:lang:zh": "彌敦道",
+    "destination:turn": "left",
+    "highway": "tertiary",
+    "highway:note": "Diverted turn",
+    "highway:reason": "restriction",
+    "lanes": "1",
+    "name": "松山道 Pine Tree Hill Road",
+    "name:en": "Pine Tree Hill Road",
+    "name:zh": "松山道",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555153,
+  "bounds": {
+    "minlat": 22.3070030,
+    "minlon": 114.1715301,
+    "maxlat": 22.3071152,
+    "maxlon": 114.1725428
+  },
+  "nodes": [
+    1625209947,
+    11583700019,
+    6384079192,
+    11583699987,
+    6776072675,
+    7262616944,
+    1185400499
+  ],
+  "geometry": [
+    { "lat": 22.3071152, "lon": 114.1725428 },
+    { "lat": 22.3071110, "lon": 114.1724843 },
+    { "lat": 22.3070540, "lon": 114.1717206 },
+    { "lat": 22.3070464, "lon": 114.1716233 },
+    { "lat": 22.3070343, "lon": 114.1715855 },
+    { "lat": 22.3070239, "lon": 114.1715639 },
+    { "lat": 22.3070030, "lon": 114.1715301 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "西貢街 Saigon Street",
+    "name:en": "Saigon Street",
+    "name:zh": "西貢街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555155,
+  "bounds": {
+    "minlat": 22.3039848,
+    "minlon": 114.1720632,
+    "maxlat": 22.3054538,
+    "maxlon": 114.1721808
+  },
+  "nodes": [
+    1625209840,
+    11583673930,
+    13621904394,
+    13621979500,
+    9993296013,
+    10213382348,
+    1625209882
+  ],
+  "geometry": [
+    { "lat": 22.3039848, "lon": 114.1721808 },
+    { "lat": 22.3040097, "lon": 114.1721788 },
+    { "lat": 22.3041399, "lon": 114.1721684 },
+    { "lat": 22.3050157, "lon": 114.1720982 },
+    { "lat": 22.3051596, "lon": 114.1720867 },
+    { "lat": 22.3053825, "lon": 114.1720689 },
+    { "lat": 22.3054538, "lon": 114.1720632 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "德興街 Tak Hing Street",
+    "name:en": "Tak Hing Street",
+    "name:zh": "德興街",
+    "name:zh-Hans": "德兴街",
+    "name:zh-Hant": "德興街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555156,
+  "bounds": {
+    "minlat": 22.3040489,
+    "minlon": 114.1731779,
+    "maxlat": 22.3040708,
+    "maxlon": 114.1735183
+  },
+  "nodes": [
+    1625209841,
+    11174657099,
+    6777915842
+  ],
+  "geometry": [
+    { "lat": 22.3040708, "lon": 114.1735183 },
+    { "lat": 22.3040656, "lon": 114.1734367 },
+    { "lat": 22.3040489, "lon": 114.1731779 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "德成街 Tak Shing Street",
+    "name:en": "Tak Shing Street",
+    "name:zh": "德成街",
+    "parking:left:restriction:conditional": "no_stopping @ (07:00-19:00)",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 149555162,
+  "bounds": {
+    "minlat": 22.3031125,
+    "minlon": 114.1701165,
+    "maxlat": 22.3052080,
+    "maxlon": 114.1702244
+  },
+  "nodes": [
+    1625209865,
+    11583693097,
+    1625209860,
+    11583693001,
+    311744173,
+    11583693044,
+    4510286882,
+    4510286881,
+    1625209829,
+    4510281041
+  ],
+  "geometry": [
+    { "lat": 22.3052080, "lon": 114.1702033 },
+    { "lat": 22.3051348, "lon": 114.1701883 },
+    { "lat": 22.3047837, "lon": 114.1701165 },
+    { "lat": 22.3043546, "lon": 114.1701589 },
+    { "lat": 22.3042945, "lon": 114.1701648 },
+    { "lat": 22.3041948, "lon": 114.1701429 },
+    { "lat": 22.3033233, "lon": 114.1702085 },
+    { "lat": 22.3032648, "lon": 114.1702129 },
+    { "lat": 22.3031851, "lon": 114.1702189 },
+    { "lat": 22.3031125, "lon": 114.1702244 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "share_taxi": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 253653950,
+  "bounds": {
+    "minlat": 22.3053661,
+    "minlon": 114.1715687,
+    "maxlat": 22.3053888,
+    "maxlon": 114.1716761
+  },
+  "nodes": [
+    1185400620,
+    1185400418
+  ],
+  "geometry": [
+    { "lat": 22.3053661, "lon": 114.1715687 },
+    { "lat": 22.3053888, "lon": 114.1716761 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "primary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "2",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 253656157,
+  "bounds": {
+    "minlat": 22.3052952,
+    "minlon": 114.1716761,
+    "maxlat": 22.3053888,
+    "maxlon": 114.1716819
+  },
+  "nodes": [
+    1185400418,
+    1185400407
+  ],
+  "geometry": [
+    { "lat": 22.3053888, "lon": 114.1716761 },
+    { "lat": 22.3052952, "lon": 114.1716819 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "share_taxi": "no",
+    "sidewalk": "no",
+    "surface": "concrete",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 253656478,
+  "bounds": {
+    "minlat": 22.3057167,
+    "minlon": 114.1725207,
+    "maxlat": 22.3060769,
+    "maxlon": 114.1730220
+  },
+  "nodes": [
+    1625209894,
+    6359931604,
+    1625209887,
+    5119944745
+  ],
+  "geometry": [
+    { "lat": 22.3060769, "lon": 114.1730220 },
+    { "lat": 22.3059856, "lon": 114.1728958 },
+    { "lat": 22.3058026, "lon": 114.1726531 },
+    { "lat": 22.3057167, "lon": 114.1725207 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 255229939,
+  "bounds": {
+    "minlat": 22.3055000,
+    "minlon": 114.1684358,
+    "maxlat": 22.3057012,
+    "maxlon": 114.1692699
+  },
+  "nodes": [
+    1185400645,
+    10797165874,
+    10797165872,
+    10797165873,
+    10797165871,
+    6359931273,
+    6359931270,
+    1185400622
+  ],
+  "geometry": [
+    { "lat": 22.3057012, "lon": 114.1684358 },
+    { "lat": 22.3056368, "lon": 114.1687065 },
+    { "lat": 22.3056312, "lon": 114.1687299 },
+    { "lat": 22.3056032, "lon": 114.1688474 },
+    { "lat": 22.3055753, "lon": 114.1689650 },
+    { "lat": 22.3055529, "lon": 114.1690590 },
+    { "lat": 22.3055445, "lon": 114.1690945 },
+    { "lat": 22.3055000, "lon": 114.1692699 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 441937727,
+  "bounds": {
+    "minlat": 22.3053975,
+    "minlon": 114.1681490,
+    "maxlat": 22.3056530,
+    "maxlon": 114.1692486
+  },
+  "nodes": [
+    1624950002,
+    6359931269,
+    11715663412,
+    10797165878,
+    10797165877,
+    4520779952,
+    1624950007,
+    4350650801
+  ],
+  "geometry": [
+    { "lat": 22.3053975, "lon": 114.1692486 },
+    { "lat": 22.3054436, "lon": 114.1690620 },
+    { "lat": 22.3054542, "lon": 114.1690204 },
+    { "lat": 22.3055422, "lon": 114.1686737 },
+    { "lat": 22.3055591, "lon": 114.1686074 },
+    { "lat": 22.3055778, "lon": 114.1685336 },
+    { "lat": 22.3056090, "lon": 114.1684031 },
+    { "lat": 22.3056530, "lon": 114.1681490 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "share_taxi": "no",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 454467316,
+  "bounds": {
+    "minlat": 22.3031570,
+    "minlon": 114.1697705,
+    "maxlat": 22.3031851,
+    "maxlon": 114.1702189
+  },
+  "nodes": [
+    1625209825,
+    4510286877,
+    1625209829
+  ],
+  "geometry": [
+    { "lat": 22.3031570, "lon": 114.1697705 },
+    { "lat": 22.3031816, "lon": 114.1701608 },
+    { "lat": 22.3031851, "lon": 114.1702189 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 454467317,
+  "bounds": {
+    "minlat": 22.3032122,
+    "minlon": 114.1707284,
+    "maxlat": 22.3032380,
+    "maxlon": 114.1711168
+  },
+  "nodes": [
+    1625209830,
+    14506060266,
+    4844940406
+  ],
+  "geometry": [
+    { "lat": 22.3032122, "lon": 114.1707284 },
+    { "lat": 22.3032189, "lon": 114.1708298 },
+    { "lat": 22.3032380, "lon": 114.1711168 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 454467318,
+  "bounds": {
+    "minlat": 22.3031087,
+    "minlon": 114.1692329,
+    "maxlat": 22.3031570,
+    "maxlon": 114.1697705
+  },
+  "nodes": [
+    1624949965,
+    4510286874,
+    1625209825
+  ],
+  "geometry": [
+    { "lat": 22.3031087, "lon": 114.1692329 },
+    { "lat": 22.3031179, "lon": 114.1693448 },
+    { "lat": 22.3031570, "lon": 114.1697705 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 454467319,
+  "bounds": {
+    "minlat": 22.3031787,
+    "minlon": 114.1714608,
+    "maxlat": 22.3031921,
+    "maxlon": 114.1717393
+  },
+  "nodes": [
+    1625209832,
+    6384079228,
+    4510281046,
+    4510281045
+  ],
+  "geometry": [
+    { "lat": 22.3031921, "lon": 114.1717393 },
+    { "lat": 22.3031893, "lon": 114.1716599 },
+    { "lat": 22.3031880, "lon": 114.1716445 },
+    { "lat": 22.3031787, "lon": 114.1714608 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 454467320,
+  "bounds": {
+    "minlat": 22.3030214,
+    "minlon": 114.1690856,
+    "maxlat": 22.3031393,
+    "maxlon": 114.1707340
+  },
+  "nodes": [
+    4510281043,
+    6806360317,
+    4510281042,
+    4510286871,
+    4510286870,
+    4510281041,
+    5120012780,
+    4510286869,
+    4510286868,
+    4510281038,
+    4510281036
+  ],
+  "geometry": [
+    { "lat": 22.3031393, "lon": 114.1707340 },
+    { "lat": 22.3031367, "lon": 114.1706842 },
+    { "lat": 22.3031303, "lon": 114.1705616 },
+    { "lat": 22.3031199, "lon": 114.1703652 },
+    { "lat": 22.3031176, "lon": 114.1703213 },
+    { "lat": 22.3031125, "lon": 114.1702244 },
+    { "lat": 22.3030819, "lon": 114.1697589 },
+    { "lat": 22.3030488, "lon": 114.1694059 },
+    { "lat": 22.3030437, "lon": 114.1693503 },
+    { "lat": 22.3030340, "lon": 114.1692403 },
+    { "lat": 22.3030214, "lon": 114.1690856 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 454467321,
+  "bounds": {
+    "minlat": 22.3031393,
+    "minlon": 114.1707284,
+    "maxlat": 22.3032122,
+    "maxlon": 114.1707340
+  },
+  "nodes": [
+    4510281043,
+    1625209830
+  ],
+  "geometry": [
+    { "lat": 22.3031393, "lon": 114.1707340 },
+    { "lat": 22.3032122, "lon": 114.1707284 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "白加士街 Parkes Street",
+    "name:en": "Parkes Street",
+    "name:zh": "白加士街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 484964215,
+  "bounds": {
+    "minlat": 22.3060769,
+    "minlon": 114.1730220,
+    "maxlat": 22.3067220,
+    "maxlon": 114.1740122
+  },
+  "nodes": [
+    1625209919,
+    4862617485,
+    1360308720,
+    1625209902,
+    6359931596,
+    1625209894
+  ],
+  "geometry": [
+    { "lat": 22.3067220, "lon": 114.1740122 },
+    { "lat": 22.3066740, "lon": 114.1739159 },
+    { "lat": 22.3066016, "lon": 114.1737565 },
+    { "lat": 22.3064258, "lon": 114.1734877 },
+    { "lat": 22.3061306, "lon": 114.1730906 },
+    { "lat": 22.3060769, "lon": 114.1730220 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 492477352,
+  "bounds": {
+    "minlat": 22.3032122,
+    "minlon": 114.1706132,
+    "maxlat": 22.3051792,
+    "maxlon": 114.1707284
+  },
+  "nodes": [
+    1625209830,
+    11583673957,
+    14506060269,
+    11583693045,
+    7062561797,
+    11583693002,
+    6359931279,
+    6359931277,
+    1625209862
+  ],
+  "geometry": [
+    { "lat": 22.3032122, "lon": 114.1707284 },
+    { "lat": 22.3032976, "lon": 114.1707219 },
+    { "lat": 22.3033664, "lon": 114.1707167 },
+    { "lat": 22.3042274, "lon": 114.1706516 },
+    { "lat": 22.3043153, "lon": 114.1706582 },
+    { "lat": 22.3043743, "lon": 114.1706627 },
+    { "lat": 22.3050261, "lon": 114.1706184 },
+    { "lat": 22.3050638, "lon": 114.1706157 },
+    { "lat": 22.3051792, "lon": 114.1706132 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "白加士街 Parkes Street",
+    "name:en": "Parkes Street",
+    "name:zh": "白加士街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 494487926,
+  "bounds": {
+    "minlat": 22.3043474,
+    "minlon": 114.1711181,
+    "maxlat": 22.3044104,
+    "maxlon": 114.1716442
+  },
+  "nodes": [
+    1625209857,
+    11583693054,
+    6384079195,
+    9401685479,
+    1625209858
+  ],
+  "geometry": [
+    { "lat": 22.3043474, "lon": 114.1711181 },
+    { "lat": 22.3043548, "lon": 114.1712299 },
+    { "lat": 22.3043767, "lon": 114.1715618 },
+    { "lat": 22.3043883, "lon": 114.1716063 },
+    { "lat": 22.3044104, "lon": 114.1716442 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "寶靈街 Bowring Street",
+    "name:en": "Bowring Street",
+    "name:zh": "寶靈街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 524481545,
+  "bounds": {
+    "minlat": 22.3031921,
+    "minlon": 114.1717330,
+    "maxlat": 22.3032687,
+    "maxlon": 114.1717393
+  },
+  "nodes": [
+    1625209832,
+    5103929473
+  ],
+  "geometry": [
+    { "lat": 22.3031921, "lon": 114.1717393 },
+    { "lat": 22.3032687, "lon": 114.1717330 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 524481546,
+  "bounds": {
+    "minlat": 22.3031975,
+    "minlon": 114.1718146,
+    "maxlat": 22.3032750,
+    "maxlon": 114.1718212
+  },
+  "nodes": [
+    5103929474,
+    1185808518
+  ],
+  "geometry": [
+    { "lat": 22.3032750, "lon": 114.1718146 },
+    { "lat": 22.3031975, "lon": 114.1718212 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 524481547,
+  "bounds": {
+    "minlat": 22.3032687,
+    "minlon": 114.1717330,
+    "maxlat": 22.3032750,
+    "maxlon": 114.1718146
+  },
+  "nodes": [
+    5103929473,
+    5103929474
+  ],
+  "geometry": [
+    { "lat": 22.3032687, "lon": 114.1717330 },
+    { "lat": 22.3032750, "lon": 114.1718146 }
+  ],
+  "tags": {
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "foot:signed": "none",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete",
+    "turn:lanes": "through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 524481548,
+  "bounds": {
+    "minlat": 22.3032521,
+    "minlon": 114.1718146,
+    "maxlat": 22.3032750,
+    "maxlon": 114.1719165
+  },
+  "nodes": [
+    5103929474,
+    5103929475
+  ],
+  "geometry": [
+    { "lat": 22.3032750, "lon": 114.1718146 },
+    { "lat": 22.3032521, "lon": 114.1719165 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 524481549,
+  "bounds": {
+    "minlat": 22.3032521,
+    "minlon": 114.1719165,
+    "maxlat": 22.3033537,
+    "maxlon": 114.1734724
+  },
+  "nodes": [
+    5103929475,
+    6384079219,
+    6384079214,
+    9803356817,
+    5120012779,
+    1625209833
+  ],
+  "geometry": [
+    { "lat": 22.3032521, "lon": 114.1719165 },
+    { "lat": 22.3032526, "lon": 114.1719214 },
+    { "lat": 22.3032579, "lon": 114.1719886 },
+    { "lat": 22.3032766, "lon": 114.1721716 },
+    { "lat": 22.3032952, "lon": 114.1724611 },
+    { "lat": 22.3033537, "lon": 114.1734724 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 689501658,
+  "bounds": {
+    "minlat": 22.3031393,
+    "minlon": 114.1707340,
+    "maxlat": 22.3031787,
+    "maxlon": 114.1714608
+  },
+  "nodes": [
+    4510281045,
+    4510281044,
+    14506060265,
+    4510281043
+  ],
+  "geometry": [
+    { "lat": 22.3031787, "lon": 114.1714608 },
+    { "lat": 22.3031588, "lon": 114.1710967 },
+    { "lat": 22.3031447, "lon": 114.1708354 },
+    { "lat": 22.3031393, "lon": 114.1707340 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 723114298,
+  "bounds": {
+    "minlat": 22.3041425,
+    "minlon": 114.1681323,
+    "maxlat": 22.3042104,
+    "maxlon": 114.1691466
+  },
+  "nodes": [
+    311744163,
+    1624949969,
+    1624949967
+  ],
+  "geometry": [
+    { "lat": 22.3042104, "lon": 114.1691466 },
+    { "lat": 22.3041769, "lon": 114.1686384 },
+    { "lat": 22.3041425, "lon": 114.1681323 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "寶靈街 Bowring Street",
+    "name:en": "Bowring Street",
+    "name:zh": "寶靈街",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 863479726,
+  "bounds": {
+    "minlat": 22.3059379,
+    "minlon": 114.1714183,
+    "maxlat": 22.3069271,
+    "maxlon": 114.1715141
+  },
+  "nodes": [
+    1625209890,
+    11049570703,
+    7821537379,
+    11049570702,
+    9878952162,
+    1625209904,
+    4350616081,
+    10250932208,
+    11136360147,
+    7262459572
+  ],
+  "geometry": [
+    { "lat": 22.3059379, "lon": 114.1715141 },
+    { "lat": 22.3061347, "lon": 114.1714953 },
+    { "lat": 22.3061865, "lon": 114.1714904 },
+    { "lat": 22.3063248, "lon": 114.1714772 },
+    { "lat": 22.3064168, "lon": 114.1714684 },
+    { "lat": 22.3065345, "lon": 114.1714572 },
+    { "lat": 22.3066649, "lon": 114.1714445 },
+    { "lat": 22.3067271, "lon": 114.1714383 },
+    { "lat": 22.3068817, "lon": 114.1714229 },
+    { "lat": 22.3069271, "lon": 114.1714183 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 863479756,
+  "bounds": {
+    "minlat": 22.3061556,
+    "minlon": 114.1729591,
+    "maxlat": 22.3068548,
+    "maxlon": 114.1740000
+  },
+  "nodes": [
+    1185808522,
+    1185400579,
+    6776193698,
+    1625209918,
+    6776193699,
+    12089231714,
+    1185400520
+  ],
+  "geometry": [
+    { "lat": 22.3061556, "lon": 114.1729591 },
+    { "lat": 22.3064929, "lon": 114.1733922 },
+    { "lat": 22.3066011, "lon": 114.1735445 },
+    { "lat": 22.3066912, "lon": 114.1736863 },
+    { "lat": 22.3067682, "lon": 114.1738568 },
+    { "lat": 22.3068085, "lon": 114.1739365 },
+    { "lat": 22.3068548, "lon": 114.1740000 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "surface": "concrete",
+    "turn:lanes": "left;through|slight_right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 863479757,
+  "bounds": {
+    "minlat": 22.3059625,
+    "minlon": 114.1727043,
+    "maxlat": 22.3061556,
+    "maxlon": 114.1729591
+  },
+  "nodes": [
+    8043778316,
+    1185400616,
+    8043778305,
+    6359931597,
+    6359931600,
+    1185808522
+  ],
+  "geometry": [
+    { "lat": 22.3059625, "lon": 114.1727043 },
+    { "lat": 22.3059780, "lon": 114.1727247 },
+    { "lat": 22.3060135, "lon": 114.1727706 },
+    { "lat": 22.3060691, "lon": 114.1728409 },
+    { "lat": 22.3060936, "lon": 114.1728747 },
+    { "lat": 22.3061556, "lon": 114.1729591 }
+  ],
+  "tags": {
+    "change:lanes": "yes|not_right|yes",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "surface": "concrete",
+    "turn:lanes": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 863479758,
+  "bounds": {
+    "minlat": 22.3052952,
+    "minlon": 114.1716819,
+    "maxlat": 22.3054538,
+    "maxlon": 114.1720632
+  },
+  "nodes": [
+    1625209882,
+    6359931593,
+    6359931284,
+    6776193697,
+    1185400407
+  ],
+  "geometry": [
+    { "lat": 22.3054538, "lon": 114.1720632 },
+    { "lat": 22.3053808, "lon": 114.1718999 },
+    { "lat": 22.3053583, "lon": 114.1718313 },
+    { "lat": 22.3053233, "lon": 114.1717522 },
+    { "lat": 22.3052952, "lon": 114.1716819 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 863479760,
+  "bounds": {
+    "minlat": 22.3059407,
+    "minlon": 114.1726778,
+    "maxlat": 22.3059625,
+    "maxlon": 114.1727043
+  },
+  "nodes": [
+    8043778315,
+    8043778316
+  ],
+  "geometry": [
+    { "lat": 22.3059407, "lon": 114.1726778 },
+    { "lat": 22.3059625, "lon": 114.1727043 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "change:lanes": "yes|not_right|yes",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 863479765,
+  "bounds": {
+    "minlat": 22.3057070,
+    "minlon": 114.1723637,
+    "maxlat": 22.3057893,
+    "maxlon": 114.1724734
+  },
+  "nodes": [
+    8043778328,
+    1185808510
+  ],
+  "geometry": [
+    { "lat": 22.3057070, "lon": 114.1723637 },
+    { "lat": 22.3057893, "lon": 114.1724734 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "placement": "transition",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 863479766,
+  "bounds": {
+    "minlat": 22.3057893,
+    "minlon": 114.1724734,
+    "maxlat": 22.3059407,
+    "maxlon": 114.1726778
+  },
+  "nodes": [
+    1185808510,
+    1360360885,
+    9893499608,
+    8043778315
+  ],
+  "geometry": [
+    { "lat": 22.3057893, "lon": 114.1724734 },
+    { "lat": 22.3058447, "lon": 114.1725469 },
+    { "lat": 22.3059033, "lon": 114.1726289 },
+    { "lat": 22.3059407, "lon": 114.1726778 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 991044313,
+  "bounds": {
+    "minlat": 22.3033572,
+    "minlon": 114.1735819,
+    "maxlat": 22.3033758,
+    "maxlon": 114.1745849
+  },
+  "nodes": [
+    1187522454,
+    1649049079
+  ],
+  "geometry": [
+    { "lat": 22.3033572, "lon": 114.1735819 },
+    { "lat": 22.3033758, "lon": 114.1745849 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "name": "柯士甸道 Austin Road",
+    "name:en": "Austin Road",
+    "name:zh": "柯士甸道",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1188528928,
+  "bounds": {
+    "minlat": 22.3054538,
+    "minlon": 114.1720632,
+    "maxlat": 22.3057167,
+    "maxlon": 114.1725207
+  },
+  "nodes": [
+    5119944745,
+    6776193696,
+    13640478499,
+    1625209882
+  ],
+  "geometry": [
+    { "lat": 22.3057167, "lon": 114.1725207 },
+    { "lat": 22.3056425, "lon": 114.1723992 },
+    { "lat": 22.3055368, "lon": 114.1722205 },
+    { "lat": 22.3054538, "lon": 114.1720632 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1204058020,
+  "bounds": {
+    "minlat": 22.3077185,
+    "minlon": 114.1712871,
+    "maxlat": 22.3083174,
+    "maxlon": 114.1713444
+  },
+  "nodes": [
+    303886708,
+    6359931619,
+    6359931616,
+    11160011519
+  ],
+  "geometry": [
+    { "lat": 22.3077185, "lon": 114.1713444 },
+    { "lat": 22.3082141, "lon": 114.1712970 },
+    { "lat": 22.3082656, "lon": 114.1712920 },
+    { "lat": 22.3083174, "lon": 114.1712871 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1204058021,
+  "bounds": {
+    "minlat": 22.3074702,
+    "minlon": 114.1713444,
+    "maxlat": 22.3077185,
+    "maxlon": 114.1713787
+  },
+  "nodes": [
+    7262459573,
+    303886708
+  ],
+  "geometry": [
+    { "lat": 22.3074702, "lon": 114.1713787 },
+    { "lat": 22.3077185, "lon": 114.1713444 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "placement": "transition",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1204058022,
+  "bounds": {
+    "minlat": 22.3070945,
+    "minlon": 114.1713787,
+    "maxlat": 22.3074702,
+    "maxlon": 114.1714154
+  },
+  "nodes": [
+    1625209930,
+    7262459573
+  ],
+  "geometry": [
+    { "lat": 22.3070945, "lon": 114.1714154 },
+    { "lat": 22.3074702, "lon": 114.1713787 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1204058023,
+  "bounds": {
+    "minlat": 22.3069271,
+    "minlon": 114.1714154,
+    "maxlat": 22.3070945,
+    "maxlon": 114.1714183
+  },
+  "nodes": [
+    7262459572,
+    1625209930
+  ],
+  "geometry": [
+    { "lat": 22.3069271, "lon": 114.1714183 },
+    { "lat": 22.3070945, "lon": 114.1714154 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "placement": "transition",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1205891478,
+  "bounds": {
+    "minlat": 22.3040032,
+    "minlon": 114.1724678,
+    "maxlat": 22.3040489,
+    "maxlon": 114.1731779
+  },
+  "nodes": [
+    6777915842,
+    11174657089,
+    11826784891,
+    11826784890,
+    11826784893,
+    11826784892,
+    11174657093,
+    11174657096,
+    11542491175
+  ],
+  "geometry": [
+    { "lat": 22.3040489, "lon": 114.1731779 },
+    { "lat": 22.3040439, "lon": 114.1730994 },
+    { "lat": 22.3040333, "lon": 114.1730748 },
+    { "lat": 22.3040300, "lon": 114.1730242 },
+    { "lat": 22.3040447, "lon": 114.1729723 },
+    { "lat": 22.3040398, "lon": 114.1728955 },
+    { "lat": 22.3040292, "lon": 114.1728709 },
+    { "lat": 22.3040202, "lon": 114.1727310 },
+    { "lat": 22.3040032, "lon": 114.1724678 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lanes:unmarked": "2",
+    "name": "德成街 Tak Shing Street",
+    "name:en": "Tak Shing Street",
+    "name:zh": "德成街",
+    "oneway": "no",
+    "parking:left:restriction:conditional": "no_stopping @ (07:00-19:00)",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1205891480,
+  "bounds": {
+    "minlat": 22.3039848,
+    "minlon": 114.1721808,
+    "maxlat": 22.3040032,
+    "maxlon": 114.1724678
+  },
+  "nodes": [
+    11542491175,
+    11174657098,
+    1625209840
+  ],
+  "geometry": [
+    { "lat": 22.3040032, "lon": 114.1724678 },
+    { "lat": 22.3039885, "lon": 114.1722392 },
+    { "lat": 22.3039848, "lon": 114.1721808 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "德成街 Tak Shing Street",
+    "name:en": "Tak Shing Street",
+    "name:zh": "德成街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1205891493,
+  "bounds": {
+    "minlat": 22.3053975,
+    "minlon": 114.1692486,
+    "maxlat": 22.3055000,
+    "maxlon": 114.1692699
+  },
+  "nodes": [
+    1185400622,
+    1624950002
+  ],
+  "geometry": [
+    { "lat": 22.3055000, "lon": 114.1692699 },
+    { "lat": 22.3053975, "lon": 114.1692486 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "intersection": "normal",
+    "junction": "intersection",
+    "lanes": "3",
+    "name": "上海街 Shanghai Street",
+    "name:en": "Shanghai Street",
+    "name:zh": "上海街",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "concrete",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "way",
+  "id": 1213727681,
+  "bounds": {
+    "minlat": 22.3052867,
+    "minlon": 114.1705914,
+    "maxlat": 22.3053004,
+    "maxlon": 114.1710927
+  },
+  "nodes": [
+    1185400613,
+    6359931275,
+    5119965003,
+    1185400548
+  ],
+  "geometry": [
+    { "lat": 22.3052892, "lon": 114.1705914 },
+    { "lat": 22.3052879, "lon": 114.1707111 },
+    { "lat": 22.3052867, "lon": 114.1708405 },
+    { "lat": 22.3053004, "lon": 114.1710927 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1213727682,
+  "bounds": {
+    "minlat": 22.3053004,
+    "minlon": 114.1710927,
+    "maxlat": 22.3053661,
+    "maxlon": 114.1715687
+  },
+  "nodes": [
+    1185400548,
+    6359931592,
+    6384900593,
+    6359931586,
+    1185400620
+  ],
+  "geometry": [
+    { "lat": 22.3053004, "lon": 114.1710927 },
+    { "lat": 22.3053403, "lon": 114.1714069 },
+    { "lat": 22.3053424, "lon": 114.1714233 },
+    { "lat": 22.3053456, "lon": 114.1714488 },
+    { "lat": 22.3053661, "lon": 114.1715687 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "change:lanes": "no|not_left|yes",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 1213727683,
+  "bounds": {
+    "minlat": 22.3061248,
+    "minlon": 114.1715701,
+    "maxlat": 22.3065502,
+    "maxlon": 114.1716071
+  },
+  "nodes": [
+    1185400584,
+    1185400433
+  ],
+  "geometry": [
+    { "lat": 22.3065502, "lon": 114.1715701 },
+    { "lat": 22.3061248, "lon": 114.1716071 }
+  ],
+  "tags": {
+    "carriageway": "dual",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "彌敦道 Nathan Road",
+    "name:en": "Nathan Road",
+    "name:zh": "彌敦道",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1305278458,
+  "bounds": {
+    "minlat": 22.3067220,
+    "minlon": 114.1740122,
+    "maxlat": 22.3068107,
+    "maxlon": 114.1741140
+  },
+  "nodes": [
+    5103971485,
+    1625209919
+  ],
+  "geometry": [
+    { "lat": 22.3068107, "lon": 114.1741140 },
+    { "lat": 22.3067220, "lon": 114.1740122 }
+  ],
+  "tags": {
+    "buffer:left": "gore",
+    "buffer:left:marking": "chevrons",
+    "buffer:left:marking:colour": "white",
+    "carriageway:foot": "no",
+    "foot": "use_sidepath",
+    "foot:reason": "crossing",
+    "footway:left": "separate",
+    "footway:right": "no",
+    "highway": "primary",
+    "lanes": "1",
+    "marking:left": "solid_line",
+    "marking:left:colour": "white",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "placement": "transition",
+    "separation:left": "no",
+    "share_taxi": "no",
+    "sidewalk:left": "crossing",
+    "sidewalk:right": "no",
+    "surface": "concrete",
+    "traffic_mode:left": "motor_vehicle"
+  }
+},
+{
+  "type": "way",
+  "id": 1305278459,
+  "bounds": {
+    "minlat": 22.3067220,
+    "minlon": 114.1740122,
+    "maxlat": 22.3067536,
+    "maxlon": 114.1741704
+  },
+  "nodes": [
+    6776193692,
+    1625209919
+  ],
+  "geometry": [
+    { "lat": 22.3067536, "lon": 114.1741704 },
+    { "lat": 22.3067220, "lon": 114.1740122 }
+  ],
+  "tags": {
+    "buffer:right": "gore",
+    "buffer:right:marking": "chevrons",
+    "buffer:right:marking:colour": "white",
+    "destination": "Airport Express Station;Lantau;Hong Kong (W)",
+    "highway": "primary_link",
+    "lanes": "1",
+    "marking:right": "solid_line",
+    "marking:right:colour": "white",
+    "name": "佐敦道 Jordan Road",
+    "name:en": "Jordan Road",
+    "name:zh": "佐敦道",
+    "oneway": "yes",
+    "placement": "transition",
+    "separation:right": "no",
+    "share_taxi": "no",
+    "sidewalk": "left",
+    "surface": "concrete",
+    "traffic_mode:right": "motor_vehicle"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667915,
+  "bounds": {
+    "minlat": 22.3052892,
+    "minlon": 114.1705914,
+    "maxlat": 22.3058296,
+    "maxlon": 114.1707329
+  },
+  "nodes": [
+    1185400613,
+    6359931274,
+    13340508848
+  ],
+  "geometry": [
+    { "lat": 22.3052892, "lon": 114.1705914 },
+    { "lat": 22.3053763, "lon": 114.1706192 },
+    { "lat": 22.3058296, "lon": 114.1707329 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "白加士街 Parkes Street",
+    "name:en": "Parkes Street",
+    "name:zh": "白加士街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667916,
+  "bounds": {
+    "minlat": 22.3060327,
+    "minlon": 114.1707851,
+    "maxlat": 22.3063802,
+    "maxlon": 114.1708746
+  },
+  "nodes": [
+    13340508829,
+    13340508830
+  ],
+  "geometry": [
+    { "lat": 22.3060327, "lon": 114.1707851 },
+    { "lat": 22.3063802, "lon": 114.1708746 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "白加士街 Parkes Street",
+    "name:en": "Parkes Street",
+    "name:zh": "白加士街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667917,
+  "bounds": {
+    "minlat": 22.3071121,
+    "minlon": 114.1707295,
+    "maxlat": 22.3071976,
+    "maxlon": 114.1710615
+  },
+  "nodes": [
+    1625209933,
+    7262585716,
+    7262585715,
+    13340508831
+  ],
+  "geometry": [
+    { "lat": 22.3071121, "lon": 114.1710615 },
+    { "lat": 22.3071239, "lon": 114.1710477 },
+    { "lat": 22.3071308, "lon": 114.1710291 },
+    { "lat": 22.3071976, "lon": 114.1707295 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "西貢街 Saigon Street",
+    "name:en": "Saigon Street",
+    "name:zh": "西貢街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667918,
+  "bounds": {
+    "minlat": 22.3071976,
+    "minlon": 114.1705312,
+    "maxlat": 22.3072422,
+    "maxlon": 114.1707295
+  },
+  "nodes": [
+    13340508831,
+    308778512,
+    13340508832
+  ],
+  "geometry": [
+    { "lat": 22.3071976, "lon": 114.1707295 },
+    { "lat": 22.3072205, "lon": 114.1706270 },
+    { "lat": 22.3072422, "lon": 114.1705312 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "西貢街 Saigon Street",
+    "name:en": "Saigon Street",
+    "name:zh": "西貢街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667920,
+  "bounds": {
+    "minlat": 22.3053811,
+    "minlon": 114.1701515,
+    "maxlat": 22.3059323,
+    "maxlon": 114.1702940
+  },
+  "nodes": [
+    13340508853,
+    11583699981,
+    13342444027
+  ],
+  "geometry": [
+    { "lat": 22.3059323, "lon": 114.1702940 },
+    { "lat": 22.3054044, "lon": 114.1701575 },
+    { "lat": 22.3053811, "lon": 114.1701515 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667921,
+  "bounds": {
+    "minlat": 22.3065078,
+    "minlon": 114.1704427,
+    "maxlat": 22.3066967,
+    "maxlon": 114.1704915
+  },
+  "nodes": [
+    13340508835,
+    1625209907,
+    13340508834
+  ],
+  "geometry": [
+    { "lat": 22.3066967, "lon": 114.1704915 },
+    { "lat": 22.3066064, "lon": 114.1704682 },
+    { "lat": 22.3065078, "lon": 114.1704427 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667922,
+  "bounds": {
+    "minlat": 22.3066967,
+    "minlon": 114.1704915,
+    "maxlat": 22.3071563,
+    "maxlon": 114.1706104
+  },
+  "nodes": [
+    13340508836,
+    13340508835
+  ],
+  "geometry": [
+    { "lat": 22.3071563, "lon": 114.1706104 },
+    { "lat": 22.3066967, "lon": 114.1704915 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667923,
+  "bounds": {
+    "minlat": 22.3071563,
+    "minlon": 114.1706104,
+    "maxlat": 22.3073175,
+    "maxlon": 114.1706521
+  },
+  "nodes": [
+    13340508837,
+    308778512,
+    13340508836
+  ],
+  "geometry": [
+    { "lat": 22.3073175, "lon": 114.1706521 },
+    { "lat": 22.3072205, "lon": 114.1706270 },
+    { "lat": 22.3071563, "lon": 114.1706104 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667924,
+  "bounds": {
+    "minlat": 22.3073175,
+    "minlon": 114.1706521,
+    "maxlat": 22.3077382,
+    "maxlon": 114.1707608
+  },
+  "nodes": [
+    13340508838,
+    13340508837
+  ],
+  "geometry": [
+    { "lat": 22.3077382, "lon": 114.1707608 },
+    { "lat": 22.3073175, "lon": 114.1706521 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667932,
+  "bounds": {
+    "minlat": 22.3058296,
+    "minlon": 114.1707329,
+    "maxlat": 22.3060327,
+    "maxlon": 114.1707851
+  },
+  "nodes": [
+    13340508848,
+    1168414441,
+    7262585717,
+    13340508829
+  ],
+  "geometry": [
+    { "lat": 22.3058296, "lon": 114.1707329 },
+    { "lat": 22.3058734, "lon": 114.1707442 },
+    { "lat": 22.3059773, "lon": 114.1707708 },
+    { "lat": 22.3060327, "lon": 114.1707851 }
+  ],
+  "tags": {
+    "carriageway": "single",
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "白加士街 Parkes Street",
+    "name:en": "Parkes Street",
+    "name:zh": "白加士街",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "concrete",
+    "surface:colour": "red",
+    "traffic_calming": "table"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667933,
+  "bounds": {
+    "minlat": 22.3058972,
+    "minlon": 114.1707708,
+    "maxlat": 22.3059773,
+    "maxlon": 114.1709021
+  },
+  "nodes": [
+    13340508849,
+    7262585719,
+    7262585718,
+    7262585720,
+    7262585717
+  ],
+  "geometry": [
+    { "lat": 22.3059002, "lon": 114.1709021 },
+    { "lat": 22.3058972, "lon": 114.1708578 },
+    { "lat": 22.3059078, "lon": 114.1708139 },
+    { "lat": 22.3059315, "lon": 114.1707900 },
+    { "lat": 22.3059773, "lon": 114.1707708 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "南京街 Nanking Street",
+    "name:en": "Nanking Street",
+    "name:zh": "南京街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red",
+    "traffic_calming": "table"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667938,
+  "bounds": {
+    "minlat": 22.3060439,
+    "minlon": 114.1703228,
+    "maxlat": 22.3065078,
+    "maxlon": 114.1704427
+  },
+  "nodes": [
+    13340508834,
+    13340508852
+  ],
+  "geometry": [
+    { "lat": 22.3065078, "lon": 114.1704427 },
+    { "lat": 22.3060439, "lon": 114.1703228 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red"
+  }
+},
+{
+  "type": "way",
+  "id": 1454667939,
+  "bounds": {
+    "minlat": 22.3059323,
+    "minlon": 114.1702940,
+    "maxlat": 22.3060439,
+    "maxlon": 114.1703228
+  },
+  "nodes": [
+    13340508852,
+    1625209891,
+    13340508853
+  ],
+  "geometry": [
+    { "lat": 22.3060439, "lon": 114.1703228 },
+    { "lat": 22.3059904, "lon": 114.1703090 },
+    { "lat": 22.3059323, "lon": 114.1702940 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete",
+    "surface:colour": "red",
+    "traffic_calming": "table"
+  }
+},
+{
+  "type": "way",
+  "id": 1454894913,
+  "bounds": {
+    "minlat": 22.3053236,
+    "minlon": 114.1701366,
+    "maxlat": 22.3053811,
+    "maxlon": 114.1701515
+  },
+  "nodes": [
+    13342444027,
+    1185400414
+  ],
+  "geometry": [
+    { "lat": 22.3053811, "lon": 114.1701515 },
+    { "lat": 22.3053236, "lon": 114.1701366 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "吳松街 Woosung Street",
+    "name:en": "Woosung Street",
+    "name:zh": "吳松街",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "node",
+  "id": 308778513,
+  "lat": 22.3074130,
+  "lon": 114.1697644,
+  "tags": {
+    "crossing": "traffic_signals",
+    "crossing:signals": "dedicated",
+    "highway": "traffic_signals",
+    "intersection": "normal",
+    "junction": "intersection",
+    "ref": "K084",
+    "traffic_signals": "signal",
+    "traffic_signals:ref": "K084"
+  }
+},
+{
+  "type": "node",
+  "id": 1624950124,
+  "lat": 22.3086767,
+  "lon": 114.1700929,
+  "tags": {
+    "crossing": "traffic_signals",
+    "crossing:signals": "dedicated",
+    "highway": "traffic_signals",
+    "intersection": "normal",
+    "junction": "intersection",
+    "ref": "K188",
+    "traffic_signals": "signal",
+    "traffic_signals:ref": "K188"
+  }
+},
+{
+  "type": "node",
+  "id": 4510286869,
+  "lat": 22.3030488,
+  "lon": 114.1694059,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 4510286871,
+  "lat": 22.3031199,
+  "lon": 114.1703652,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 4510286876,
+  "lat": 22.3032392,
+  "lon": 114.1692192,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 4510286877,
+  "lat": 22.3031816,
+  "lon": 114.1701608,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 4510286882,
+  "lat": 22.3033233,
+  "lon": 114.1702085,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931271,
+  "lat": 22.3056462,
+  "lon": 114.1692996,
+  "tags": {
+    "highway": "traffic_signals",
+    "ref": "K086",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931272,
+  "lat": 22.3053588,
+  "lon": 114.1694101,
+  "tags": {
+    "highway": "traffic_signals",
+    "ref": "K086",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931273,
+  "lat": 22.3055529,
+  "lon": 114.1690590,
+  "tags": {
+    "highway": "traffic_signals",
+    "ref": "K086",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931278,
+  "lat": 22.3051817,
+  "lon": 114.1707382,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931279,
+  "lat": 22.3050261,
+  "lon": 114.1706184,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931280,
+  "lat": 22.3052910,
+  "lon": 114.1705282,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931591,
+  "lat": 22.3050012,
+  "lon": 114.1715953,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "intersection": "separate",
+    "junction": "separate",
+    "ref": "K006",
+    "traffic_signals": "signal",
+    "traffic_signals:ref": "K006",
+    "traffic_signals:turn": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931592,
+  "lat": 22.3053403,
+  "lon": 114.1714069,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "intersection": "separate",
+    "junction": "separate",
+    "ref": "K006",
+    "traffic_signals": "signal",
+    "traffic_signals:ref": "K006",
+    "traffic_signals:turn": "all"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931593,
+  "lat": 22.3053808,
+  "lon": 114.1718999,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "intersection": "separate",
+    "junction": "separate",
+    "ref": "K006",
+    "traffic_signals": "signal",
+    "traffic_signals:ref": "K006",
+    "traffic_signals:turn": "all"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931596,
+  "lat": 22.3061306,
+  "lon": 114.1730906,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931597,
+  "lat": 22.3060691,
+  "lon": 114.1728409,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:turn": "through|right"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931598,
+  "lat": 22.3059292,
+  "lon": 114.1730923,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931609,
+  "lat": 22.3077624,
+  "lon": 114.1726436,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6359931619,
+  "lat": 22.3082141,
+  "lon": 114.1712970,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079197,
+  "lat": 22.3030582,
+  "lon": 114.1717480,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079214,
+  "lat": 22.3032579,
+  "lon": 114.1719886,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079215,
+  "lat": 22.3034483,
+  "lon": 114.1718078,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079231,
+  "lat": 22.3032615,
+  "lon": 114.1716015,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079248,
+  "lat": 22.3004564,
+  "lon": 114.1719345,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079249,
+  "lat": 22.3005625,
+  "lon": 114.1719976,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079256,
+  "lat": 22.2996821,
+  "lon": 114.1720668,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 6384079263,
+  "lat": 22.2994072,
+  "lon": 114.1720001,
+  "tags": {
+    "crossing": "no",
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+},
+{
+  "type": "node",
+  "id": 11183165127,
+  "lat": 22.3056655,
+  "lon": 114.1716487,
+  "tags": {
+    "crossing": "separate",
+    "highway": "traffic_signals",
+    "intersection": "separate",
+    "junction": "separate",
+    "ref": "K006",
+    "traffic_signals": "signal",
+    "traffic_signals:ref": "K006",
+    "traffic_signals:turn": "all"
+  }
+}
+
+  ]
+}

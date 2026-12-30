@@ -1,0 +1,2636 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-30T16:07:56Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 5670197,
+  "bounds": {
+    "minlat": 40.7549099,
+    "minlon": -73.9944753,
+    "maxlat": 40.7559045,
+    "maxlon": -73.9921117
+  },
+  "nodes": [
+    42433625,
+    8288270382,
+    9664959634
+  ],
+  "geometry": [
+    { "lat": 40.7559045, "lon": -73.9944753 },
+    { "lat": 40.7558548, "lon": -73.9943412 },
+    { "lat": 40.7549099, "lon": -73.9921117 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "West 38th Street",
+    "name:ru": "Западная 38-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46334593,
+  "bounds": {
+    "minlat": 40.7578400,
+    "minlon": -73.9943910,
+    "maxlat": 40.7583714,
+    "maxlon": -73.9930728
+  },
+  "nodes": [
+    42445001,
+    5851709102,
+    14184372732,
+    5851709097,
+    5851709103,
+    11149329277,
+    42434434
+  ],
+  "geometry": [
+    { "lat": 40.7578400, "lon": -73.9930728 },
+    { "lat": 40.7579174, "lon": -73.9931927 },
+    { "lat": 40.7580807, "lon": -73.9935717 },
+    { "lat": 40.7583309, "lon": -73.9941696 },
+    { "lat": 40.7583493, "lon": -73.9942426 },
+    { "lat": 40.7583608, "lon": -73.9942996 },
+    { "lat": 40.7583714, "lon": -73.9943910 }
+  ],
+  "tags": {
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 46522008,
+  "bounds": {
+    "minlat": 40.7580455,
+    "minlon": -73.9883858,
+    "maxlat": 40.7591595,
+    "maxlon": -73.9857320
+  },
+  "nodes": [
+    6597464445,
+    5522182777,
+    42432697,
+    6598535204,
+    42432700
+  ],
+  "geometry": [
+    { "lat": 40.7580455, "lon": -73.9857320 },
+    { "lat": 40.7582527, "lon": -73.9862271 },
+    { "lat": 40.7584619, "lon": -73.9867284 },
+    { "lat": 40.7591062, "lon": -73.9882592 },
+    { "lat": 40.7591595, "lon": -73.9883858 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "West 45th Street",
+    "name:ru": "Западная 45-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 125479721,
+  "bounds": {
+    "minlat": 40.7553300,
+    "minlon": -73.9911770,
+    "maxlat": 40.7559486,
+    "maxlon": -73.9907278
+  },
+  "nodes": [
+    42435654,
+    1758008333,
+    9538820168,
+    42435657
+  ],
+  "geometry": [
+    { "lat": 40.7553300, "lon": -73.9911770 },
+    { "lat": 40.7553899, "lon": -73.9911336 },
+    { "lat": 40.7558967, "lon": -73.9907656 },
+    { "lat": 40.7559486, "lon": -73.9907278 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "none|through|through|through;right",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 125480075,
+  "bounds": {
+    "minlat": 40.7572335,
+    "minlon": -73.9897914,
+    "maxlat": 40.7577210,
+    "maxlon": -73.9894354
+  },
+  "nodes": [
+    42435663,
+    9235539541,
+    9469803476
+  ],
+  "geometry": [
+    { "lat": 40.7572335, "lon": -73.9897914 },
+    { "lat": 40.7573308, "lon": -73.9897203 },
+    { "lat": 40.7577210, "lon": -73.9894354 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 167922070,
+  "bounds": {
+    "minlat": 40.7553730,
+    "minlon": -73.9874470,
+    "maxlat": 40.7560361,
+    "maxlon": -73.9869489
+  },
+  "nodes": [
+    42437363,
+    9235539549,
+    10168088452,
+    42439972
+  ],
+  "geometry": [
+    { "lat": 40.7560361, "lon": -73.9869489 },
+    { "lat": 40.7559487, "lon": -73.9870146 },
+    { "lat": 40.7554332, "lon": -73.9874021 },
+    { "lat": 40.7553730, "lon": -73.9874470 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:left:traffic_mode": "parking",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:bus:forward": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Avenue",
+    "name:ru": "7-я Авеню",
+    "name_1": "7 Avenue",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|none",
+    "wikidata": "Q109926",
+    "wikipedia": "en:Seventh Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 167922076,
+  "bounds": {
+    "minlat": 40.7558193,
+    "minlon": -73.9869489,
+    "maxlat": 40.7560361,
+    "maxlon": -73.9864249
+  },
+  "nodes": [
+    42428287,
+    9235539555,
+    9235539548,
+    42437363
+  ],
+  "geometry": [
+    { "lat": 40.7558193, "lon": -73.9864249 },
+    { "lat": 40.7558542, "lon": -73.9865087 },
+    { "lat": 40.7559883, "lon": -73.9868306 },
+    { "lat": 40.7560361, "lon": -73.9869489 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "West 42nd Street",
+    "name:ru": "Западная 42-я стрит",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q110061",
+    "wikipedia": "en:42nd Street (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 167922077,
+  "bounds": {
+    "minlat": 40.7584326,
+    "minlon": -73.9934205,
+    "maxlat": 40.7587598,
+    "maxlon": -73.9926458
+  },
+  "nodes": [
+    12220427275,
+    14184385750,
+    9535571856,
+    42437368
+  ],
+  "geometry": [
+    { "lat": 40.7587598, "lon": -73.9934205 },
+    { "lat": 40.7586933, "lon": -73.9932619 },
+    { "lat": 40.7584903, "lon": -73.9927823 },
+    { "lat": 40.7584326, "lon": -73.9926458 }
+  ],
+  "tags": {
+    "access": "yes",
+    "cycleway:both": "no",
+    "foot": "designated",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:backward": "2",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "West 42nd Street",
+    "name:ru": "Западная 42-я стрит",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through|right",
+    "wikidata": "Q110061",
+    "wikipedia": "en:42nd Street (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 194926846,
+  "bounds": {
+    "minlat": 40.7579117,
+    "minlon": -73.9921385,
+    "maxlat": 40.7591038,
+    "maxlon": -73.9892961
+  },
+  "nodes": [
+    5849918504,
+    10168088473,
+    6353650680,
+    8441992773,
+    11591860829,
+    10168047529,
+    42445011
+  ],
+  "geometry": [
+    { "lat": 40.7579117, "lon": -73.9892961 },
+    { "lat": 40.7579745, "lon": -73.9894470 },
+    { "lat": 40.7582739, "lon": -73.9901667 },
+    { "lat": 40.7584993, "lon": -73.9907030 },
+    { "lat": 40.7585269, "lon": -73.9907685 },
+    { "lat": 40.7590542, "lon": -73.9920184 },
+    { "lat": 40.7591038, "lon": -73.9921385 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "lane",
+    "highway": "unclassified",
+    "name": "West 43rd Street",
+    "name:ru": "Западная 43-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 194926847,
+  "bounds": {
+    "minlat": 40.7591038,
+    "minlon": -73.9943459,
+    "maxlat": 40.7600450,
+    "maxlon": -73.9921385
+  },
+  "nodes": [
+    42445011,
+    10168047533,
+    9510751089
+  ],
+  "geometry": [
+    { "lat": 40.7591038, "lon": -73.9921385 },
+    { "lat": 40.7591642, "lon": -73.9922848 },
+    { "lat": 40.7600450, "lon": -73.9943459 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "lane",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "West 43rd Street",
+    "name:ru": "Западная 43-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 194926851,
+  "bounds": {
+    "minlat": 40.7591595,
+    "minlon": -73.9883858,
+    "maxlat": 40.7597869,
+    "maxlon": -73.9879285
+  },
+  "nodes": [
+    42432700,
+    10168088482,
+    5849918503,
+    2435108451,
+    42435675
+  ],
+  "geometry": [
+    { "lat": 40.7591595, "lon": -73.9883858 },
+    { "lat": 40.7592227, "lon": -73.9883395 },
+    { "lat": 40.7595080, "lon": -73.9881318 },
+    { "lat": 40.7597310, "lon": -73.9879693 },
+    { "lat": 40.7597869, "lon": -73.9879285 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 194926854,
+  "bounds": {
+    "minlat": 40.7549400,
+    "minlon": -73.9914625,
+    "maxlat": 40.7553300,
+    "maxlon": -73.9911770
+  },
+  "nodes": [
+    10279559005,
+    10168381350,
+    42435654
+  ],
+  "geometry": [
+    { "lat": 40.7549400, "lon": -73.9914625 },
+    { "lat": 40.7552667, "lon": -73.9912234 },
+    { "lat": 40.7553300, "lon": -73.9911770 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 194926855,
+  "bounds": {
+    "minlat": 40.7584326,
+    "minlon": -73.9926458,
+    "maxlat": 40.7588274,
+    "maxlon": -73.9923474
+  },
+  "nodes": [
+    9417289897,
+    9535571854,
+    42437368
+  ],
+  "geometry": [
+    { "lat": 40.7588274, "lon": -73.9923474 },
+    { "lat": 40.7585361, "lon": -73.9925675 },
+    { "lat": 40.7584326, "lon": -73.9926458 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 195743209,
+  "bounds": {
+    "minlat": 40.7553730,
+    "minlon": -73.9902760,
+    "maxlat": 40.7565670,
+    "maxlon": -73.9874470
+  },
+  "nodes": [
+    42439972,
+    10168088454,
+    5022414760,
+    5022414759,
+    9538820160,
+    42435660
+  ],
+  "geometry": [
+    { "lat": 40.7553730, "lon": -73.9874470 },
+    { "lat": 40.7554111, "lon": -73.9875373 },
+    { "lat": 40.7557938, "lon": -73.9884441 },
+    { "lat": 40.7558347, "lon": -73.9885408 },
+    { "lat": 40.7565083, "lon": -73.9901369 },
+    { "lat": 40.7565670, "lon": -73.9902760 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 195743210,
+  "bounds": {
+    "minlat": 40.7565670,
+    "minlon": -73.9904289,
+    "maxlat": 40.7566313,
+    "maxlon": -73.9902760
+  },
+  "nodes": [
+    42435660,
+    5916783970
+  ],
+  "geometry": [
+    { "lat": 40.7565670, "lon": -73.9902760 },
+    { "lat": 40.7566313, "lon": -73.9904289 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 195743344,
+  "bounds": {
+    "minlat": 40.7550300,
+    "minlon": -73.9876920,
+    "maxlat": 40.7553730,
+    "maxlon": -73.9874470
+  },
+  "nodes": [
+    42439972,
+    10168088453,
+    5475605304
+  ],
+  "geometry": [
+    { "lat": 40.7553730, "lon": -73.9874470 },
+    { "lat": 40.7553198, "lon": -73.9874850 },
+    { "lat": 40.7550300, "lon": -73.9876920 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:bus:forward": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Avenue",
+    "name:ru": "7-я Авеню",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|none",
+    "wikidata": "Q109926",
+    "wikipedia": "en:Seventh Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 195743345,
+  "bounds": {
+    "minlat": 40.7565670,
+    "minlon": -73.9902760,
+    "maxlat": 40.7568684,
+    "maxlon": -73.9900569
+  },
+  "nodes": [
+    42435660,
+    9538820161,
+    4207957613
+  ],
+  "geometry": [
+    { "lat": 40.7565670, "lon": -73.9902760 },
+    { "lat": 40.7566259, "lon": -73.9902332 },
+    { "lat": 40.7568684, "lon": -73.9900569 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 226041023,
+  "bounds": {
+    "minlat": 40.7571061,
+    "minlon": -73.9935785,
+    "maxlat": 40.7571536,
+    "maxlon": -73.9934660
+  },
+  "nodes": [
+    42444991,
+    2351532388
+  ],
+  "geometry": [
+    { "lat": 40.7571536, "lon": -73.9935785 },
+    { "lat": 40.7571061, "lon": -73.9934660 }
+  ],
+  "tags": {
+    "alt_name": "West 40 Street",
+    "foot": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 226041027,
+  "bounds": {
+    "minlat": 40.7585323,
+    "minlon": -73.9916836,
+    "maxlat": 40.7597283,
+    "maxlon": -73.9888429
+  },
+  "nodes": [
+    42443561,
+    10168047523,
+    13701336663,
+    13701336659,
+    5481887476,
+    10168088479,
+    42435671
+  ],
+  "geometry": [
+    { "lat": 40.7597283, "lon": -73.9916836 },
+    { "lat": 40.7596728, "lon": -73.9915517 },
+    { "lat": 40.7592840, "lon": -73.9906283 },
+    { "lat": 40.7591672, "lon": -73.9903510 },
+    { "lat": 40.7587986, "lon": -73.9894755 },
+    { "lat": 40.7585937, "lon": -73.9889887 },
+    { "lat": 40.7585323, "lon": -73.9888429 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "shared_lane",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "West 44th Street",
+    "name:ru": "Западная 44-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 397795464,
+  "bounds": {
+    "minlat": 40.7567100,
+    "minlon": -73.9864580,
+    "maxlat": 40.7573424,
+    "maxlon": -73.9860116
+  },
+  "nodes": [
+    42439984,
+    3974095826,
+    12055680089,
+    3974095825,
+    42439981
+  ],
+  "geometry": [
+    { "lat": 40.7573424, "lon": -73.9860116 },
+    { "lat": 40.7572793, "lon": -73.9860561 },
+    { "lat": 40.7568450, "lon": -73.9863628 },
+    { "lat": 40.7567954, "lon": -73.9863978 },
+    { "lat": 40.7567100, "lon": -73.9864580 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "foot": "designated",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Avenue",
+    "name:ru": "7-я Авеню",
+    "name_1": "7 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|right",
+    "wikidata": "Q109926",
+    "wikipedia": "en:Seventh Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 420907902,
+  "bounds": {
+    "minlat": 40.7568684,
+    "minlon": -73.9900569,
+    "maxlat": 40.7572335,
+    "maxlon": -73.9897914
+  },
+  "nodes": [
+    4207957613,
+    9235539542,
+    42435663
+  ],
+  "geometry": [
+    { "lat": 40.7568684, "lon": -73.9900569 },
+    { "lat": 40.7571437, "lon": -73.9898567 },
+    { "lat": 40.7572335, "lon": -73.9897914 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|right",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 505317783,
+  "bounds": {
+    "minlat": 40.7553300,
+    "minlon": -73.9931035,
+    "maxlat": 40.7561557,
+    "maxlon": -73.9911770
+  },
+  "nodes": [
+    42435654,
+    10168381345,
+    5492236420,
+    9583416934
+  ],
+  "geometry": [
+    { "lat": 40.7553300, "lon": -73.9911770 },
+    { "lat": 40.7553840, "lon": -73.9913007 },
+    { "lat": 40.7556902, "lon": -73.9920020 },
+    { "lat": 40.7561557, "lon": -73.9931035 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:left:traffic_mode": "parking",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "West 39th Street",
+    "name:ru": "Западная 39-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 505317789,
+  "bounds": {
+    "minlat": 40.7560157,
+    "minlon": -73.9922192,
+    "maxlat": 40.7565817,
+    "maxlon": -73.9908759
+  },
+  "nodes": [
+    9509518365,
+    7903850296
+  ],
+  "geometry": [
+    { "lat": 40.7565817, "lon": -73.9922192 },
+    { "lat": 40.7560157, "lon": -73.9908759 }
+  ],
+  "tags": {
+    "alt_name": "West 40 Street",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "foot": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 525729008,
+  "bounds": {
+    "minlat": 40.7560361,
+    "minlon": -73.9897914,
+    "maxlat": 40.7572335,
+    "maxlon": -73.9869489
+  },
+  "nodes": [
+    42437363,
+    6597464529,
+    4770624001,
+    4770624002,
+    10691086260,
+    5651033419,
+    10691086259,
+    6167628293,
+    9235539540,
+    42435663
+  ],
+  "geometry": [
+    { "lat": 40.7560361, "lon": -73.9869489 },
+    { "lat": 40.7560868, "lon": -73.9870695 },
+    { "lat": 40.7561464, "lon": -73.9872107 },
+    { "lat": 40.7562616, "lon": -73.9874841 },
+    { "lat": 40.7566170, "lon": -73.9883280 },
+    { "lat": 40.7566551, "lon": -73.9884184 },
+    { "lat": 40.7566978, "lon": -73.9885199 },
+    { "lat": 40.7567704, "lon": -73.9886922 },
+    { "lat": 40.7571772, "lon": -73.9896581 },
+    { "lat": 40.7572335, "lon": -73.9897914 }
+  ],
+  "tags": {
+    "access": "yes",
+    "cycleway:both": "no",
+    "foot": "designated",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "West 42nd Street",
+    "name:ru": "Западная 42-я стрит",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q110061",
+    "wikipedia": "en:42nd Street (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 525729009,
+  "bounds": {
+    "minlat": 40.7578400,
+    "minlon": -73.9930728,
+    "maxlat": 40.7584326,
+    "maxlon": -73.9926458
+  },
+  "nodes": [
+    42437368,
+    9535571855,
+    7903850298,
+    42445001
+  ],
+  "geometry": [
+    { "lat": 40.7584326, "lon": -73.9926458 },
+    { "lat": 40.7583466, "lon": -73.9927085 },
+    { "lat": 40.7579228, "lon": -73.9930171 },
+    { "lat": 40.7578400, "lon": -73.9930728 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "|through|through|right|right",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 525729010,
+  "bounds": {
+    "minlat": 40.7567985,
+    "minlon": -73.9938303,
+    "maxlat": 40.7571536,
+    "maxlon": -73.9935785
+  },
+  "nodes": [
+    42444991,
+    7903850295,
+    10585863295
+  ],
+  "geometry": [
+    { "lat": 40.7571536, "lon": -73.9935785 },
+    { "lat": 40.7570941, "lon": -73.9936220 },
+    { "lat": 40.7567985, "lon": -73.9938303 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "5",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 542257008,
+  "bounds": {
+    "minlat": 40.7535034,
+    "minlon": -73.9916330,
+    "maxlat": 40.7547070,
+    "maxlon": -73.9887981
+  },
+  "nodes": [
+    42433620,
+    10168381341,
+    10169532567,
+    42433611
+  ],
+  "geometry": [
+    { "lat": 40.7547070, "lon": -73.9916330 },
+    { "lat": 40.7546466, "lon": -73.9914881 },
+    { "lat": 40.7535569, "lon": -73.9889228 },
+    { "lat": 40.7535034, "lon": -73.9887981 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lane_markings": "yes",
+    "name": "West 38th Street",
+    "name:ru": "Западная 38-я стрит",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 542257430,
+  "bounds": {
+    "minlat": 40.7559486,
+    "minlon": -73.9907278,
+    "maxlat": 40.7565670,
+    "maxlon": -73.9902760
+  },
+  "nodes": [
+    42435657,
+    9538820167,
+    9538820162,
+    42435660
+  ],
+  "geometry": [
+    { "lat": 40.7559486, "lon": -73.9907278 },
+    { "lat": 40.7560183, "lon": -73.9906762 },
+    { "lat": 40.7565070, "lon": -73.9903198 },
+    { "lat": 40.7565670, "lon": -73.9902760 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 542257982,
+  "bounds": {
+    "minlat": 40.7541474,
+    "minlon": -73.9911770,
+    "maxlat": 40.7553300,
+    "maxlon": -73.9883230
+  },
+  "nodes": [
+    42439964,
+    10169532542,
+    10168381348,
+    42435654
+  ],
+  "geometry": [
+    { "lat": 40.7541474, "lon": -73.9883230 },
+    { "lat": 40.7541989, "lon": -73.9884526 },
+    { "lat": 40.7552801, "lon": -73.9910589 },
+    { "lat": 40.7553300, "lon": -73.9911770 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:left:traffic_mode": "parking",
+    "highway": "residential",
+    "lit": "yes",
+    "name": "West 39th Street",
+    "name:ru": "Западная 39-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 542258060,
+  "bounds": {
+    "minlat": 40.7547554,
+    "minlon": -73.9907278,
+    "maxlat": 40.7559486,
+    "maxlon": -73.9878881
+  },
+  "nodes": [
+    42435657,
+    9538820166,
+    13018681176,
+    10169532534,
+    42439968
+  ],
+  "geometry": [
+    { "lat": 40.7559486, "lon": -73.9907278 },
+    { "lat": 40.7558891, "lon": -73.9905861 },
+    { "lat": 40.7553957, "lon": -73.9894119 },
+    { "lat": 40.7548095, "lon": -73.9880168 },
+    { "lat": 40.7547554, "lon": -73.9878881 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "residential",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "name_1": "West 40 Street",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 542259076,
+  "bounds": {
+    "minlat": 40.7575765,
+    "minlon": -73.9920484,
+    "maxlat": 40.7581848,
+    "maxlon": -73.9906145
+  },
+  "nodes": [
+    12231119049,
+    6353650679,
+    5858721092,
+    11591809861,
+    12217736860
+  ],
+  "geometry": [
+    { "lat": 40.7575765, "lon": -73.9906145 },
+    { "lat": 40.7575979, "lon": -73.9906660 },
+    { "lat": 40.7578624, "lon": -73.9912834 },
+    { "lat": 40.7578771, "lon": -73.9913182 },
+    { "lat": 40.7581848, "lon": -73.9920484 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "West 42nd Street",
+    "name:ru": "Западная 42-я стрит",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q110061",
+    "wikipedia": "en:42nd Street (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 569345543,
+  "bounds": {
+    "minlat": 40.7567100,
+    "minlon": -73.9883815,
+    "maxlat": 40.7575242,
+    "maxlon": -73.9864580
+  },
+  "nodes": [
+    42439981,
+    3974095824,
+    8669764313
+  ],
+  "geometry": [
+    { "lat": 40.7567100, "lon": -73.9864580 },
+    { "lat": 40.7567549, "lon": -73.9865657 },
+    { "lat": 40.7575242, "lon": -73.9883815 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "shared_lane",
+    "cycleway:left:lane": "pictogram",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "West 43rd Street",
+    "name:ru": "Западная 43-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 569345544,
+  "bounds": {
+    "minlat": 40.7560361,
+    "minlon": -73.9869489,
+    "maxlat": 40.7567100,
+    "maxlon": -73.9864580
+  },
+  "nodes": [
+    42439981,
+    3974095823,
+    3974095821,
+    42437363
+  ],
+  "geometry": [
+    { "lat": 40.7567100, "lon": -73.9864580 },
+    { "lat": 40.7566441, "lon": -73.9865075 },
+    { "lat": 40.7561306, "lon": -73.9868801 },
+    { "lat": 40.7560361, "lon": -73.9869489 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "foot": "designated",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Avenue",
+    "name:ru": "7-я Авеню",
+    "name_1": "7 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q109926",
+    "wikipedia": "en:Seventh Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 569345545,
+  "bounds": {
+    "minlat": 40.7547554,
+    "minlon": -73.9878881,
+    "maxlat": 40.7550300,
+    "maxlon": -73.9876920
+  },
+  "nodes": [
+    5475605304,
+    10169532532,
+    42439968
+  ],
+  "geometry": [
+    { "lat": 40.7550300, "lon": -73.9876920 },
+    { "lat": 40.7548113, "lon": -73.9878482 },
+    { "lat": 40.7547554, "lon": -73.9878881 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:bus:forward": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Avenue",
+    "name:ru": "7-я Авеню",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|none",
+    "wikidata": "Q109926",
+    "wikipedia": "en:Seventh Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 569345546,
+  "bounds": {
+    "minlat": 40.7543353,
+    "minlon": -73.9878881,
+    "maxlat": 40.7547554,
+    "maxlon": -73.9868976
+  },
+  "nodes": [
+    42439968,
+    10169532531,
+    10268944141,
+    10173490588,
+    6597473554,
+    42428277
+  ],
+  "geometry": [
+    { "lat": 40.7547554, "lon": -73.9878881 },
+    { "lat": 40.7547051, "lon": -73.9877700 },
+    { "lat": 40.7545858, "lon": -73.9874884 },
+    { "lat": 40.7543809, "lon": -73.9870044 },
+    { "lat": 40.7543507, "lon": -73.9869330 },
+    { "lat": 40.7543353, "lon": -73.9868976 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "residential",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "name_1": "West 40 Street",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 626739791,
+  "bounds": {
+    "minlat": 40.7566313,
+    "minlon": -73.9915754,
+    "maxlat": 40.7571224,
+    "maxlon": -73.9904289
+  },
+  "nodes": [
+    5916783970,
+    5916783969
+  ],
+  "geometry": [
+    { "lat": 40.7566313, "lon": -73.9904289 },
+    { "lat": 40.7571224, "lon": -73.9915754 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tunnel": "building_passage",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 626739792,
+  "bounds": {
+    "minlat": 40.7571224,
+    "minlon": -73.9927303,
+    "maxlat": 40.7576127,
+    "maxlon": -73.9915754
+  },
+  "nodes": [
+    5916783969,
+    593972687
+  ],
+  "geometry": [
+    { "lat": 40.7571224, "lon": -73.9915754 },
+    { "lat": 40.7576127, "lon": -73.9927303 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 803047266,
+  "bounds": {
+    "minlat": 40.7550539,
+    "minlon": -73.9874470,
+    "maxlat": 40.7553730,
+    "maxlon": -73.9866712
+  },
+  "nodes": [
+    42428283,
+    10173032939,
+    10168088451,
+    42439972
+  ],
+  "geometry": [
+    { "lat": 40.7550539, "lon": -73.9866712 },
+    { "lat": 40.7551000, "lon": -73.9867793 },
+    { "lat": 40.7553227, "lon": -73.9873252 },
+    { "lat": 40.7553730, "lon": -73.9874470 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 847002232,
+  "bounds": {
+    "minlat": 40.7571536,
+    "minlon": -73.9945564,
+    "maxlat": 40.7575594,
+    "maxlon": -73.9935785
+  },
+  "nodes": [
+    427850895,
+    11149329220,
+    9509568001,
+    9509568000,
+    14173684894,
+    7903850297,
+    42444991
+  ],
+  "geometry": [
+    { "lat": 40.7575594, "lon": -73.9945564 },
+    { "lat": 40.7575348, "lon": -73.9944989 },
+    { "lat": 40.7575241, "lon": -73.9944739 },
+    { "lat": 40.7575146, "lon": -73.9944508 },
+    { "lat": 40.7572759, "lon": -73.9938671 },
+    { "lat": 40.7572079, "lon": -73.9937024 },
+    { "lat": 40.7571536, "lon": -73.9935785 }
+  ],
+  "tags": {
+    "alt_name": "West 40 Street",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 968513229,
+  "bounds": {
+    "minlat": 40.7591038,
+    "minlon": -73.9921385,
+    "maxlat": 40.7597283,
+    "maxlon": -73.9916836
+  },
+  "nodes": [
+    42443561,
+    10168047525,
+    10168047531,
+    42445011
+  ],
+  "geometry": [
+    { "lat": 40.7597283, "lon": -73.9916836 },
+    { "lat": 40.7596727, "lon": -73.9917241 },
+    { "lat": 40.7591653, "lon": -73.9920937 },
+    { "lat": 40.7591038, "lon": -73.9921385 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "name_1": "9 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1021047632,
+  "bounds": {
+    "minlat": 40.7588274,
+    "minlon": -73.9923474,
+    "maxlat": 40.7591038,
+    "maxlon": -73.9921385
+  },
+  "nodes": [
+    42445011,
+    10168047527,
+    9417289897
+  ],
+  "geometry": [
+    { "lat": 40.7591038, "lon": -73.9921385 },
+    { "lat": 40.7590414, "lon": -73.9921860 },
+    { "lat": 40.7588274, "lon": -73.9923474 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "5",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1025734022,
+  "bounds": {
+    "minlat": 40.7573173,
+    "minlon": -73.9934566,
+    "maxlat": 40.7578400,
+    "maxlon": -73.9930728
+  },
+  "nodes": [
+    42445001,
+    7903850294,
+    9457138085
+  ],
+  "geometry": [
+    { "lat": 40.7578400, "lon": -73.9930728 },
+    { "lat": 40.7577260, "lon": -73.9931508 },
+    { "lat": 40.7573173, "lon": -73.9934566 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1025734023,
+  "bounds": {
+    "minlat": 40.7571536,
+    "minlon": -73.9935785,
+    "maxlat": 40.7573173,
+    "maxlon": -73.9934566
+  },
+  "nodes": [
+    9457138085,
+    7903850293,
+    42444991
+  ],
+  "geometry": [
+    { "lat": 40.7573173, "lon": -73.9934566 },
+    { "lat": 40.7572146, "lon": -73.9935336 },
+    { "lat": 40.7571536, "lon": -73.9935785 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "9th Avenue",
+    "name:ru": "9-я Авеню",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through",
+    "wikidata": "Q130378",
+    "wikipedia": "en:Ninth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1027181007,
+  "bounds": {
+    "minlat": 40.7577210,
+    "minlon": -73.9894354,
+    "maxlat": 40.7579117,
+    "maxlon": -73.9892961
+  },
+  "nodes": [
+    9469803476,
+    10168088472,
+    5849918504
+  ],
+  "geometry": [
+    { "lat": 40.7577210, "lon": -73.9894354 },
+    { "lat": 40.7578519, "lon": -73.9893398 },
+    { "lat": 40.7579117, "lon": -73.9892961 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1031879418,
+  "bounds": {
+    "minlat": 40.7565817,
+    "minlon": -73.9934660,
+    "maxlat": 40.7571061,
+    "maxlon": -73.9922192
+  },
+  "nodes": [
+    2351532388,
+    8288270442,
+    4600847096,
+    9509518365
+  ],
+  "geometry": [
+    { "lat": 40.7571061, "lon": -73.9934660 },
+    { "lat": 40.7570991, "lon": -73.9934495 },
+    { "lat": 40.7569880, "lon": -73.9931852 },
+    { "lat": 40.7565817, "lon": -73.9922192 }
+  ],
+  "tags": {
+    "alt_name": "West 40 Street",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "foot": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1040888764,
+  "bounds": {
+    "minlat": 40.7561557,
+    "minlon": -73.9940178,
+    "maxlat": 40.7565324,
+    "maxlon": -73.9931035
+  },
+  "nodes": [
+    9583416934,
+    8288270375,
+    42444985
+  ],
+  "geometry": [
+    { "lat": 40.7561557, "lon": -73.9931035 },
+    { "lat": 40.7564831, "lon": -73.9938932 },
+    { "lat": 40.7565324, "lon": -73.9940178 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "lane",
+    "cycleway:left:buffer": "yes",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "West 39th Street",
+    "name:ru": "Западная 39-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|"
+  }
+},
+{
+  "type": "way",
+  "id": 1043336433,
+  "bounds": {
+    "minlat": 40.7576127,
+    "minlon": -73.9930728,
+    "maxlat": 40.7578400,
+    "maxlon": -73.9927303
+  },
+  "nodes": [
+    593972687,
+    7903850300,
+    1695371014,
+    42445001
+  ],
+  "geometry": [
+    { "lat": 40.7576127, "lon": -73.9927303 },
+    { "lat": 40.7577556, "lon": -73.9929444 },
+    { "lat": 40.7577774, "lon": -73.9929792 },
+    { "lat": 40.7578400, "lon": -73.9930728 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "West 41st Street",
+    "name:ru": "Западная 41-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through",
+    "wikidata": "Q65254678"
+  }
+},
+{
+  "type": "way",
+  "id": 1049844343,
+  "bounds": {
+    "minlat": 40.7565163,
+    "minlon": -73.9863565,
+    "maxlat": 40.7566673,
+    "maxlon": -73.9859959
+  },
+  "nodes": [
+    4578017557,
+    10222417558,
+    12055677929,
+    10222417542,
+    4578017558
+  ],
+  "geometry": [
+    { "lat": 40.7565163, "lon": -73.9859959 },
+    { "lat": 40.7565320, "lon": -73.9860335 },
+    { "lat": 40.7565845, "lon": -73.9861590 },
+    { "lat": 40.7566385, "lon": -73.9862881 },
+    { "lat": 40.7566673, "lon": -73.9863565 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 43rd Street",
+    "name:ru": "Западная 43-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "paving_stones",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 1049845754,
+  "bounds": {
+    "minlat": 40.7575242,
+    "minlon": -73.9892961,
+    "maxlat": 40.7579117,
+    "maxlon": -73.9883815
+  },
+  "nodes": [
+    8669764313,
+    6597498398,
+    5849918504
+  ],
+  "geometry": [
+    { "lat": 40.7575242, "lon": -73.9883815 },
+    { "lat": 40.7578580, "lon": -73.9891695 },
+    { "lat": 40.7579117, "lon": -73.9892961 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "shared_lane",
+    "cycleway:left:lane": "pictogram",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 43rd Street",
+    "name:ru": "Западная 43-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 1049920716,
+  "bounds": {
+    "minlat": 40.7541474,
+    "minlon": -73.9883230,
+    "maxlat": 40.7547554,
+    "maxlon": -73.9878881
+  },
+  "nodes": [
+    42439968,
+    10169532533,
+    10169532540,
+    42439964
+  ],
+  "geometry": [
+    { "lat": 40.7547554, "lon": -73.9878881 },
+    { "lat": 40.7546999, "lon": -73.9879278 },
+    { "lat": 40.7542134, "lon": -73.9882755 },
+    { "lat": 40.7541474, "lon": -73.9883230 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:bus:forward": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Avenue",
+    "name:ru": "7-я Авеню",
+    "oneway": "yes",
+    "parking:left": "yes",
+    "parking:left:orientation": "parallel",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes": "through|through||",
+    "wikidata": "Q109926",
+    "wikipedia": "en:Seventh Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1051734607,
+  "bounds": {
+    "minlat": 40.7547070,
+    "minlon": -73.9921117,
+    "maxlat": 40.7549099,
+    "maxlon": -73.9916330
+  },
+  "nodes": [
+    9664959634,
+    10168381338,
+    6211484430,
+    42433620
+  ],
+  "geometry": [
+    { "lat": 40.7549099, "lon": -73.9921117 },
+    { "lat": 40.7547656, "lon": -73.9917708 },
+    { "lat": 40.7547558, "lon": -73.9917480 },
+    { "lat": 40.7547070, "lon": -73.9916330 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 38th Street",
+    "name:ru": "Западная 38-я стрит",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 1117867025,
+  "bounds": {
+    "minlat": 40.7566673,
+    "minlon": -73.9864580,
+    "maxlat": 40.7567100,
+    "maxlon": -73.9863565
+  },
+  "nodes": [
+    4578017558,
+    42439981
+  ],
+  "geometry": [
+    { "lat": 40.7566673, "lon": -73.9863565 },
+    { "lat": 40.7567100, "lon": -73.9864580 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:left": "shared_lane",
+    "cycleway:left:lane": "pictogram",
+    "cycleway:left:oneway": "yes",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 43rd Street",
+    "name:ru": "Западная 43-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 1117867027,
+  "bounds": {
+    "minlat": 40.7573741,
+    "minlon": -73.9861699,
+    "maxlat": 40.7574076,
+    "maxlon": -73.9860883
+  },
+  "nodes": [
+    10224024814,
+    10224024815,
+    3974095828,
+    10224024813
+  ],
+  "geometry": [
+    { "lat": 40.7574076, "lon": -73.9861699 },
+    { "lat": 40.7574052, "lon": -73.9861640 },
+    { "lat": 40.7573856, "lon": -73.9861159 },
+    { "lat": 40.7573741, "lon": -73.9860883 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "shared_lane",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "West 44th Street",
+    "name:ru": "Западная 44-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1124078898,
+  "bounds": {
+    "minlat": 40.7540910,
+    "minlon": -73.9920790,
+    "maxlat": 40.7547070,
+    "maxlon": -73.9916330
+  },
+  "nodes": [
+    42435650,
+    8660596973,
+    10168381343,
+    42433620
+  ],
+  "geometry": [
+    { "lat": 40.7540910, "lon": -73.9920790 },
+    { "lat": 40.7541570, "lon": -73.9920313 },
+    { "lat": 40.7546504, "lon": -73.9916735 },
+    { "lat": 40.7547070, "lon": -73.9916330 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1124078899,
+  "bounds": {
+    "minlat": 40.7547070,
+    "minlon": -73.9916330,
+    "maxlat": 40.7549400,
+    "maxlon": -73.9914625
+  },
+  "nodes": [
+    42433620,
+    10168381339,
+    10279559005
+  ],
+  "geometry": [
+    { "lat": 40.7547070, "lon": -73.9916330 },
+    { "lat": 40.7547719, "lon": -73.9915855 },
+    { "lat": 40.7549400, "lon": -73.9914625 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1198594026,
+  "bounds": {
+    "minlat": 40.7579117,
+    "minlon": -73.9892961,
+    "maxlat": 40.7585323,
+    "maxlon": -73.9888429
+  },
+  "nodes": [
+    5849918504,
+    10168088471,
+    10168088478,
+    42435671
+  ],
+  "geometry": [
+    { "lat": 40.7579117, "lon": -73.9892961 },
+    { "lat": 40.7579767, "lon": -73.9892486 },
+    { "lat": 40.7584816, "lon": -73.9888800 },
+    { "lat": 40.7585323, "lon": -73.9888429 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1198594027,
+  "bounds": {
+    "minlat": 40.7574076,
+    "minlon": -73.9888429,
+    "maxlat": 40.7585323,
+    "maxlon": -73.9861699
+  },
+  "nodes": [
+    42435671,
+    10168088476,
+    42443559,
+    10224024814
+  ],
+  "geometry": [
+    { "lat": 40.7585323, "lon": -73.9888429 },
+    { "lat": 40.7584814, "lon": -73.9887219 },
+    { "lat": 40.7578359, "lon": -73.9871891 },
+    { "lat": 40.7574076, "lon": -73.9861699 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "shared_lane",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "West 44th Street",
+    "name:ru": "Западная 44-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1198594028,
+  "bounds": {
+    "minlat": 40.7591595,
+    "minlon": -73.9908914,
+    "maxlat": 40.7602164,
+    "maxlon": -73.9883858
+  },
+  "nodes": [
+    42432700,
+    10168088484,
+    9665064785
+  ],
+  "geometry": [
+    { "lat": 40.7591595, "lon": -73.9883858 },
+    { "lat": 40.7592205, "lon": -73.9885304 },
+    { "lat": 40.7602164, "lon": -73.9908914 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "hgv": "destination",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "West 45th Street",
+    "name:ru": "Западная 45-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1198594029,
+  "bounds": {
+    "minlat": 40.7588204,
+    "minlon": -73.9886329,
+    "maxlat": 40.7591595,
+    "maxlon": -73.9883858
+  },
+  "nodes": [
+    11191334801,
+    10168088483,
+    42432700
+  ],
+  "geometry": [
+    { "lat": 40.7588204, "lon": -73.9886329 },
+    { "lat": 40.7591028, "lon": -73.9884271 },
+    { "lat": 40.7591595, "lon": -73.9883858 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left||",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1207834766,
+  "bounds": {
+    "minlat": 40.7585323,
+    "minlon": -73.9888429,
+    "maxlat": 40.7588204,
+    "maxlon": -73.9886329
+  },
+  "nodes": [
+    42435671,
+    10168088477,
+    11191334801
+  ],
+  "geometry": [
+    { "lat": 40.7585323, "lon": -73.9888429 },
+    { "lat": 40.7585916, "lon": -73.9887997 },
+    { "lat": 40.7588204, "lon": -73.9886329 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "yes",
+    "hgv": "local",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "8th Avenue",
+    "name:ru": "8-я Авеню",
+    "name_1": "8 Avenue",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q109951",
+    "wikipedia": "en:Eighth Avenue (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1320290376,
+  "bounds": {
+    "minlat": 40.7581848,
+    "minlon": -73.9926458,
+    "maxlat": 40.7584326,
+    "maxlon": -73.9920484
+  },
+  "nodes": [
+    12217736860,
+    8750636592,
+    9535571853,
+    2351532382,
+    42437368
+  ],
+  "geometry": [
+    { "lat": 40.7581848, "lon": -73.9920484 },
+    { "lat": 40.7583549, "lon": -73.9924520 },
+    { "lat": 40.7583735, "lon": -73.9924960 },
+    { "lat": 40.7583894, "lon": -73.9925338 },
+    { "lat": 40.7584326, "lon": -73.9926458 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:backward": "2",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "West 42nd Street",
+    "name:ru": "Западная 42-я стрит",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left||",
+    "wikidata": "Q110061",
+    "wikipedia": "en:42nd Street (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1321771943,
+  "bounds": {
+    "minlat": 40.7572335,
+    "minlon": -73.9906145,
+    "maxlat": 40.7575765,
+    "maxlon": -73.9897914
+  },
+  "nodes": [
+    42435663,
+    9235539543,
+    7095733937,
+    12231119049
+  ],
+  "geometry": [
+    { "lat": 40.7572335, "lon": -73.9897914 },
+    { "lat": 40.7572884, "lon": -73.9899281 },
+    { "lat": 40.7574592, "lon": -73.9903332 },
+    { "lat": 40.7575765, "lon": -73.9906145 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "no",
+    "hgv": "local",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:backward": "3",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "West 42nd Street",
+    "name:ru": "Западная 42-я стрит",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|through|none",
+    "wikidata": "Q110061",
+    "wikipedia": "en:42nd Street (Manhattan)"
+  }
+},
+{
+  "type": "way",
+  "id": 1429282708,
+  "bounds": {
+    "minlat": 40.7559486,
+    "minlon": -73.9908759,
+    "maxlat": 40.7560157,
+    "maxlon": -73.9907278
+  },
+  "nodes": [
+    7903850296,
+    42435657
+  ],
+  "geometry": [
+    { "lat": 40.7560157, "lon": -73.9908759 },
+    { "lat": 40.7559486, "lon": -73.9907278 }
+  ],
+  "tags": {
+    "alt_name": "West 40 Street",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "foot": "no",
+    "highway": "residential",
+    "lanes": "3",
+    "name": "West 40th Street",
+    "name:ru": "Западная 40-я стрит",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 42428277,
+  "lat": 40.7543353,
+  "lon": -73.9868976,
+  "tags": {
+    "button_operated": "no",
+    "crossing": "traffic_signals",
+    "highway": "traffic_signals",
+    "kerb": "lowered",
+    "tactile_paving": "yes",
+    "traffic_signals:sound": "no",
+    "traffic_signals:vibration": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 42428283,
+  "lat": 40.7550539,
+  "lon": -73.9866712,
+  "tags": {
+    "button_operated": "no",
+    "crossing": "traffic_signals",
+    "highway": "traffic_signals",
+    "kerb": "lowered",
+    "tactile_paving": "yes",
+    "traffic_signals:sound": "no",
+    "traffic_signals:vibration": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 42428287,
+  "lat": 40.7558193,
+  "lon": -73.9864249,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42432700,
+  "lat": 40.7591595,
+  "lon": -73.9883858,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42433611,
+  "lat": 40.7535034,
+  "lon": -73.9887981,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42433620,
+  "lat": 40.7547070,
+  "lon": -73.9916330,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42433625,
+  "lat": 40.7559045,
+  "lon": -73.9944753,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 42434434,
+  "lat": 40.7583714,
+  "lon": -73.9943910,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 42435650,
+  "lat": 40.7540910,
+  "lon": -73.9920790,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42435654,
+  "lat": 40.7553300,
+  "lon": -73.9911770,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42435657,
+  "lat": 40.7559486,
+  "lon": -73.9907278,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42435660,
+  "lat": 40.7565670,
+  "lon": -73.9902760,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42435663,
+  "lat": 40.7572335,
+  "lon": -73.9897914,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42435671,
+  "lat": 40.7585323,
+  "lon": -73.9888429,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42435675,
+  "lat": 40.7597869,
+  "lon": -73.9879285,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42437363,
+  "lat": 40.7560361,
+  "lon": -73.9869489,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42437368,
+  "lat": 40.7584326,
+  "lon": -73.9926458,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42439964,
+  "lat": 40.7541474,
+  "lon": -73.9883230,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42439968,
+  "lat": 40.7547554,
+  "lon": -73.9878881,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42439972,
+  "lat": 40.7553730,
+  "lon": -73.9874470,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42439984,
+  "lat": 40.7573424,
+  "lon": -73.9860116,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42443561,
+  "lat": 40.7597283,
+  "lon": -73.9916836,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 42444985,
+  "lat": 40.7565324,
+  "lon": -73.9940178,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 42444991,
+  "lat": 40.7571536,
+  "lon": -73.9935785,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 42445001,
+  "lat": 40.7578400,
+  "lon": -73.9930728,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 42445011,
+  "lat": 40.7591038,
+  "lon": -73.9921385,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 593972687,
+  "lat": 40.7576127,
+  "lon": -73.9927303,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 5849918504,
+  "lat": 40.7579117,
+  "lon": -73.9892961,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 5858721092,
+  "lat": 40.7578624,
+  "lon": -73.9912834,
+  "tags": {
+    "button_operated": "yes",
+    "highway": "traffic_signals",
+    "kerb": "lowered",
+    "traffic_signals": "pedestrian_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8441992773,
+  "lat": 40.7584993,
+  "lon": -73.9907030,
+  "tags": {
+    "highway": "traffic_signals"
+  }
+},
+{
+  "type": "node",
+  "id": 10691086259,
+  "lat": 40.7566978,
+  "lon": -73.9885199,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 10691086260,
+  "lat": 40.7566170,
+  "lon": -73.9883280,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal",
+    "traffic_signals:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 12055680089,
+  "lat": 40.7568450,
+  "lon": -73.9863628,
+  "tags": {
+    "highway": "traffic_signals",
+    "traffic_signals": "signal"
+  }
+}
+
+  ]
+}
